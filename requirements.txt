@@ -1,0 +1,11 @@
+duckdb
+pandas
+numpy
+pyarrow
+scikit-learn
+matplotlib
+openpyxl
+pyreadr
+lxml
+pypdf
+saxonche
