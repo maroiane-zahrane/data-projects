@@ -1,18 +1,18 @@
-![Products that sell and products that sleep](assets/cover.png)
+![Best sellers and slow movers](assets/cover.png)
 
-**Ranks a whole catalogue to show what must never run out, and what only takes up space in the warehouse.**
+**Ranks a whole catalogue to show what must never run out and what just takes up space in the warehouse.**
 
-## 1 in 3 products hardly sells. Together, they bring in only 1% of sales
+## 1 in 3 products barely sells. Together, they bring in just 1% of sales
 
 **The problem.** A retailer with 3,532 products pays to store all of them. Nobody can say which ones are worth the space.
 
-**What I built.** An Excel workbook ranks each product in three groups, the essentials, the regulars and the sleepers. Change a threshold and everything follows.
+**What I built.** An Excel workbook sorts every product into three groups, the essentials, the regulars and the slow movers. Change one threshold and everything updates.
 
-**The result.** 773 products make 80% of sales and must never run out. 1,129 others bring in 1% and can leave the catalogue with almost no effect on sales.
+**The result.** 773 products bring in 80% of sales and must never run out. Another 1,129 bring in 1% and could leave the catalogue with almost no effect on sales.
 
 | **773** | **1,129** | **7,080** |
 |:---:|:---:|:---:|
-| products make 80% of sales | products to clear or stop ordering | Excel formulas, all live and traceable |
+| products bring in 80% of sales | products to clear or stop ordering | Excel formulas, all live and traceable |
 
 ## Results
 
@@ -24,7 +24,7 @@
 flowchart LR
     S1["<b>Gather</b><br/>12 months of sales, refunds deducted"]
     S2["<b>Rank</b><br/>From the best seller to the least sold"]
-    S3["<b>Group</b><br/>Essentials, regulars, sleepers"]
+    S3["<b>Group</b><br/>Essentials, regulars, slow movers"]
     S4["<b>Decide</b><br/>Restock, automate or stop"]
     S1 --> S2 --> S3 --> S4
 ```

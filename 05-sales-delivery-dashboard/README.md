@@ -2,17 +2,17 @@
 
 **A Power BI report that follows sales, late parcels and customer reviews in one place, and shows where to act first.**
 
-## 62% of customers delivered late leave a bad review, against 9% of those delivered on time
+## 62% of customers whose parcel is late leave a bad review, against 9% when it arrives on time
 
 **The problem.** An online store sees its bad reviews go up and does not know why. Sales are in one file, deliveries in another, reviews in a third.
 
-**What I built.** I joined the three files across 96,470 orders, then built a dashboard that reads from the general view down to a single region.
+**What I built.** I joined the three files, 96,470 orders in all, then built a dashboard that goes from the big picture down to a single region.
 
-**The result.** The cause is clear. From three days late, half of the customers leave a bad review. One region is late almost three times more often than its neighbour, so that is where to start.
+**The result.** The cause is clear. Once a parcel is three days late, half of customers leave a bad review. One region has late deliveries almost three times as often as the one next door, so that is where to start.
 
 | **3 days** | **7%** | **96,470** |
 |:---:|:---:|:---:|
-| late are enough to lose one customer in two | of orders arrive late, and cause a third of bad reviews | real orders analysed |
+| of delay are enough to disappoint one customer in two | of orders arrive late and cause a third of bad reviews | real orders analysed |
 
 ## Results
 
@@ -22,9 +22,9 @@
 
 ```mermaid
 flowchart LR
-    S1["<b>Join</b><br/>Orders, deliveries and reviews"]
+    S1["<b>Join</b><br/>Orders, deliveries, reviews"]
     S2["<b>Model</b><br/>Calendar, regions, orders, 9 DAX measures"]
-    S3["<b>Show</b><br/>One page, from the overview to the region"]
+    S3["<b>Show</b><br/>One page, from the big picture to each region"]
     S4["<b>Act</b><br/>Start with the region that is late most often"]
     S1 --> S2 --> S3 --> S4
 ```

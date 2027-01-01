@@ -4,11 +4,11 @@
 
 ## 2 seconds to turn one million rows of sales into a finished Excel report
 
-**The problem.** Every month end, someone spends hours pasting figures into Excel. One broken formula and management decides on a wrong number.
+**The problem.** At the end of every month, someone spends hours pasting figures into Excel. One broken formula, and management decides on the wrong number.
 
 **What I built.** One command imports the raw file, cleans it, checks it against the database and lays out the report.
 
-**The result.** The workbook is ready in 2 seconds. If a single total does not match the database, it refuses to publish.
+**The result.** The workbook is ready in 2 seconds. If a single total does not match the database, the report is not released.
 
 | **1,067,371** | **5** | **161** |
 |:---:|:---:|:---:|

@@ -1,14 +1,14 @@
-![Winning back customers before they leave](assets/cover.png)
+![Customers to win back before they leave](assets/cover.png)
 
 **Sorts customers by their purchases to show who to keep, who to call back and where to spend the marketing budget.**
 
-## £247,000 of yearly purchases about to be lost, from 163 good customers spotted in time to call them back
+## £247,000 of yearly purchases at risk, from 163 good customers spotted in time to call them back
 
 **The problem.** Most companies treat every customer the same way. The best one gets the same offer as the one who will never return.
 
 **What I built.** I scored each customer on three things, the last purchase, how often they buy and how much. Then I compared with the following year.
 
-**The result.** 163 good customers had quietly stopped ordering. They were worth £247,000 a year, and the tool gives the list to call back. It also names the best ones, 19% of customers who make 66% of sales.
+**The result.** 163 good customers had quietly stopped ordering. Together they spent £247,000 a year, and the tool lists who to call. It also picks out the best customers, the 19% who bring in 66% of sales.
 
 | **95%** | **25×** | **163** |
 |:---:|:---:|:---:|
@@ -24,10 +24,10 @@
 
 ```mermaid
 flowchart LR
-    S1["<b>Score</b><br/>Recency, frequency, value"]
-    S2["<b>Segment</b><br/>5 groups, readable rules"]
+    S1["<b>Score</b><br/>Last purchase, how often, how much"]
+    S2["<b>Segment</b><br/>5 groups, with simple rules"]
     S3["<b>Wait</b><br/>12 months of real sales"]
-    S4["<b>Judge</b><br/>Prediction against reality"]
+    S4["<b>Judge</b><br/>The ranking against real sales"]
     S1 --> S2 --> S3 --> S4
 ```
 

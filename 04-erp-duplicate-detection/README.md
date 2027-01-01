@@ -1,4 +1,4 @@
-![Correction of inflated sales](assets/cover.png)
+![Correcting inflated sales figures](assets/cover.png)
 
 **Finds sales recorded twice in a company's ERP and restores the real figure before it reaches management.**
 
@@ -8,7 +8,7 @@
 
 **What I built.** I compared every row with all the others and removed the ones recorded twice.
 
-**The result.** The file showed £1,126,000 of sales. The real figure was £747,000. Nothing in it gave the error away.
+**The result.** The file showed £1,126,000 of sales. The real figure was £747,000. Nothing in the file hinted at the error.
 
 | **34,335** | **918** | **173** |
 |:---:|:---:|:---:|
@@ -27,7 +27,7 @@ flowchart LR
     S1["<b>Compare</b><br/>Every row with every other"]
     S2["<b>Clean</b><br/>Codes, case, punctuation"]
     S3["<b>Elect</b><br/>The name used in real sales"]
-    S4["<b>Escalate</b><br/>Doubtful cases to a human"]
+    S4["<b>Flag</b><br/>Doubtful cases to a human"]
     S1 --> S2 --> S3 --> S4
 ```
 

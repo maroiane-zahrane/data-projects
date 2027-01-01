@@ -1,4 +1,4 @@
-# 22 countries, 22 key figures
+# 24 countries, 24 key figures
 
 For each country, the figure that best explains a change under way. Every number comes from [world.sql](world.sql), one query per country. `world.py` runs them, saves the data in `results/` and draws the charts in `charts/`.
 
@@ -33,6 +33,14 @@ Coal in electricity since 2000. [Data](results/GBR.csv). Source Ember, Energy In
 ![Foreign tourists staying overnight, in millions](charts/ESP.svg)
 
 Foreign tourists staying overnight, in millions. [Data](results/ESP.csv). Source OECD.
+
+## Portugal, renewable power
+
+**18% → 81%** Share of renewables in Portuguese electricity, in 20 years. Coal has gone down to zero. In 2005, coal still made a third of the country's power.
+
+![Electricity in Portugal since 2000](charts/PRT.svg)
+
+Electricity in Portugal since 2000. [Data](results/PRT.csv). Source Ember, Energy Institute, Our World in Data.
 
 ## Italy, ageing population
 
@@ -169,6 +177,14 @@ Births per year, in millions. [Data](results/NGA.csv). Source UN, World Populati
 ![Share of world cobalt mined, 2025](charts/COD.svg)
 
 Share of world cobalt mined, 2025. [Data](results/COD.csv). Source US Geological Survey.
+
+## Australia, lithium
+
+**32%** of the world's lithium comes from Australia. Phone and electric car batteries depend on it. Australia, China and Chile supply almost three quarters of the world.
+
+![Share of world lithium mined, 2025](charts/AUS.svg)
+
+Share of world lithium mined, 2025. [Data](results/AUS.csv). Source US Geological Survey.
 
 ## New Zealand, space
 

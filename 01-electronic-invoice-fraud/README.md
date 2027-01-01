@@ -1,4 +1,4 @@
-![Detection of fake invoices](assets/cover.png)
+![Fake invoice detection](assets/cover.png)
 
 **Checks every supplier invoice before payment and blocks those where the bank details or the amount have been changed.**
 
@@ -12,7 +12,7 @@
 
 | **106/108** | **0/40** | **4** |
 |:---:|:---:|:---:|
-| rigged invoices caught | honest invoices blocked by mistake | European invoice formats read by one tool |
+| fake invoices caught | genuine invoices blocked by mistake | European invoice formats read by one tool |
 
 ## Results
 

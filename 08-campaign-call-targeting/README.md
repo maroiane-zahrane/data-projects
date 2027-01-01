@@ -1,18 +1,18 @@
 ![Who to call first in a sales campaign](assets/cover.png)
 
-**Ranks customers by their chance of buying, so that a sales team starts with the right ones.**
+**Ranks customers by how likely they are to buy, so that the sales team starts with the right ones.**
 
-## 3 times more sales per call, by starting with the 10% of customers most likely to buy
+## 3 times more sales per call, when you start with the 10% of customers most likely to buy
 
 **The problem.** A bank calls its customers one after another to offer a savings product. Nine calls out of ten end with a no.
 
 **What I built.** I studied 20,594 past calls to learn which profiles say yes, then ranked 20,594 other customers from the most to the least likely.
 
-**The result.** The first 10% of the list gives a third of all sales. The team can stop halfway and still keep 72% of them.
+**The result.** The first 10% of the list brings in a third of all sales. The team could stop halfway and still keep 72% of them.
 
 | **1 in 3** | **68%** | **41,188** |
 |:---:|:---:|:---:|
-| sales made with only 10% of calls | of those who had already said yes buy again | real calls studied |
+| sales made with just 10% of the calls | of customers who had said yes before bought again | real calls studied |
 
 ## Results
 

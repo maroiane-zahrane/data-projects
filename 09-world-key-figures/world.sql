@@ -143,3 +143,14 @@ select state_name as serie, year as x, successes as y
 from rockets
 where state_name in ('New Zealand', 'Russia') and year >= 2017
 order by state_name = 'New Zealand' desc, x;
+
+-- PRT
+select unnest(['Renewables', 'Coal']) as serie, year as x, unnest([renewables_share_elec, coal_share_elec]) as y
+from energy
+where country = 'Portugal' and year >= 2000
+order by serie desc, x;
+
+-- AUS
+select country as serie, country as x, share as y
+from mines where commodity = 'Lithium'
+order by y desc limit 7;
