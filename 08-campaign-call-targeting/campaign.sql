@@ -3,7 +3,7 @@
 create or replace table calls as
 select row_number() over () as id, age, job, contact, poutcome as last_campaign, (y = 'yes')::int as sale,
        case when age < 30 then 'under 30' when age >= 60 then '60 and over' else '30 to 59' end as age_group
-from read_csv('data/bank/bank-additional-full.csv', delim = ';', header = true);
+from read_csv('data/bank/bank-full.csv', delim = ';', header = true);
 
 -- Share of sales per customer profile. Small groups are pulled towards the average, so that luck is not mistaken for a pattern.
 create or replace table profile as

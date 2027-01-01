@@ -1,75 +1,51 @@
+# Monthly report in one click
+
 ![Monthly report in one click](assets/cover.png)
 
-**Turns a raw sales file into an Excel report ready for management, with every total checked.**
+Turns a raw sales file into an Excel report for management, and checks every total before showing it.
 
-## 2 seconds to turn one million rows of sales into a finished Excel report
-
-**The problem.** At the end of every month, someone spends hours pasting figures into Excel. One broken formula, and management decides on the wrong number.
-
-**What I built.** One command imports the raw file, cleans it, checks it against the database and lays out the report.
-
-**The result.** The workbook is ready in 2 seconds. If a single total does not match the database, the report is not released.
-
-| **1,067,371** | **5** | **161** |
-|:---:|:---:|:---:|
-| rows processed, more than one Excel sheet can hold | checks to pass before publishing | live formulas, so every total can be traced |
-
-## Results
+There are two versions. The Python one handles the full history, 1,067,371 rows, in about 2 seconds. That is more than an Excel sheet can hold. The VBA macro does the same job for one month, directly in Excel.
 
 ![Results](assets/results.png)
 
-> **Worth knowing.** The raw file has 1,067,371 rows. One Excel sheet stops at 1,048,576, so the end would vanish.
-
 ## How it works
 
-```mermaid
-flowchart LR
-    S1["<b>Import</b><br/>Raw monthly file, 65,004 rows"]
-    S2["<b>Clean</b><br/>Duplicates, fees, tests"]
-    S3["<b>Reconcile</b><br/>Against an independent SQL total"]
-    S4["<b>Publish</b><br/>Or block the report"]
-    S1 --> S2 --> S3 --> S4
-```
+The raw file contains rows recorded twice, delivery fees, tests and products without a price. Both versions remove them, then compare five totals with the ones calculated in SQL. If one is different, the report shows BLOCKED instead of the sales.
 
-## Inside the code
+In December 2010 the file adds up to £1,126,445. Once it is cleaned, £758,090 is left.
 
-`MonthEnd.bas`
+![The workbook](assets/workbook.png)
 
-```vb
-Private Function AlreadySeen(ByVal s As String) As Boolean
-    ' Hash table with open addressing. Case sensitive on purpose: product 85123a is not 85123A.
-    Dim h As Long, i As Long
-    h = 7
-    For i = 1 To Len(s)
-        h = (h * 31 + (AscW(Mid(s, i, 1)) And 65535)) Mod SLOTS
-    Next i
-    Do While Len(keys(h)) > 0
-        If StrComp(keys(h), s, vbBinaryCompare) = 0 Then AlreadySeen = True: Exit Function
-        h = h + 1
-        If h = SLOTS Then h = 0
-    Loop
-    keys(h) = s
-```
+To use the macro:
 
-## The workbook
-
-![Excel workbook](assets/workbook.png)
-
-## Use the macro
-
-1. Open a blank workbook in Excel, press `Alt + F11`, then **File, Import File** and pick `MonthEnd.bas`.
+1. In Excel, press `Alt + F11`, then **File > Import File** and choose `MonthEnd.bas`.
 2. Press `Alt + F8` and run `RunMonthEnd`.
-3. Choose `sales_2010_12.csv`, then `control_totals.csv`. Expected result in `month_end_expected.json`.
+3. Choose `sales_2010_12.csv`, then `control_totals.csv`.
+
+## Files
+
+- [`MonthEnd.bas`](MonthEnd.bas), the VBA macro
+- [`sales_2010_12.csv`](sales_2010_12.csv), the raw sales of December 2010
+- [`control_totals.csv`](control_totals.csv), the totals the macro has to match
+- [`boardroom_report.py`](boardroom_report.py), the Python version, for the full history
+- [`boardroom_report.xlsx`](boardroom_report.xlsx), the workbook it produces, with 161 formulas
+- [`prepare.py`](prepare.py), creates the two files read by the macro
 
 ## Run it
+
+From the root of the repository, after `python download.py`:
 
 ```
 python 02-automated-financial-reporting/boardroom_report.py
 python 02-automated-financial-reporting/prepare.py
 ```
 
-## Source and limits
+## Data
 
-Online Retail II, UCI, a UK retailer, 2009 to 2011. The VBA macro handles one month, the Python version the full history. Two identical rows can sometimes be a real double purchase.
+- [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii), UCI Machine Learning Repository, CC BY 4.0
 
-[Back to all projects](../README.md)
+## Limits
+
+Two identical rows are treated as an error. Some of them may be real purchases of the same product in the same order.
+
+[All projects](../README.md)

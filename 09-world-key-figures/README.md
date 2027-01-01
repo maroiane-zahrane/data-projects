@@ -1,6 +1,6 @@
 # 24 countries, 24 key figures
 
-For each country, the figure that best explains a change under way. Every number comes from [world.sql](world.sql), one query per country. `world.py` runs them, saves the data in `results/` and draws the charts in `charts/`.
+One country, one public dataset, one figure. Each of them comes from a query in [world.sql](world.sql). `world.py` runs the queries, saves the data in `results/` and draws the charts in `charts/`.
 
 ## France, nuclear power
 
@@ -66,7 +66,7 @@ Population growth since 2000. [Data](results/CHE.csv). Source UN, World Populati
 
 Countries that use wind power the most, 2025. [Data](results/DNK.csv). Source Ember, Energy Institute, Our World in Data.
 
-## United States, ai investment
+## United States, AI investment
 
 **$1.8 bn** invested every day in 2026 by Amazon, Alphabet, Meta and Microsoft, driven by the race for AI. That is ten times more than in 2018.
 
@@ -194,3 +194,16 @@ Share of world lithium mined, 2025. [Data](results/AUS.csv). Source US Geologica
 
 Successful orbital launches per year, 2026 up to 15 November. [Data](results/NZL.csv). Source Jonathan McDowell, GCAT.
 
+## Data
+
+- [Energy data](https://github.com/owid/energy-data), Our World in Data, from Ember and the Energy Institute, CC BY 4.0
+- [World Population Prospects 2024](https://population.un.org/wpp/), United Nations, CC BY 3.0 IGO
+- [Inbound tourism](https://data-explorer.oecd.org/), OECD, CC BY 4.0
+- [Mineral Commodity Summaries 2026](https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7), US Geological Survey, public domain
+- [Crops and livestock products](https://www.fao.org/faostat/en/#data/QCL), FAO, CC BY 4.0
+- [General Catalog of Artificial Space Objects](https://planet4589.org/space/gcat/), Jonathan McDowell, CC BY 4.0
+- [Company filings](https://www.sec.gov/search-filings), US Securities and Exchange Commission, public domain
+
+Rankings on nuclear and wind power only include countries with more than one million people. The population of South Korea in 2100 is the medium projection of the UN.
+
+[All projects](../README.md)

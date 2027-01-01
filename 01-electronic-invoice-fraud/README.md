@@ -1,62 +1,46 @@
+# Fake invoice detection
+
 ![Fake invoice detection](assets/cover.png)
 
-**Checks every supplier invoice before payment and blocks those where the bank details or the amount have been changed.**
+Checks a supplier invoice before payment. It is blocked when the bank details or the amount do not match what the company already knows.
 
-## 98% of fake invoices blocked before payment, in a test with 108 fraud attempts
-
-**The problem.** A scammer intercepts an invoice, swaps the bank details for his own and sends it on. It looks normal, so it gets paid.
-
-**What I built.** Every invoice is checked against the order, the supplier file and past payments. If anything is off, the payment is blocked.
-
-**The result.** I rigged 108 invoices to test it. It caught 106. The official compliance check caught none, because it only looks at the format.
-
-| **106/108** | **0/40** | **4** |
-|:---:|:---:|:---:|
-| fake invoices caught | genuine invoices blocked by mistake | European invoice formats read by one tool |
-
-## Results
+I set 108 traps in compliant invoices to test it: the same invoice sent twice, a bank account replaced, a quantity doubled. The controls stopped 106 of them and did not block any of the 40 genuine invoices. The official validator of the European Commission stopped none, because it only checks the format of the file.
 
 ![Results](assets/results.png)
 
-> **Worth knowing.** An invoice carrying a fraudster's bank account can be 100% compliant.
-
 ## How it works
 
-```mermaid
-flowchart LR
-    S1["<b>Read</b><br/>XML files and PDFs with hidden XML"]
-    S2["<b>Merge</b><br/>4 European standards, 1 ledger"]
-    S3["<b>Validate</b><br/>The European Commission rules"]
-    S4["<b>Control</b><br/>Order, supplier, past payments"]
-    S1 --> S2 --> S3 --> S4
-```
+`invoices.py` reads four European formats (Factur-X, ZUGFeRD, Peppol, FatturaPA), including the XML attached inside PDF invoices, and puts them in one table. It then runs the official validator and sets the traps.
 
-## Inside the code
+`controls.sql` compares each invoice with three things: the order, the bank account on file for the supplier, and the invoices already booked. One difference is enough to block the payment.
 
-`controls.sql`
+The Power BI report shows the result for each type of trap. Open `power-bi/Invoice-Control.pbip` in Power BI Desktop and click **Refresh**.
 
-```sql
-select i.invoice_id, i.kind, i.fault, i.seller, i.number, i.gross, i.official_ok,
-       p.number is not null                                            as c1_already_booked,
-       s.known_iban is not null and i.iban is distinct from s.known_iban as c2_bank_account_changed,
-       abs(i.net - o.ordered_net) > 0.01 * abs(o.ordered_net)          as c3_differs_from_order,
-       abs(i.net + i.vat - i.gross) > 0.02                             as c4_total_wrong,
-       c1_already_booked or c2_bank_account_changed
-         or coalesce(c3_differs_from_order, false) or coalesce(c4_total_wrong, false) as blocked
-```
+## Files
 
-## Power BI
-
-Open `power-bi/Invoice-Control.pbip` in Power BI Desktop and click **Refresh**. The data is embedded.
+- [`invoices.py`](invoices.py), reads the invoices, sets the traps, saves the results
+- [`controls.sql`](controls.sql), the controls
+- [`ledger.csv`](ledger.csv), the invoices read, one row each
+- [`verdict.csv`](verdict.csv), the decision for each invoice tested
+- [`power-bi/`](power-bi/), the report
 
 ## Run it
+
+From the root of the repository, after `python download.py`:
 
 ```
 python 01-electronic-invoice-fraud/invoices.py
 ```
 
-## Source and limits
+Allow about ten minutes, the official validator is slow.
 
-Public library of real, sample and test invoices. Traps are simulated on 40 compliant invoices, and the controls assume clean orders and supplier files. The 2 missed cases come from one supplier with two known accounts.
+## Data
 
-[Back to all projects](../README.md)
+- [ZUGFeRD corpus](https://github.com/ZUGFeRD/corpus), a public library of real, sample and test invoices, Apache 2.0
+- [EN 16931 validation rules](https://github.com/ConnectingEurope/eInvoicing-EN16931), European Commission, EUPL 1.2
+
+## Limits
+
+The traps are simulated. The controls assume that the orders and the supplier file are correct. The two cases missed come from one supplier that has two bank accounts on file.
+
+[All projects](../README.md)

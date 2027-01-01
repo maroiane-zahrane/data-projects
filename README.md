@@ -1,10 +1,6 @@
 # Maroiane Zahrane, data analyst
 
-### [See the interactive portfolio](https://maroiane-zahrane.github.io/data-projects/)
-
-**Power BI dashboards, Excel VBA automation, data quality with SQL and Python.**
-
-Eight problems every company runs into sooner or later, and the solution I built for each, on public data.
+Eight business problems solved on public data, with Power BI, Excel, SQL and Python. They are easier to browse on [my portfolio](https://maroiane-zahrane.github.io/data-projects/), in English and French.
 
 <table>
 <tr><td width="50%" valign="top"><a href="05-sales-delivery-dashboard"><img src="05-sales-delivery-dashboard/assets/cover.png" alt="Sales and delivery dashboard"></a><br><b><a href="05-sales-delivery-dashboard">Sales and delivery dashboard</a></b><br>62% of customers whose parcel is late leave a bad review, against 9% when it arrives on time.<br><sub>Power BI, DAX, SQL</sub></td><td width="50%" valign="top"><a href="02-automated-financial-reporting"><img src="02-automated-financial-reporting/assets/cover.png" alt="Monthly report in one click"></a><br><b><a href="02-automated-financial-reporting">Monthly report in one click</a></b><br>2 seconds to turn one million rows of sales into a finished Excel report.<br><sub>Excel, VBA, SQL, Reporting</sub></td></tr>
@@ -15,27 +11,19 @@ Eight problems every company runs into sooner or later, and the solution I built
 
 ## 24 countries, 24 key figures
 
-[One SQL query, one dataset and one chart per country](09-world-key-figures), from UN, OECD, FAO, Ember and US Geological Survey data.
+[One query and one chart per country](09-world-key-figures), on energy, population, tourism, mining and farming.
 
-## Reproduce everything
+## Run the projects
+
+Python 3.11 or later, and Git.
 
 ```
 pip install -r requirements.txt
 python download.py
-python 01-electronic-invoice-fraud/invoices.py
-python 02-automated-financial-reporting/boardroom_report.py
-python 02-automated-financial-reporting/prepare.py
-python 03-sensitive-data-masking/masking.py
-python 04-erp-duplicate-detection/audit.py
-python 05-sales-delivery-dashboard/delivery.py
-python 06-rfm-customer-value/customers.py
-python 07-stock-abc-analysis/stock.py
-python 08-campaign-call-targeting/campaign.py
-python 09-world-key-figures/world.py
 ```
+
+`download.py` gets the public data, about 450 MB. Each project then runs on its own, with the command given in its folder. The sources and their licences are listed there too.
 
 ## Contact
 
 maroiane.zahrane21@gmail.com, [LinkedIn](https://www.linkedin.com/in/maroiane-zahrane-0806b722b)
-
-<sub>Not affiliated with the organisations named. Data keeps the licence of its source.</sub>

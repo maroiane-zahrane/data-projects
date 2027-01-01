@@ -1,164 +1,61 @@
 {
- "total_docs": 266,
- "dev_rules": {
-  "docs": 99,
-  "identifiers": [
-   215,
-   224
-  ],
-  "values": 488,
-  "recall": {
+ "invoices_read": 266,
+ "rules_only": {
+  "documents": 167,
+  "documents_with_nothing_left": 56,
+  "documents_restored": 167,
+  "found": {
    "EMAIL": [
-    44,
-    44
-   ],
-   "NAME": [
-    75,
-    264
-   ],
-   "PHONE": [
-    30,
-    35
-   ],
-   "VAT": [
-    93,
-    97
+    52,
+    52
    ],
    "IBAN": [
-    48,
-    48
-   ]
-  },
-  "recall_all": 59.4,
-  "clean_docs": 7,
-  "masked": 437,
-  "useful_mask_pct": 67.5,
-  "amounts": 1784,
-  "amounts_kept": 1784,
-  "reversible": 99
- },
- "dev_rules_erp": {
-  "docs": 99,
-  "identifiers": [
-   215,
-   224
-  ],
-  "values": 488,
-  "recall": {
-   "EMAIL": [
-    44,
-    44
+    81,
+    81
    ],
-   "NAME": [
-    264,
-    264
-   ],
-   "PHONE": [
-    30,
-    35
-   ],
-   "VAT": [
-    93,
-    97
-   ],
-   "IBAN": [
-    48,
-    48
-   ]
-  },
-  "recall_all": 98.2,
-  "clean_docs": 92,
-  "masked": 625,
-  "useful_mask_pct": 77.3,
-  "amounts": 1784,
-  "amounts_kept": 1784,
-  "reversible": 99
- },
- "test_rules": {
-  "docs": 167,
-  "identifiers": [
-   396,
-   415
-  ],
-  "values": 883,
-  "recall": {
    "NAME": [
     192,
     468
    ],
+   "PHONE": [
+    39,
+    52
+   ],
    "VAT": [
     224,
     230
+   ]
+  },
+  "amounts": 2968,
+  "amounts_kept": 2968
+ },
+ "rules_and_erp": {
+  "documents": 167,
+  "documents_with_nothing_left": 150,
+  "documents_restored": 167,
+  "found": {
+   "EMAIL": [
+    52,
+    52
    ],
    "IBAN": [
     81,
     81
    ],
-   "EMAIL": [
-    52,
-    52
-   ],
-   "PHONE": [
-    39,
-    52
-   ]
-  },
-  "recall_all": 66.6,
-  "clean_docs": 56,
-  "masked": 783,
-  "useful_mask_pct": 76.6,
-  "amounts": 2968,
-  "amounts_kept": 2968,
-  "reversible": 167
- },
- "test_rules_erp": {
-  "docs": 167,
-  "identifiers": [
-   396,
-   415
-  ],
-  "values": 883,
-  "recall": {
    "NAME": [
     466,
     468
    ],
-   "VAT": [
-    224,
-    230
-   ],
-   "IBAN": [
-    81,
-    81
-   ],
-   "EMAIL": [
-    52,
-    52
-   ],
    "PHONE": [
     39,
     52
+   ],
+   "VAT": [
+    224,
+    230
    ]
   },
-  "recall_all": 97.6,
-  "clean_docs": 150,
-  "masked": 1050,
-  "useful_mask_pct": 82.8,
   "amounts": 2968,
-  "amounts_kept": 2968,
-  "reversible": 167
- },
- "demo": {
-  "vault": {
-   "[NAME_1]": "Verkehrsbetriebe GmbH",
-   "[NAME_2]": "Liselotte Müllermann",
-   "[NAME_3]": "Torti Mayer",
-   "[EMAIL_1]": "tm@verkehrsbetriebe.de",
-   "[IBAN_1]": "DE12 1234 5678 9012 3456 78",
-   "[VAT_1]": "DE123456789",
-   "[PHONE_1]": "05 158 004",
-   "[PHONE_2]": "+493012345678",
-   "[NAME_4]": "4-Fahrten-Karte Berlin AB"
-  }
+  "amounts_kept": 2968
  }
 }

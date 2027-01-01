@@ -13,8 +13,8 @@ select * exclude k from (
 -- R2: a valid product code is 5 digits + suffix, or the DCGS / PADS / SP ranges. The rest is fees, tests, gift vouchers.
 create or replace table codes as
 select code, regexp_matches(code, '^[0-9]{5}[A-Z]{0,2}$|^DCGS|^PADS$|^SP1002$') as is_product,
-       count(distinct StockCode) as spellings, count(*) as lignes,
-       sum(Quantity*Price) as ca
+       count(distinct StockCode) as spellings, count(*) as row_count,
+       sum(Quantity*Price) as sales
 from deduplicated group by 1;
 
 -- R3: a label is only credible if it was used to sell (price > 0). The rest is a stock comment typed in the wrong field.
@@ -27,7 +27,7 @@ create or replace table candidates as
 select *, row_number() over (partition by code order by n_sold desc, end_at desc) as rank_no from labels where n_sold > 0;
 
 create or replace table golden_record as
-select c.code, a.label as chosen_label, b.label as second_label, a.n_sold as n1, b.n_sold as n2, c.spellings, c.lignes, c.ca,
+select c.code, a.label as chosen_label, b.label as second_label, a.n_sold as n1, b.n_sold as n2, c.spellings, c.row_count, c.sales,
        (select count(*) from labels l where l.code = c.code) as nb_labels,
        (select count(*) from labels l where l.code = c.code and n_sold = 0) as nb_notes,
        count(*) over (partition by a.label) as codes_same_label

@@ -1,4 +1,4 @@
--- What the official validator cannot know: our suppliers, our orders, what we already paid.
+-- The official validator only checks the format. These controls use what the company knows: its suppliers, its orders and what it has already paid.
 
 -- Supplier master: the bank account we have on file for each supplier
 create or replace view supplier_master as

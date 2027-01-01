@@ -1,9 +1,29 @@
-"""What a late parcel costs in customer satisfaction, and where to act first."""
-import duckdb, json, os, pathlib
-H = pathlib.Path(__file__).parent; os.chdir(H.parent)
-c = duckdb.connect(); c.execute((H / "delivery.sql").read_text())
-tab = lambda v: json.loads(c.sql(f"select * from {v}").df().to_json(orient="records", date_format="iso"))
-c.execute(f"copy (select * from orders order by ordered, state) to '{H.name}/orders.csv'")
-r = {v: tab(v) for v in ("late_or_not", "by_delay", "by_state", "by_month")}
-r["total"] = tab("(select count(*) orders, sum(sales) sales, avg((days_late>0)::int) late, avg((rating<=2)::int) negative, sum((rating<=2)::int) negatives, sum((rating<=2 and days_late>0)::int) negatives_late from orders)")[0]
-json.dump(r, open(H / "results.json", "w"), indent=1); print(r["total"], r["late_or_not"], r["by_delay"])
+"""Prepare the orders read by the Power BI report, and the figures used to check it."""
+
+import json
+import os
+from pathlib import Path
+
+import duckdb
+
+HERE = Path(__file__).parent
+os.chdir(HERE.parent)  # delivery.sql reads the files in data/
+
+con = duckdb.connect()
+con.execute((HERE / "delivery.sql").read_text())
+
+
+def records(table):
+    return json.loads(
+        con.sql(f"from {table}").df().to_json(orient="records", date_format="iso", double_precision=6)
+    )
+
+
+con.execute(f"""
+    copy (select * from orders order by ordered, state, sales, days_to_deliver, days_late, rating)
+    to '{HERE.name}/orders.csv'
+""")
+
+results = {view: records(view) for view in ("total", "late_or_not", "by_delay", "by_state", "by_month")}
+(HERE / "results.json").write_text(json.dumps(results, indent=1))
+print(results["total"])

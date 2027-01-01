@@ -1,280 +1,243 @@
 {
- "lignes": 1067371.0,
- "codes_bruts": 5304.0,
- "libelles_bruts": 5655.0,
- "ca": 19287250.56801048,
- "sans_libelle": 4382.0,
- "sans_client": 243007.0,
- "doublons": 34335.0,
- "ca_doublons": 431716.87000176683,
- "dec2010": {
-  "raw_rows": 1126445.4699999166,
-  "net": 746723.6099999769
+ "rows": 1067371,
+ "sales": 19287250.57,
+ "duplicate_rows": 34335,
+ "duplicate_sales": 431716.87,
+ "december_2010": {
+  "in_the_file": 1126445.47,
+  "without_duplicates": 746723.61
  },
- "codes_normalises": 5131,
- "hors_articles": 25,
- "graphies_fusionnees": 173.0,
- "commentaires": 918,
- "lignes_commentaires": 965,
- "articles": 5106,
- "multi_libelles": 1136,
- "conformes_avant": 3440,
- "statuts": {
+ "product_codes_raw": 5304,
+ "product_codes_clean": 5131,
+ "codes_that_are_not_products": 25,
+ "stock_notes": 918,
+ "rows_with_a_stock_note": 965,
+ "products": 5106,
+ "products_with_several_names": 1136,
+ "status": {
   "trusted": 4566,
   "rejected": 367,
   "review_recoded": 96,
   "review_duplicate": 77
  },
- "ca_par_statut": {
+ "sales_by_status": {
   "rejected": 0.0,
-  "review_duplicate": 79436.58999999997,
-  "review_recoded": 911558.5800000007,
-  "trusted": 17936403.897000004
+  "review_duplicate": 79436.59,
+  "review_recoded": 911558.58,
+  "trusted": 17936403.9
  },
- "exemples": {
+ "examples": {
   "20713": [
    {
-    "lib": "JUMBO BAG OWLS",
-    "n": 1337,
-    "v": 1337
+    "label": "JUMBO BAG OWLS",
+    "times_typed": 1337,
+    "sales_rows": 1337
    },
    {
-    "lib": "missing",
-    "n": 1,
-    "v": 0
+    "label": "Found",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "wrongly coded-23343",
-    "n": 1,
-    "v": 0
+    "label": "Marked as 23343",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "Found",
-    "n": 1,
-    "v": 0
+    "label": "found",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "wrongly marked 23343",
-    "n": 1,
-    "v": 0
+    "label": "missing",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "Marked as 23343",
-    "n": 1,
-    "v": 0
+    "label": "wrongly coded 23343",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "wrongly coded 23343",
-    "n": 1,
-    "v": 0
+    "label": "wrongly coded-23343",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "wrongly marked. 23343 in box",
-    "n": 1,
-    "v": 0
+    "label": "wrongly marked 23343",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "found",
-    "n": 1,
-    "v": 0
+    "label": "wrongly marked. 23343 in box",
+    "times_typed": 1,
+    "sales_rows": 0
    }
   ],
   "22423": [
    {
-    "lib": "REGENCY CAKESTAND 3 TIER",
-    "n": 4295,
-    "v": 4291
+    "label": "REGENCY CAKESTAND 3 TIER",
+    "times_typed": 4295,
+    "sales_rows": 4291
    },
    {
-    "lib": "damaged",
-    "n": 3,
-    "v": 0
+    "label": "damaged",
+    "times_typed": 3,
+    "sales_rows": 0
    },
    {
-    "lib": "smashed",
-    "n": 2,
-    "v": 0
+    "label": "damages",
+    "times_typed": 2,
+    "sales_rows": 0
    },
    {
-    "lib": "damages",
-    "n": 2,
-    "v": 0
+    "label": "smashed",
+    "times_typed": 2,
+    "sales_rows": 0
    },
    {
-    "lib": "wonky bottom/broken",
-    "n": 1,
-    "v": 0
+    "label": "broken, uneven bottom",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "faulty",
-    "n": 1,
-    "v": 0
+    "label": "faulty",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "broken, uneven bottom",
-    "n": 1,
-    "v": 0
+    "label": "wonky bottom/broken",
+    "times_typed": 1,
+    "sales_rows": 0
    }
   ],
   "23084": [
    {
-    "lib": "RABBIT NIGHT LIGHT",
-    "n": 1032,
-    "v": 1032
+    "label": "RABBIT NIGHT LIGHT",
+    "times_typed": 1032,
+    "sales_rows": 1032
    },
    {
-    "lib": "allocate stock for dotcom orders ta",
-    "n": 1,
-    "v": 0
+    "label": "Amazon",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "for online retail orders",
-    "n": 1,
-    "v": 0
+    "label": "add stock to allocate online orders",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "Amazon",
-    "n": 1,
-    "v": 0
+    "label": "allocate stock for dotcom orders ta",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "temp adjustment",
-    "n": 1,
-    "v": 0
+    "label": "for online retail orders",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "add stock to allocate online orders",
-    "n": 1,
-    "v": 0
+    "label": "temp adjustment",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "website fixed",
-    "n": 1,
-    "v": 0
+    "label": "website fixed",
+    "times_typed": 1,
+    "sales_rows": 0
    }
   ],
   "22734": [
    {
-    "lib": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
-    "n": 778,
-    "v": 778
+    "label": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
+    "times_typed": 778,
+    "sales_rows": 778
    },
    {
-    "lib": "amazon",
-    "n": 3,
-    "v": 0
+    "label": "amazon",
+    "times_typed": 3,
+    "sales_rows": 0
    },
    {
-    "lib": "FOUND",
-    "n": 1,
-    "v": 0
+    "label": "Carton qnty was 216 not 144 as stat",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "amazon sales",
-    "n": 1,
-    "v": 0
+    "label": "FOUND",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "amendment",
-    "n": 1,
-    "v": 0
+    "label": "amazon adjustment",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "Carton qnty was 216 not 144 as stat",
-    "n": 1,
-    "v": 0
+    "label": "amazon sales",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "amazon adjustment",
-    "n": 1,
-    "v": 0
+    "label": "amendment",
+    "times_typed": 1,
+    "sales_rows": 0
    }
   ],
   "85175": [
    {
-    "lib": "CACTI T-LIGHT CANDLES",
-    "n": 456,
-    "v": 456
+    "label": "CACTI T-LIGHT CANDLES",
+    "times_typed": 456,
+    "sales_rows": 456
    },
    {
-    "lib": "wrongly sold sets",
-    "n": 1,
-    "v": 0
+    "label": "? sold as sets?",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "? sold as sets?",
-    "n": 1,
-    "v": 0
+    "label": "Amazon sold sets",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "check",
-    "n": 1,
-    "v": 0
+    "label": "check",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "dotcom sold sets",
-    "n": 1,
-    "v": 0
+    "label": "dotcom sold sets",
+    "times_typed": 1,
+    "sales_rows": 0
    },
    {
-    "lib": "Amazon sold sets",
-    "n": 1,
-    "v": 0
+    "label": "wrongly sold sets",
+    "times_typed": 1,
+    "sales_rows": 0
    }
   ],
   "22384": [
    {
-    "lib": "LUNCH BAG PINK POLKADOT",
-    "n": 1319,
-    "v": 1319
+    "label": "LUNCH BAG PINK POLKADOT",
+    "times_typed": 1319,
+    "sales_rows": 1319
    },
    {
-    "lib": "LUNCH BAG PINK RETROSPOT",
-    "n": 841,
-    "v": 839
+    "label": "LUNCH BAG PINK RETROSPOT",
+    "times_typed": 841,
+    "sales_rows": 839
    },
    {
-    "lib": "LUNCHBAG PINK RETROSPOT",
-    "n": 14,
-    "v": 14
+    "label": "LUNCHBAG PINK RETROSPOT",
+    "times_typed": 14,
+    "sales_rows": 14
    },
    {
-    "lib": "LUNCH BAG PINK POLKADOTS",
-    "n": 1,
-    "v": 1
+    "label": "LUNCH BAG PINK POLKADOTS",
+    "times_typed": 1,
+    "sales_rows": 1
    }
   ]
- },
- "exemples_ref": [
-  {
-   "code": "22384",
-   "chosen_label": "LUNCH BAG PINK POLKADOT",
-   "statut": "trusted"
-  },
-  {
-   "code": "85175",
-   "chosen_label": "CACTI T-LIGHT CANDLES",
-   "statut": "trusted"
-  },
-  {
-   "code": "22734",
-   "chosen_label": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
-   "statut": "trusted"
-  },
-  {
-   "code": "20713",
-   "chosen_label": "JUMBO BAG OWLS",
-   "statut": "trusted"
-  },
-  {
-   "code": "22423",
-   "chosen_label": "REGENCY CAKESTAND 3 TIER",
-   "statut": "trusted"
-  },
-  {
-   "code": "23084",
-   "chosen_label": "RABBIT NIGHT LIGHT",
-   "statut": "trusted"
-  }
- ]
+ }
 }

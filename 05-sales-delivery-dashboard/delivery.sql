@@ -25,3 +25,8 @@ from orders group by 1 order by orders desc;
 create or replace view by_month as
 select date_trunc('month', ordered)::date as month, count(*) as orders, sum(sales) as sales, avg((days_late > 0)::int) as late, avg((rating <= 2)::int) as negative
 from orders where ordered >= '2017-01-01' group by 1 order by 1;
+
+create or replace view total as
+select count(*) as orders, sum(sales) as sales, avg((days_late > 0)::int) as late, avg((rating <= 2)::int) as negative,
+       sum((rating <= 2)::int) as negatives, sum((rating <= 2 and days_late > 0)::int) as negatives_late
+from orders;

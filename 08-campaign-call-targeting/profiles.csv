@@ -27,21 +27,21 @@ failure,cellular,60 and over,technician,6,4,0.2402
 success,cellular,60 and over,blue-collar,7,4,0.2313
 success,cellular,30 to 59,entrepreneur,8,4,0.2231
 nonexistent,cellular,60 and over,housemaid,13,5,0.2196
-failure,cellular,under 30,unemployed,4,3,0.2186
 failure,cellular,60 and over,management,4,3,0.2186
+failure,cellular,under 30,unemployed,4,3,0.2186
 failure,cellular,30 to 59,unemployed,38,10,0.2111
 nonexistent,cellular,60 and over,admin.,20,6,0.2062
-success,telephone,30 to 59,technician,6,3,0.2018
 success,cellular,60 and over,technician,6,3,0.2018
-success,telephone,30 to 59,management,6,3,0.2018
 success,telephone,30 to 59,blue-collar,6,3,0.2018
-success,telephone,under 30,student,7,3,0.1943
+success,telephone,30 to 59,management,6,3,0.2018
+success,telephone,30 to 59,technician,6,3,0.2018
 failure,cellular,30 to 59,unknown,7,3,0.1943
+success,telephone,under 30,student,7,3,0.1943
 nonexistent,cellular,60 and over,entrepreneur,2,2,0.193
-success,cellular,under 30,blue-collar,8,3,0.1874
 nonexistent,telephone,under 30,unknown,8,3,0.1874
-failure,telephone,60 and over,retired,3,2,0.1846
+success,cellular,under 30,blue-collar,8,3,0.1874
 failure,cellular,60 and over,unknown,3,2,0.1846
+failure,telephone,60 and over,retired,3,2,0.1846
 failure,cellular,30 to 59,student,15,4,0.1785
 failure,cellular,under 30,admin.,105,20,0.178
 nonexistent,cellular,under 30,admin.,438,79,0.1774
@@ -55,33 +55,33 @@ failure,telephone,30 to 59,admin.,34,7,0.1712
 success,cellular,under 30,unemployed,6,2,0.1633
 nonexistent,cellular,under 30,unemployed,37,7,0.1622
 failure,telephone,60 and over,management,1,1,0.1546
-success,telephone,30 to 59,services,1,1,0.1546
-success,telephone,30 to 59,housemaid,1,1,0.1546
-success,telephone,30 to 59,student,1,1,0.1546
-success,telephone,under 30,services,1,1,0.1546
 success,cellular,60 and over,unemployed,1,1,0.1546
 success,telephone,30 to 59,entrepreneur,1,1,0.1546
+success,telephone,30 to 59,housemaid,1,1,0.1546
+success,telephone,30 to 59,services,1,1,0.1546
+success,telephone,30 to 59,student,1,1,0.1546
+success,telephone,under 30,services,1,1,0.1546
 nonexistent,cellular,30 to 59,retired,231,36,0.1524
 nonexistent,cellular,under 30,technician,218,34,0.1523
+failure,cellular,60 and over,blue-collar,2,1,0.1476
+failure,cellular,under 30,entrepreneur,2,1,0.1476
+failure,telephone,30 to 59,retired,2,1,0.1476
+failure,telephone,60 and over,housemaid,2,1,0.1476
 failure,telephone,under 30,services,2,1,0.1476
 success,telephone,60 and over,housemaid,2,1,0.1476
-failure,cellular,under 30,entrepreneur,2,1,0.1476
-failure,telephone,60 and over,housemaid,2,1,0.1476
-failure,telephone,30 to 59,retired,2,1,0.1476
-failure,cellular,60 and over,blue-collar,2,1,0.1476
 failure,cellular,60 and over,housemaid,9,2,0.1464
 nonexistent,telephone,30 to 59,student,30,5,0.1449
 nonexistent,cellular,30 to 59,student,45,7,0.1423
 nonexistent,cellular,60 and over,management,10,2,0.1415
+failure,cellular,under 30,unknown,3,1,0.1411
 success,cellular,60 and over,unknown,3,1,0.1411
 success,cellular,under 30,management,3,1,0.1411
-failure,cellular,under 30,unknown,3,1,0.1411
 success,cellular,under 30,unknown,3,1,0.1411
 failure,cellular,under 30,technician,40,6,0.1374
 failure,cellular,under 30,management,11,2,0.137
 failure,cellular,30 to 59,management,144,20,0.1356
-success,cellular,30 to 59,unknown,4,1,0.1353
 nonexistent,telephone,60 and over,unknown,4,1,0.1353
+success,cellular,30 to 59,unknown,4,1,0.1353
 nonexistent,cellular,under 30,management,50,7,0.1321
 nonexistent,cellular,60 and over,self-employed,5,1,0.1299
 nonexistent,telephone,60 and over,entrepreneur,5,1,0.1299
@@ -94,42 +94,42 @@ nonexistent,cellular,30 to 59,management,674,81,0.12
 nonexistent,cellular,30 to 59,admin.,2325,276,0.1187
 nonexistent,cellular,30 to 59,unknown,59,7,0.117
 failure,cellular,30 to 59,housemaid,25,3,0.1166
-nonexistent,telephone,60 and over,management,8,1,0.1159
 failure,cellular,under 30,self-employed,8,1,0.1159
+nonexistent,telephone,60 and over,management,8,1,0.1159
 nonexistent,telephone,under 30,management,34,4,0.1157
 nonexistent,cellular,30 to 59,entrepreneur,303,35,0.1153
 nonexistent,cellular,under 30,services,183,21,0.1145
-nonexistent,telephone,60 and over,admin.,9,1,0.1119
 failure,telephone,30 to 59,management,9,1,0.1119
 nonexistent,cellular,60 and over,technician,9,1,0.1119
+nonexistent,telephone,60 and over,admin.,9,1,0.1119
 nonexistent,cellular,under 30,blue-collar,305,34,0.1115
 failure,cellular,60 and over,entrepreneur,1,0,0.107
-nonexistent,cellular,60 and over,unemployed,1,0,0.107
-failure,telephone,under 30,entrepreneur,1,0,0.107
 failure,cellular,60 and over,self-employed,1,0,0.107
-success,telephone,under 30,admin.,1,0,0.107
-nonexistent,cellular,under 30,retired,1,0,0.107
 failure,cellular,60 and over,unemployed,1,0,0.107
+failure,telephone,under 30,entrepreneur,1,0,0.107
+nonexistent,cellular,60 and over,unemployed,1,0,0.107
+nonexistent,cellular,under 30,retired,1,0,0.107
+success,telephone,under 30,admin.,1,0,0.107
 success,telephone,under 30,technician,1,0,0.107
 failure,telephone,30 to 59,technician,21,2,0.1036
 nonexistent,cellular,30 to 59,self-employed,331,34,0.1033
+failure,telephone,30 to 59,self-employed,2,0,0.1021
 failure,telephone,30 to 59,student,2,0,0.1021
 failure,telephone,under 30,student,2,0,0.1021
-failure,telephone,30 to 59,self-employed,2,0,0.1021
 failure,cellular,30 to 59,self-employed,62,6,0.1006
 failure,cellular,30 to 59,services,165,16,0.0986
 nonexistent,telephone,60 and over,self-employed,3,0,0.0977
 nonexistent,telephone,under 30,entrepreneur,25,2,0.0944
-nonexistent,cellular,60 and over,unknown,4,0,0.0936
-nonexistent,telephone,60 and over,services,4,0,0.0936
-nonexistent,cellular,under 30,unknown,4,0,0.0936
 failure,telephone,30 to 59,housemaid,4,0,0.0936
+nonexistent,cellular,60 and over,unknown,4,0,0.0936
+nonexistent,cellular,under 30,unknown,4,0,0.0936
+nonexistent,telephone,60 and over,services,4,0,0.0936
 nonexistent,cellular,30 to 59,services,769,70,0.0916
-failure,telephone,under 30,technician,5,0,0.0899
-failure,telephone,under 30,blue-collar,5,0,0.0899
 failure,telephone,30 to 59,entrepreneur,5,0,0.0899
-nonexistent,telephone,under 30,student,61,5,0.0895
+failure,telephone,under 30,blue-collar,5,0,0.0899
+failure,telephone,under 30,technician,5,0,0.0899
 nonexistent,cellular,30 to 59,technician,1659,148,0.0895
+nonexistent,telephone,under 30,student,61,5,0.0895
 nonexistent,cellular,30 to 59,housemaid,252,22,0.0891
 nonexistent,cellular,under 30,entrepreneur,29,2,0.0867
 nonexistent,telephone,60 and over,technician,6,0,0.0864
@@ -139,8 +139,8 @@ nonexistent,telephone,under 30,technician,102,8,0.084
 failure,telephone,under 30,admin.,7,0,0.0832
 nonexistent,cellular,30 to 59,blue-collar,1786,144,0.081
 failure,cellular,under 30,services,45,3,0.0807
-nonexistent,telephone,60 and over,blue-collar,8,0,0.0802
 nonexistent,cellular,60 and over,blue-collar,8,0,0.0802
+nonexistent,telephone,60 and over,blue-collar,8,0,0.0802
 nonexistent,telephone,30 to 59,unknown,66,4,0.0726
 failure,telephone,30 to 59,services,13,0,0.0681
 nonexistent,telephone,30 to 59,retired,181,11,0.0659

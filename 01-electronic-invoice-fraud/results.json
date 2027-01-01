@@ -1,7 +1,7 @@
 {
- "files": 265,
- "from_pdf": 144,
- "duplicates_skipped": 5,
+ "invoices_read": 265,
+ "found_inside_a_pdf": 144,
+ "same_file_twice": 5,
  "unreadable": 2,
  "by_standard": {
   "CII / Factur-X": 179,
@@ -9,11 +9,9 @@
   "ZUGFeRD 1": 22,
   "FatturaPA (Italy)": 13
  },
- "read_seconds": 10.6,
- "checked_officially": 230,
- "refused": 51,
- "refused_pct": 22.2,
- "top_rules": {
+ "checked_by_the_official_validator": 230,
+ "refused_by_the_official_validator": 51,
+ "most_broken_rules": {
   "CII-DT-031": 21,
   "BR-CO-10": 16,
   "BR-CL-25": 14,
@@ -21,23 +19,13 @@
   "BR-S-08": 9,
   "BR-12": 7
  },
- "base_invoices": 40,
- "test_invoices": 308,
- "money": {
-  "n": 108.0,
-  "stopped_by_validator": 0.0,
-  "stopped_by_erp": 106.0,
-  "stopped_by_either": 106.0
- },
- "file": {
-  "n": 160.0,
-  "stopped_by_validator": 160.0,
-  "stopped_by_erp": 38.0,
-  "stopped_by_either": 160.0
- },
- "false_alarms": 0,
- "clean": 40,
- "faults": [
+ "approved_invoices": 40,
+ "genuine_invoices": [
+  40,
+  "blocked by mistake",
+  0
+ ],
+ "traps": [
   {
    "kind": "file",
    "fault": "Supplier name missing",

@@ -431,8 +431,8 @@ client,segment,frequency,recency,total_value
 13014,1 Champions,10,11,3365.43
 16360,1 Champions,6,5,3349.57
 17238,1 Champions,15,3,3349.01
-13015,2 Regulars,5,54,3339.64
 12841,1 Champions,23,5,3339.64
+13015,2 Regulars,5,54,3339.64
 15113,2 Regulars,3,10,3339.12
 13148,1 Champions,12,30,3324.62
 15676,2 Regulars,3,19,3324.09
@@ -1476,8 +1476,8 @@ client,segment,frequency,recency,total_value
 15745,2 Regulars,4,20,1071.24
 13635,4 Recent buyers,1,68,1071.03
 13761,4 Recent buyers,2,51,1070.65
-17676,2 Regulars,5,5,1070.48
 14212,4 Recent buyers,1,90,1070.48
+17676,2 Regulars,5,5,1070.48
 13521,2 Regulars,3,2,1070.47
 16200,4 Recent buyers,2,5,1068.87
 15436,2 Regulars,3,13,1067.75
@@ -1867,8 +1867,8 @@ client,segment,frequency,recency,total_value
 17797,2 Regulars,3,23,780.43
 16092,2 Regulars,3,115,779.36
 13715,3 Slipping away,4,282,779.34
-13212,2 Regulars,3,20,779.33
 13167,2 Regulars,4,19,779.33
+13212,2 Regulars,3,20,779.33
 17411,2 Regulars,3,13,778.94
 14815,4 Recent buyers,2,37,778.5
 17414,4 Recent buyers,2,44,778.0
@@ -2285,8 +2285,8 @@ client,segment,frequency,recency,total_value
 15762,4 Recent buyers,2,66,583.75
 17867,1 Champions,6,31,583.52
 15573,4 Recent buyers,2,32,583.24
-16838,5 Dormant,2,198,582.9
 15969,2 Regulars,3,3,582.9
+16838,5 Dormant,2,198,582.9
 13427,2 Regulars,3,20,582.6
 18232,2 Regulars,4,82,582.47
 12695,2 Regulars,4,8,582.1
@@ -2389,8 +2389,8 @@ client,segment,frequency,recency,total_value
 13000,2 Regulars,3,107,534.85
 13385,5 Dormant,1,330,534.57
 16340,4 Recent buyers,1,108,534.31
-17443,5 Dormant,1,220,534.24
 13434,4 Recent buyers,2,75,534.24
+17443,5 Dormant,1,220,534.24
 16306,3 Slipping away,5,214,534.17
 15825,5 Dormant,1,173,532.94
 12513,4 Recent buyers,1,113,532.79
@@ -2450,8 +2450,8 @@ client,segment,frequency,recency,total_value
 14158,4 Recent buyers,1,41,507.66
 14820,2 Regulars,4,22,507.29
 13885,5 Dormant,2,190,506.8
-17812,2 Regulars,3,13,506.51
 17480,4 Recent buyers,1,78,506.51
+17812,2 Regulars,3,13,506.51
 16614,5 Dormant,1,183,506.19
 12988,5 Dormant,1,293,505.82
 14014,4 Recent buyers,1,78,505.18
@@ -2606,11 +2606,11 @@ client,segment,frequency,recency,total_value
 15525,4 Recent buyers,2,3,442.04
 15028,2 Regulars,3,9,441.16
 17579,2 Regulars,3,5,440.2
+14022,5 Dormant,1,226,440.0
 15524,4 Recent buyers,1,25,440.0
 18233,5 Dormant,1,326,440.0
-14022,5 Dormant,1,226,440.0
-16025,4 Recent buyers,1,30,439.66
 12391,4 Recent buyers,1,22,439.66
+16025,4 Recent buyers,1,30,439.66
 16968,4 Recent buyers,2,5,439.43
 15535,3 Slipping away,4,174,439.15
 14513,2 Regulars,3,101,438.49
@@ -2787,8 +2787,8 @@ client,segment,frequency,recency,total_value
 13833,5 Dormant,1,160,383.85
 17189,4 Recent buyers,2,107,383.75
 15440,2 Regulars,3,55,383.68
-15424,5 Dormant,2,255,383.34
 14460,2 Regulars,3,111,383.34
+15424,5 Dormant,2,255,383.34
 12832,4 Recent buyers,2,33,383.03
 12802,5 Dormant,1,187,382.58
 17460,2 Regulars,4,95,382.33
@@ -2914,8 +2914,8 @@ client,segment,frequency,recency,total_value
 13740,5 Dormant,1,241,350.75
 13030,4 Recent buyers,1,12,350.08
 15901,2 Regulars,3,17,349.75
-13670,4 Recent buyers,1,76,349.7
 12498,2 Regulars,3,22,349.7
+13670,4 Recent buyers,1,76,349.7
 13887,5 Dormant,1,205,349.55
 15885,4 Recent buyers,1,94,349.35
 15405,5 Dormant,1,190,349.1
@@ -2970,8 +2970,8 @@ client,segment,frequency,recency,total_value
 17973,4 Recent buyers,1,52,337.04
 16499,5 Dormant,2,361,337.0
 16105,5 Dormant,1,249,336.96
-17384,4 Recent buyers,2,20,336.4
 15619,4 Recent buyers,1,11,336.4
+17384,4 Recent buyers,2,20,336.4
 18078,5 Dormant,2,218,336.13
 14196,4 Recent buyers,1,107,335.52
 16063,5 Dormant,1,261,335.32
@@ -3001,8 +3001,8 @@ client,segment,frequency,recency,total_value
 12527,2 Regulars,3,82,330.71
 14517,4 Recent buyers,2,34,330.45
 15130,5 Dormant,1,170,330.11
-16593,2 Regulars,3,51,330.03
 15714,4 Recent buyers,2,12,330.03
+16593,2 Regulars,3,51,330.03
 12953,4 Recent buyers,1,10,329.85
 17615,3 Slipping away,3,131,329.6
 13239,5 Dormant,1,262,329.56
@@ -3018,8 +3018,8 @@ client,segment,frequency,recency,total_value
 16318,4 Recent buyers,1,36,328.15
 15314,5 Dormant,1,200,327.97
 14024,5 Dormant,2,122,327.7
-15579,4 Recent buyers,2,69,327.6
 13345,5 Dormant,1,288,327.6
+15579,4 Recent buyers,2,69,327.6
 16366,4 Recent buyers,1,19,327.3
 14870,5 Dormant,1,262,327.25
 16322,4 Recent buyers,2,2,326.75
@@ -3074,8 +3074,8 @@ client,segment,frequency,recency,total_value
 15872,4 Recent buyers,2,15,316.25
 15597,4 Recent buyers,1,36,315.72
 12614,5 Dormant,1,278,315.6
-16091,5 Dormant,2,155,315.06
 15766,4 Recent buyers,1,65,315.06
+16091,5 Dormant,2,155,315.06
 16473,3 Slipping away,3,165,314.86
 17237,4 Recent buyers,2,12,314.69
 16193,5 Dormant,1,237,314.45
@@ -3329,8 +3329,8 @@ client,segment,frequency,recency,total_value
 17896,4 Recent buyers,1,24,256.32
 17385,4 Recent buyers,1,15,256.11
 16447,5 Dormant,1,136,255.91
-15277,4 Recent buyers,1,47,255.9
 14761,4 Recent buyers,2,59,255.9
+15277,4 Recent buyers,1,47,255.9
 14881,4 Recent buyers,1,20,255.4
 16226,3 Slipping away,3,204,255.12
 15261,5 Dormant,1,136,254.82
@@ -3367,8 +3367,8 @@ client,segment,frequency,recency,total_value
 16024,4 Recent buyers,1,13,245.75
 17771,4 Recent buyers,2,57,245.33
 18270,4 Recent buyers,2,39,244.9
-17616,5 Dormant,2,174,244.8
 15118,5 Dormant,1,135,244.8
+17616,5 Dormant,2,174,244.8
 16528,4 Recent buyers,1,4,244.41
 17892,2 Regulars,3,57,244.1
 13103,4 Recent buyers,1,40,243.94
@@ -3442,8 +3442,8 @@ client,segment,frequency,recency,total_value
 17194,5 Dormant,1,361,226.78
 18005,4 Recent buyers,2,4,226.47
 16315,5 Dormant,1,331,226.37
-17789,5 Dormant,1,282,225.9
 12672,5 Dormant,1,330,225.9
+17789,5 Dormant,1,282,225.9
 14624,4 Recent buyers,2,58,225.85
 14052,4 Recent buyers,1,20,225.36
 15483,3 Slipping away,4,162,225.26
@@ -3456,8 +3456,8 @@ client,segment,frequency,recency,total_value
 16753,4 Recent buyers,1,59,223.92
 14929,4 Recent buyers,1,33,223.88
 13926,4 Recent buyers,1,24,223.85
-17534,4 Recent buyers,1,54,223.36
 15637,4 Recent buyers,1,53,223.36
+17534,4 Recent buyers,1,54,223.36
 13382,5 Dormant,1,281,222.99
 16777,4 Recent buyers,2,81,222.62
 18101,4 Recent buyers,2,12,222.4
@@ -3541,8 +3541,8 @@ client,segment,frequency,recency,total_value
 15319,5 Dormant,1,284,204.5
 16619,5 Dormant,1,264,204.41
 17206,4 Recent buyers,1,54,204.24
-18273,2 Regulars,3,3,204.0
 13017,4 Recent buyers,1,8,204.0
+18273,2 Regulars,3,3,204.0
 17187,5 Dormant,1,227,203.95
 17394,5 Dormant,1,220,203.87
 17891,5 Dormant,1,163,203.86
@@ -3593,8 +3593,8 @@ client,segment,frequency,recency,total_value
 17475,4 Recent buyers,1,80,194.37
 18071,5 Dormant,1,258,194.05
 15683,4 Recent buyers,1,118,193.75
-17343,5 Dormant,1,356,193.64
 15198,4 Recent buyers,2,93,193.64
+17343,5 Dormant,1,356,193.64
 16847,4 Recent buyers,1,44,193.44
 14806,4 Recent buyers,1,76,193.39
 17383,4 Recent buyers,1,5,193.39
@@ -3659,10 +3659,10 @@ client,segment,frequency,recency,total_value
 18147,4 Recent buyers,2,46,179.34
 15895,5 Dormant,1,150,179.17
 15454,5 Dormant,1,363,179.1
-16990,5 Dormant,1,219,179.0
 14705,5 Dormant,1,199,179.0
-16620,4 Recent buyers,2,4,178.96
+16990,5 Dormant,1,219,179.0
 15139,5 Dormant,2,240,178.96
+16620,4 Recent buyers,2,4,178.96
 15262,5 Dormant,1,324,178.95
 17660,5 Dormant,1,142,178.75
 14087,4 Recent buyers,1,3,178.72
@@ -3678,13 +3678,13 @@ client,segment,frequency,recency,total_value
 13072,5 Dormant,1,267,177.15
 17440,3 Slipping away,3,157,177.1
 17947,4 Recent buyers,1,38,176.68
-18282,4 Recent buyers,2,8,176.6
 16080,4 Recent buyers,2,82,176.6
+18282,4 Recent buyers,2,8,176.6
 12893,4 Recent buyers,1,31,176.55
 15713,5 Dormant,1,144,175.6
 17582,5 Dormant,1,237,175.27
-17331,5 Dormant,1,124,175.2
 16144,5 Dormant,1,247,175.2
+17331,5 Dormant,1,124,175.2
 12361,5 Dormant,1,288,174.9
 12588,4 Recent buyers,1,40,174.9
 18010,5 Dormant,1,257,174.8
@@ -3723,8 +3723,8 @@ client,segment,frequency,recency,total_value
 16282,5 Dormant,1,340,168.3
 17737,4 Recent buyers,2,10,168.24
 15986,4 Recent buyers,1,31,168.12
-15374,5 Dormant,1,129,168.0
 12551,5 Dormant,1,358,168.0
+15374,5 Dormant,1,129,168.0
 16952,4 Recent buyers,2,110,167.61
 17367,5 Dormant,1,239,167.55
 16405,5 Dormant,2,303,167.25
@@ -3733,8 +3733,8 @@ client,segment,frequency,recency,total_value
 18088,4 Recent buyers,1,62,166.03
 17561,4 Recent buyers,1,20,165.12
 18042,4 Recent buyers,1,54,165.05
-15316,5 Dormant,1,327,165.0
 13470,4 Recent buyers,2,100,165.0
+15316,5 Dormant,1,327,165.0
 13255,4 Recent buyers,1,10,164.96
 15904,4 Recent buyers,1,9,164.68
 17535,5 Dormant,1,281,164.4
@@ -3776,8 +3776,8 @@ client,segment,frequency,recency,total_value
 15348,4 Recent buyers,1,73,158.04
 18004,5 Dormant,1,363,157.92
 17556,5 Dormant,1,206,157.9
-14799,4 Recent buyers,1,52,157.7
 14295,4 Recent buyers,1,41,157.7
+14799,4 Recent buyers,1,52,157.7
 17344,4 Recent buyers,1,47,157.62
 14148,5 Dormant,1,234,157.2
 17128,5 Dormant,1,335,157.09
@@ -3862,18 +3862,18 @@ client,segment,frequency,recency,total_value
 16883,5 Dormant,1,188,144.45
 15748,4 Recent buyers,1,41,144.36
 12442,4 Recent buyers,1,4,144.06
+12736,5 Dormant,1,333,144.0
 15107,3 Slipping away,5,312,144.0
 17186,4 Recent buyers,2,47,144.0
-12736,5 Dormant,1,333,144.0
 13462,5 Dormant,1,253,143.25
 15705,5 Dormant,1,202,143.1
 12386,5 Dormant,1,338,143.0
 16461,5 Dormant,1,178,142.92
 17935,5 Dormant,2,139,142.89
-16287,5 Dormant,1,170,142.5
 13299,5 Dormant,1,269,142.5
-14386,5 Dormant,1,297,142.4
+16287,5 Dormant,1,170,142.5
 13584,5 Dormant,1,307,142.4
+14386,5 Dormant,1,297,142.4
 17859,5 Dormant,1,305,141.92
 13561,5 Dormant,1,216,141.86
 14479,5 Dormant,1,254,141.85
@@ -3886,8 +3886,8 @@ client,segment,frequency,recency,total_value
 14494,4 Recent buyers,1,26,139.56
 14073,4 Recent buyers,1,33,139.54
 14768,4 Recent buyers,2,18,139.5
-17718,5 Dormant,1,233,139.35
 16483,5 Dormant,1,193,139.35
+17718,5 Dormant,1,233,139.35
 14772,4 Recent buyers,1,113,139.26
 18209,4 Recent buyers,1,29,139.1
 13273,4 Recent buyers,1,114,138.98
@@ -3907,8 +3907,8 @@ client,segment,frequency,recency,total_value
 15042,5 Dormant,1,200,135.93
 14889,5 Dormant,1,337,135.9
 15419,4 Recent buyers,1,25,135.86
-16114,5 Dormant,1,171,135.75
 15174,5 Dormant,1,323,135.75
+16114,5 Dormant,1,171,135.75
 15888,4 Recent buyers,1,81,135.6
 16665,5 Dormant,1,363,135.4
 17972,5 Dormant,1,242,135.19
@@ -3939,8 +3939,8 @@ client,segment,frequency,recency,total_value
 14483,5 Dormant,1,282,129.2
 15276,4 Recent buyers,1,67,128.63
 17297,4 Recent buyers,1,18,128.18
-17359,4 Recent buyers,1,12,127.86
 15543,5 Dormant,1,289,127.86
+17359,4 Recent buyers,1,12,127.86
 13781,5 Dormant,1,251,127.84
 15135,5 Dormant,1,240,127.15
 15578,5 Dormant,1,163,127.1
@@ -3976,8 +3976,8 @@ client,segment,frequency,recency,total_value
 17446,5 Dormant,2,177,120.9
 14165,5 Dormant,1,276,120.44
 18015,4 Recent buyers,1,5,120.03
-14314,4 Recent buyers,1,107,120.0
 14259,5 Dormant,1,142,120.0
+14314,4 Recent buyers,1,107,120.0
 14453,5 Dormant,1,191,119.93
 16542,4 Recent buyers,1,54,119.62
 15266,5 Dormant,1,339,119.3
@@ -3999,8 +3999,8 @@ client,segment,frequency,recency,total_value
 17760,4 Recent buyers,1,22,115.05
 14972,5 Dormant,1,129,114.77
 13188,4 Recent buyers,1,12,114.6
-16247,5 Dormant,1,171,114.56
 14632,5 Dormant,1,263,114.56
+16247,5 Dormant,1,171,114.56
 17852,4 Recent buyers,2,12,114.34
 17219,4 Recent buyers,1,32,114.23
 14652,4 Recent buyers,1,78,114.18
@@ -4008,21 +4008,21 @@ client,segment,frequency,recency,total_value
 14582,4 Recent buyers,1,41,114.11
 12651,5 Dormant,1,335,114.0
 14457,5 Dormant,1,311,113.64
-17217,5 Dormant,1,235,113.5
-16828,4 Recent buyers,1,113,113.5
 15445,5 Dormant,1,265,113.5
+16828,4 Recent buyers,1,113,113.5
+17217,5 Dormant,1,235,113.5
 18105,4 Recent buyers,1,38,113.48
 16913,5 Dormant,1,291,113.44
 15280,5 Dormant,1,173,113.12
 14689,5 Dormant,1,209,112.8
-16697,5 Dormant,1,242,112.75
 13161,5 Dormant,1,314,112.75
+16697,5 Dormant,1,242,112.75
 18129,5 Dormant,1,244,112.55
 15610,4 Recent buyers,1,52,112.46
 17038,4 Recent buyers,1,31,112.4
 14271,5 Dormant,1,226,112.32
-13193,4 Recent buyers,1,62,112.08
 12756,4 Recent buyers,1,87,112.08
+13193,4 Recent buyers,1,62,112.08
 17887,5 Dormant,1,130,111.35
 18120,5 Dormant,1,215,111.15
 13508,5 Dormant,1,244,110.97
@@ -4034,8 +4034,8 @@ client,segment,frequency,recency,total_value
 16963,5 Dormant,1,188,110.55
 14641,4 Recent buyers,1,22,110.46
 12734,5 Dormant,1,353,110.4
-17901,4 Recent buyers,1,30,110.38
 16792,5 Dormant,2,283,110.38
+17901,4 Recent buyers,1,30,110.38
 17836,4 Recent buyers,1,48,109.83
 13133,5 Dormant,2,274,109.8
 16363,4 Recent buyers,1,54,109.36
@@ -4117,8 +4117,8 @@ client,segment,frequency,recency,total_value
 15552,5 Dormant,1,218,90.12
 16597,4 Recent buyers,1,5,90.04
 14117,5 Dormant,1,144,90.0
-14974,4 Recent buyers,1,38,89.94
 14219,4 Recent buyers,1,5,89.94
+14974,4 Recent buyers,1,38,89.94
 14436,4 Recent buyers,1,99,89.06
 12353,5 Dormant,1,205,89.0
 15212,5 Dormant,1,242,88.95
@@ -4154,8 +4154,8 @@ client,segment,frequency,recency,total_value
 14373,5 Dormant,1,359,76.55
 17536,5 Dormant,1,178,76.5
 14090,5 Dormant,1,325,76.32
-16148,5 Dormant,1,297,76.32
 15668,5 Dormant,1,218,76.32
+16148,5 Dormant,1,297,76.32
 17995,5 Dormant,1,282,76.1
 17628,4 Recent buyers,1,82,75.75
 16610,5 Dormant,1,220,75.66
@@ -4165,8 +4165,8 @@ client,segment,frequency,recency,total_value
 18050,5 Dormant,1,360,74.4
 17960,5 Dormant,1,172,73.78
 12659,4 Recent buyers,1,30,73.68
-18032,5 Dormant,1,335,73.5
 12506,5 Dormant,1,233,73.5
+18032,5 Dormant,1,335,73.5
 16171,4 Recent buyers,1,60,73.2
 17906,5 Dormant,1,248,72.9
 13686,5 Dormant,1,183,72.0
@@ -4204,8 +4204,8 @@ client,segment,frequency,recency,total_value
 16349,5 Dormant,1,291,53.5
 16634,5 Dormant,1,223,53.1
 15504,4 Recent buyers,1,82,52.83
-15313,4 Recent buyers,1,111,52.0
 14682,5 Dormant,2,188,52.0
+15313,4 Recent buyers,1,111,52.0
 17844,4 Recent buyers,1,107,51.56
 14351,5 Dormant,1,165,51.0
 18184,4 Recent buyers,1,16,49.8
@@ -4222,8 +4222,8 @@ client,segment,frequency,recency,total_value
 18019,4 Recent buyers,1,52,38.45
 16162,5 Dormant,1,253,37.4
 15940,5 Dormant,1,312,35.8
-17831,4 Recent buyers,1,34,35.4
 16856,4 Recent buyers,1,15,35.4
+17831,4 Recent buyers,1,34,35.4
 15744,4 Recent buyers,1,78,34.8
 16765,5 Dormant,1,295,34.0
 17408,5 Dormant,1,164,32.65
@@ -4235,28 +4235,28 @@ client,segment,frequency,recency,total_value
 17986,4 Recent buyers,1,57,20.8
 17816,2 Regulars,3,37,20.35
 16093,4 Recent buyers,1,107,17.0
-17900,5 Dormant,2,191,15.0
-17763,5 Dormant,1,264,15.0
 13307,5 Dormant,1,121,15.0
 14865,4 Recent buyers,1,8,15.0
+17763,5 Dormant,1,264,15.0
+17900,5 Dormant,2,191,15.0
 17956,5 Dormant,1,250,12.75
 18072,5 Dormant,1,186,12.24
 16454,4 Recent buyers,1,65,5.9
 16738,5 Dormant,1,298,3.75
 16446,4 Recent buyers,2,1,2.9
-14557,4 Recent buyers,1,86,-0.0
-16878,4 Recent buyers,1,85,0.0
-13364,4 Recent buyers,1,72,-0.0
-18274,4 Recent buyers,1,31,-0.0
 12346,5 Dormant,1,326,0.0
-12558,4 Recent buyers,1,8,0.0
-17548,5 Dormant,1,234,0.0
-16163,5 Dormant,1,233,0.0
-13762,5 Dormant,1,219,0.0
-18268,5 Dormant,1,135,0.0
-14792,4 Recent buyers,1,64,0.0
-12607,4 Recent buyers,1,61,0.0
 12454,4 Recent buyers,1,57,0.0
+12558,4 Recent buyers,1,8,0.0
+12607,4 Recent buyers,1,61,0.0
+13364,4 Recent buyers,1,72,-0.0
 13672,5 Dormant,2,302,-0.0
+13762,5 Dormant,1,219,0.0
+14557,4 Recent buyers,1,86,-0.0
+14792,4 Recent buyers,1,64,0.0
+16163,5 Dormant,1,233,0.0
+16878,4 Recent buyers,1,85,-0.0
+17548,5 Dormant,1,234,0.0
+18268,5 Dormant,1,135,0.0
+18274,4 Recent buyers,1,31,-0.0
 12967,5 Dormant,1,359,-173.65
 12755,5 Dormant,1,281,-1573.65

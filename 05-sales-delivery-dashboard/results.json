@@ -1,80 +1,90 @@
 {
+ "total": [
+  {
+   "orders": 96470,
+   "sales": 13220248.930012,
+   "late": 0.067731,
+   "negative": 0.128465,
+   "negatives": 12310.0,
+   "negatives_late": 3986.0
+  }
+ ],
  "late_or_not": [
   {
    "late": false,
    "orders": 89936,
    "rated": 89443,
-   "negative": 0.0930648569,
-   "rating": 4.2886531087
+   "negative": 0.093065,
+   "rating": 4.288653
   },
   {
    "late": true,
    "orders": 6534,
    "rated": 6381,
-   "negative": 0.6246669801,
-   "rating": 2.2697069425
+   "negative": 0.624667,
+   "rating": 2.269707
   }
  ],
  "by_delay": [
   {
    "days_late": 0,
    "rated": 89443,
-   "negative": 0.0930648569
+   "negative": 0.093065
   },
   {
    "days_late": 1,
    "rated": 820,
-   "negative": 0.1975609756
+   "negative": 0.197561
   },
   {
    "days_late": 2,
    "rated": 536,
-   "negative": 0.3432835821
+   "negative": 0.343284
   },
   {
    "days_late": 3,
    "rated": 496,
-   "negative": 0.5040322581
+   "negative": 0.504032
   },
   {
    "days_late": 4,
    "rated": 436,
-   "negative": 0.5596330275
+   "negative": 0.559633
   },
   {
    "days_late": 5,
    "rated": 434,
-   "negative": 0.6474654378
+   "negative": 0.647465
   },
   {
    "days_late": 6,
    "rated": 407,
-   "negative": 0.7665847666
+   "negative": 0.766585
   },
   {
    "days_late": 7,
    "rated": 471,
-   "negative": 0.7346072187
+   "negative": 0.734607
   },
   {
    "days_late": 8,
    "rated": 330,
-   "negative": 0.7848484848
+   "negative": 0.784848
   },
   {
    "days_late": 9,
    "rated": 219,
-   "negative": 0.8082191781
+   "negative": 0.808219
   },
   {
    "days_late": 10,
    "rated": 207,
-   "negative": 0.8309178744
+   "negative": 0.830918
   },
   {
    "days_late": 11,
    "rated": 177,
-   "negative": 0.7966101695
+   "negative": 0.79661
   },
   {
    "days_late": 12,
@@ -84,187 +94,187 @@
   {
    "days_late": 13,
    "rated": 189,
-   "negative": 0.7830687831
+   "negative": 0.783069
   },
   {
    "days_late": 14,
    "rated": 169,
-   "negative": 0.8224852071
+   "negative": 0.822485
   },
   {
    "days_late": 15,
    "rated": 1335,
-   "negative": 0.7842696629
+   "negative": 0.78427
   }
  ],
  "by_state": [
   {
    "state": "SP",
    "orders": 40494,
-   "sales": 5066562.980000979,
-   "late": 0.0449449301,
-   "negative": 0.1070878657
+   "sales": 5066562.980001,
+   "late": 0.044945,
+   "negative": 0.107088
   },
   {
    "state": "RJ",
    "orders": 12350,
-   "sales": 1759651.1299998718,
-   "late": 0.1210526316,
-   "negative": 0.1839325199
+   "sales": 1759651.13,
+   "late": 0.121053,
+   "negative": 0.183933
   },
   {
    "state": "MG",
    "orders": 11354,
-   "sales": 1552481.8299999114,
-   "late": 0.0457107627,
-   "negative": 0.1178555605
+   "sales": 1552481.83,
+   "late": 0.045711,
+   "negative": 0.117856
   },
   {
    "state": "RS",
    "orders": 5344,
-   "sales": 728718.4700000166,
-   "late": 0.0608158683,
-   "negative": 0.1196019527
+   "sales": 728718.47,
+   "late": 0.060816,
+   "negative": 0.119602
   },
   {
    "state": "PR",
    "orders": 4923,
-   "sales": 666063.510000015,
-   "late": 0.0404225066,
-   "negative": 0.1091836735
+   "sales": 666063.51,
+   "late": 0.040423,
+   "negative": 0.109184
   },
   {
    "state": "SC",
    "orders": 3546,
-   "sales": 507012.1300000052,
-   "late": 0.0820642978,
-   "negative": 0.130150611
+   "sales": 507012.13,
+   "late": 0.082064,
+   "negative": 0.130151
   },
   {
    "state": "BA",
    "orders": 3256,
-   "sales": 493584.140000004,
-   "late": 0.1216216216,
-   "negative": 0.1706410653
+   "sales": 493584.14,
+   "late": 0.121622,
+   "negative": 0.170641
   },
   {
    "state": "DF",
    "orders": 2080,
-   "sales": 296498.4099999979,
-   "late": 0.0567307692,
-   "negative": 0.1333333333
+   "sales": 296498.41,
+   "late": 0.056731,
+   "negative": 0.133333
   },
   {
    "state": "ES",
    "orders": 1995,
-   "sales": 268643.4499999973,
-   "late": 0.1072681704,
-   "negative": 0.1381411884
+   "sales": 268643.45,
+   "late": 0.107268,
+   "negative": 0.138141
   },
   {
    "state": "GO",
    "orders": 1957,
-   "sales": 282836.6999999971,
-   "late": 0.065406234,
-   "negative": 0.1336073998
+   "sales": 282836.7,
+   "late": 0.065406,
+   "negative": 0.133607
   },
   {
    "state": "PE",
    "orders": 1593,
-   "sales": 251889.4899999972,
-   "late": 0.0960451977,
-   "negative": 0.1481950602
+   "sales": 251889.49,
+   "late": 0.096045,
+   "negative": 0.148195
   },
   {
    "state": "CE",
    "orders": 1279,
-   "sales": 219757.379999998,
-   "late": 0.1376075059,
-   "negative": 0.17282011
+   "sales": 219757.38,
+   "late": 0.137608,
+   "negative": 0.17282
   },
   {
    "state": "PA",
    "orders": 946,
-   "sales": 174470.5899999988,
-   "late": 0.11205074,
-   "negative": 0.18113612
+   "sales": 174470.59,
+   "late": 0.112051,
+   "negative": 0.181136
   },
   {
    "state": "MT",
    "orders": 886,
-   "sales": 152191.6199999995,
-   "late": 0.0598194131,
-   "negative": 0.1274175199
+   "sales": 152191.62,
+   "late": 0.059819,
+   "negative": 0.127418
   },
   {
    "state": "MA",
    "orders": 717,
    "sales": 117009.38,
-   "late": 0.1743375174,
-   "negative": 0.1994382022
+   "late": 0.174338,
+   "negative": 0.199438
   },
   {
    "state": "MS",
    "orders": 701,
-   "sales": 115429.9699999999,
-   "late": 0.0970042796,
-   "negative": 0.1330472103
+   "sales": 115429.97,
+   "late": 0.097004,
+   "negative": 0.133047
   },
   {
    "state": "PB",
    "orders": 517,
-   "sales": 112586.8199999998,
-   "late": 0.1044487427,
-   "negative": 0.1484375
+   "sales": 112586.82,
+   "late": 0.104449,
+   "negative": 0.148438
   },
   {
    "state": "PI",
    "orders": 476,
-   "sales": 84721.0000000001,
-   "late": 0.1386554622,
-   "negative": 0.161358811
+   "sales": 84721.0,
+   "late": 0.138655,
+   "negative": 0.161359
   },
   {
    "state": "RN",
    "orders": 474,
    "sales": 82105.66,
-   "late": 0.0928270042,
-   "negative": 0.1295116773
+   "late": 0.092827,
+   "negative": 0.129512
   },
   {
    "state": "AL",
    "orders": 397,
    "sales": 78855.72,
-   "late": 0.2141057935,
-   "negative": 0.2131979695
+   "late": 0.214106,
+   "negative": 0.213198
   },
   {
    "state": "SE",
    "orders": 335,
-   "sales": 56574.1900000001,
-   "late": 0.152238806,
-   "negative": 0.1886227545
+   "sales": 56574.19,
+   "late": 0.152239,
+   "negative": 0.188623
   },
   {
    "state": "TO",
    "orders": 274,
-   "sales": 48402.5100000001,
-   "late": 0.098540146,
-   "negative": 0.1208791209
+   "sales": 48402.51,
+   "late": 0.09854,
+   "negative": 0.120879
   },
   {
    "state": "RO",
    "orders": 243,
-   "sales": 45682.7600000001,
-   "late": 0.0288065844,
-   "negative": 0.1198347107
+   "sales": 45682.76,
+   "late": 0.028807,
+   "negative": 0.119835
   },
   {
    "state": "AM",
    "orders": 145,
    "sales": 22155.84,
-   "late": 0.0275862069,
-   "negative": 0.1319444444
+   "late": 0.027586,
+   "negative": 0.131944
   },
   {
    "state": "AC",
@@ -277,165 +287,157 @@
    "state": "AP",
    "orders": 67,
    "sales": 13374.81,
-   "late": 0.0298507463,
-   "negative": 0.0606060606
+   "late": 0.029851,
+   "negative": 0.060606
   },
   {
    "state": "RR",
    "orders": 41,
    "sales": 7057.47,
-   "late": 0.1219512195,
-   "negative": 0.1463414634
+   "late": 0.121951,
+   "negative": 0.146341
   }
  ],
  "by_month": [
   {
    "month": "2017-01-01T00:00:00.000",
    "orders": 750,
-   "sales": 111798.3599999998,
-   "late": 0.0293333333,
-   "negative": 0.1201079622
+   "sales": 111798.36,
+   "late": 0.029333,
+   "negative": 0.120108
   },
   {
    "month": "2017-02-01T00:00:00.000",
    "orders": 1653,
-   "sales": 234223.3999999966,
-   "late": 0.0296430732,
-   "negative": 0.1107729763
+   "sales": 234223.4,
+   "late": 0.029643,
+   "negative": 0.110773
   },
   {
    "month": "2017-03-01T00:00:00.000",
    "orders": 2546,
-   "sales": 359198.8499999999,
-   "late": 0.0455616654,
-   "negative": 0.1135734072
+   "sales": 359198.85,
+   "late": 0.045562,
+   "negative": 0.113573
   },
   {
    "month": "2017-04-01T00:00:00.000",
    "orders": 2303,
-   "sales": 340669.680000001,
-   "late": 0.0655666522,
-   "negative": 0.1292576419
+   "sales": 340669.68,
+   "late": 0.065567,
+   "negative": 0.129258
   },
   {
    "month": "2017-05-01T00:00:00.000",
    "orders": 3545,
-   "sales": 489159.2500000052,
-   "late": 0.0299012694,
-   "negative": 0.1012226329
+   "sales": 489159.25,
+   "late": 0.029901,
+   "negative": 0.101223
   },
   {
    "month": "2017-06-01T00:00:00.000",
    "orders": 3135,
-   "sales": 421923.370000003,
-   "late": 0.0303030303,
-   "negative": 0.1080038573
+   "sales": 421923.37,
+   "late": 0.030303,
+   "negative": 0.108004
   },
   {
    "month": "2017-07-01T00:00:00.000",
    "orders": 3872,
-   "sales": 481604.5200000071,
-   "late": 0.027892562,
-   "negative": 0.1009890682
+   "sales": 481604.52,
+   "late": 0.027893,
+   "negative": 0.100989
   },
   {
    "month": "2017-08-01T00:00:00.000",
    "orders": 4193,
-   "sales": 554699.7000000097,
-   "late": 0.0290961126,
-   "negative": 0.0950780312
+   "sales": 554699.7,
+   "late": 0.029096,
+   "negative": 0.095078
   },
   {
    "month": "2017-09-01T00:00:00.000",
    "orders": 4150,
-   "sales": 607399.6700000102,
-   "late": 0.0438554217,
-   "negative": 0.1032054395
+   "sales": 607399.67,
+   "late": 0.043855,
+   "negative": 0.103205
   },
   {
    "month": "2017-10-01T00:00:00.000",
    "orders": 4478,
-   "sales": 648247.6500000108,
-   "late": 0.0417597142,
-   "negative": 0.1108861898
+   "sales": 648247.65,
+   "late": 0.04176,
+   "negative": 0.110886
   },
   {
    "month": "2017-11-01T00:00:00.000",
    "orders": 7288,
-   "sales": 987648.0700000271,
-   "late": 0.124039517,
-   "negative": 0.1662291005
+   "sales": 987648.07,
+   "late": 0.12404,
+   "negative": 0.166229
   },
   {
    "month": "2017-12-01T00:00:00.000",
    "orders": 5513,
-   "sales": 726033.1900000164,
-   "late": 0.0745510611,
-   "negative": 0.1444790331
+   "sales": 726033.19,
+   "late": 0.074551,
+   "negative": 0.144479
   },
   {
    "month": "2018-01-01T00:00:00.000",
    "orders": 7069,
-   "sales": 924645.0000000297,
-   "late": 0.057009478,
-   "negative": 0.137601597
+   "sales": 924645.0,
+   "late": 0.057009,
+   "negative": 0.137602
   },
   {
    "month": "2018-02-01T00:00:00.000",
    "orders": 6555,
-   "sales": 826437.1300000241,
-   "late": 0.141266209,
-   "negative": 0.1944060243
+   "sales": 826437.13,
+   "late": 0.141266,
+   "negative": 0.194406
   },
   {
    "month": "2018-03-01T00:00:00.000",
    "orders": 7003,
-   "sales": 953356.2500000264,
-   "late": 0.1896330144,
-   "negative": 0.2118595279
+   "sales": 953356.25,
+   "late": 0.189633,
+   "negative": 0.21186
   },
   {
    "month": "2018-04-01T00:00:00.000",
    "orders": 6798,
-   "sales": 973534.0900000235,
-   "late": 0.0450132392,
-   "negative": 0.1180390995
+   "sales": 973534.09,
+   "late": 0.045013,
+   "negative": 0.118039
   },
   {
    "month": "2018-05-01T00:00:00.000",
    "orders": 6749,
-   "sales": 977544.6900000233,
-   "late": 0.065639354,
-   "negative": 0.1078548051
+   "sales": 977544.69,
+   "late": 0.065639,
+   "negative": 0.107855
   },
   {
    "month": "2018-06-01T00:00:00.000",
    "orders": 6096,
-   "sales": 855591.9700000165,
-   "late": 0.0116469816,
-   "negative": 0.0998023715
+   "sales": 855591.97,
+   "late": 0.011647,
+   "negative": 0.099802
   },
   {
    "month": "2018-07-01T00:00:00.000",
    "orders": 6156,
-   "sales": 867486.4700000167,
-   "late": 0.0337881741,
-   "negative": 0.0967636483
+   "sales": 867486.47,
+   "late": 0.033788,
+   "negative": 0.096764
   },
   {
    "month": "2018-08-01T00:00:00.000",
    "orders": 6351,
-   "sales": 838576.6400000214,
-   "late": 0.0618800189,
-   "negative": 0.0954186414
+   "sales": 838576.64,
+   "late": 0.06188,
+   "negative": 0.095419
   }
- ],
- "total": {
-  "orders": 96470,
-  "sales": 13220248.930011654,
-  "late": 0.0677309008,
-  "negative": 0.1284646853,
-  "negatives": 12310.0,
-  "negatives_late": 3986.0
- }
+ ]
 }
