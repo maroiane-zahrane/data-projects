@@ -1,6 +1,6 @@
 # 24 countries, 24 key figures
 
-One country, one public dataset, one figure. Each of them comes from a query in [world.sql](world.sql). `world.py` runs the queries, saves the data in `results/` and draws the charts in `charts/`.
+One country, one public dataset, one figure. Each of them comes from a query in [world.sql](world.sql). `world.py` runs the queries, saves the data in `results/` and draws the charts in `charts/`. Their titles and sources are in `charts.csv`.
 
 ## France, nuclear power
 
