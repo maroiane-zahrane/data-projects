@@ -1,5 +1,7 @@
 # Maroiane Zahrane, data analyst
 
+### [See the interactive portfolio](https://maroiane-zahrane.github.io/data-projects/)
+
 **Power BI dashboards, Excel VBA automation, data quality with SQL and Python.**
 
 Eight problems every company runs into sooner or later, and the solution I built for each, on public data.
