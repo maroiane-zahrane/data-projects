@@ -1,8 +1,8 @@
-![Protection of client data in AI tools](assets/cover.png)
+![Using AI without exposing customers](assets/cover.png)
 
-**Hides client names, bank details and emails in a document before it is sent to an AI such as ChatGPT.**
+**Hides names, bank details and emails in a document before it is sent to an AI such as ChatGPT.**
 
-## 100% of bank details and emails hidden, across 167 invoices
+## 0 leaks of customer bank details, across 167 documents prepared for an AI
 
 **The problem.** Teams paste contracts and invoices into ChatGPT to save time. Client names, bank details and emails go with them.
 

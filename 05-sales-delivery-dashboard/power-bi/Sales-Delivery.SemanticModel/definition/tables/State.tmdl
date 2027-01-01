@@ -1,0 +1,26 @@
+table State
+	lineageTag: c9c62699-5f97-5895-a37b-51dcfcf09293
+
+	column State
+		dataType: string
+		isKey
+		lineageTag: 44a1857b-4c28-57b7-b4e2-8ba77c6a584f
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = User
+
+	partition State = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/maroiane-zahrane/data-projects/main/05-sales-delivery-dashboard/orders.csv"), [Delimiter = ",", Encoding = 65001]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Keep = Table.SelectColumns(Headers, {"state"}),
+				    Unique = Table.Distinct(Keep),
+				    Renamed = Table.RenameColumns(Unique, {{"state", "State"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

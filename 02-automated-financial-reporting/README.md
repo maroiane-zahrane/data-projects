@@ -1,8 +1,8 @@
-![Automation of the financial report](assets/cover.png)
+![Monthly report in one click](assets/cover.png)
 
 **Turns a raw sales file into an Excel report ready for management, with every total checked.**
 
-## 2 s to process one million sales and publish the report
+## 2 seconds to turn one million rows of sales into a finished Excel report
 
 **The problem.** Every month end, someone spends hours pasting figures into Excel. One broken formula and management decides on a wrong number.
 

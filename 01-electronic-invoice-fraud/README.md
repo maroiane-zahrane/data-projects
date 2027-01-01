@@ -1,8 +1,8 @@
-![Detection of fraudulent invoices](assets/cover.png)
+![Detection of fake invoices](assets/cover.png)
 
 **Checks every supplier invoice before payment and blocks those where the bank details or the amount have been changed.**
 
-## 98% of fraudulent invoices blocked, out of 108 simulated cases
+## 98% of fake invoices blocked before payment, in a test with 108 fraud attempts
 
 **The problem.** A scammer intercepts an invoice, swaps the bank details for his own and sends it on. It looks normal, so it gets paid.
 

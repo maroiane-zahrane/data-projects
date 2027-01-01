@@ -1,0 +1,110 @@
+table Orders
+	lineageTag: 7ae8320b-78e8-50f8-a33b-1b1b53a1e22a
+
+	/// Orders delivered
+	measure 'Order count' = COUNTROWS ( Orders )
+		formatString: #,0
+		lineageTag: 11492064-ab3d-5429-bdca-cd6d90ddae5b
+
+	/// Sales in Brazilian reals, delivery fees excluded
+	measure Sales = SUM ( Orders[Amount] )
+		formatString: #,0
+		lineageTag: 3f628f4e-dbeb-5df2-8d20-9d916682f54c
+
+	/// Delivered after the promised date
+	measure 'Late orders' = CALCULATE ( [Order count], Orders[Days late] > 0 ) + 0
+		formatString: #,0
+		lineageTag: 933be09a-029f-5816-94e7-d1734c2e2823
+
+	/// Share of orders delivered late
+	measure 'Late share' = DIVIDE ( [Late orders], [Order count] )
+		formatString: 0.0%
+		lineageTag: c410796c-5bbe-5a44-9a4e-0944d4dbb26a
+
+	/// Orders with a review
+	measure 'Rated orders' = COUNT ( Orders[Rating] )
+		formatString: #,0
+		lineageTag: 94b0516a-369e-5c51-b849-fa19f698b6a7
+
+	/// 1 or 2 stars out of 5
+	measure 'Negative reviews' = CALCULATE ( [Rated orders], Orders[Rating] <= 2, NOT ISBLANK ( Orders[Rating] ) ) + 0
+		formatString: #,0
+		lineageTag: 9819d297-755b-5fb7-8914-31160767ffea
+
+	/// Share of reviews with 1 or 2 stars
+	measure 'Negative share' = DIVIDE ( [Negative reviews], [Rated orders] )
+		formatString: 0%
+		lineageTag: 03ede0c0-f08a-5715-93c0-64c4890a83c9
+
+	/// Same share, late orders only
+	measure 'Negative share when late' = CALCULATE ( [Negative share], Orders[Days late] > 0 )
+		formatString: 0%
+		lineageTag: 546bcaca-d591-505c-b06e-a102829dd9d6
+
+	/// Same share, orders on time
+	measure 'Negative share on time' = CALCULATE ( [Negative share], Orders[Days late] = 0 )
+		formatString: 0%
+		lineageTag: cd387668-1576-5646-9641-2fd1507d5471
+
+	column Ordered
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3c03b165-eb68-5a53-9c26-a4d5a85bb982
+		summarizeBy: none
+		sourceColumn: Ordered
+
+		annotation SummarizationSetBy = User
+
+	column State
+		dataType: string
+		lineageTag: 88d6e0b5-af15-599d-8b8b-e56a3bc83d9e
+		summarizeBy: none
+		sourceColumn: State
+
+		annotation SummarizationSetBy = User
+
+	column Amount
+		dataType: double
+		lineageTag: 62fc7f8b-4acc-5062-8e4c-f77cb8ea2e5c
+		summarizeBy: none
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = User
+
+	column 'Days to deliver'
+		dataType: int64
+		lineageTag: b2092ec4-8a58-55dd-add5-ef0c23f6e2b1
+		summarizeBy: none
+		sourceColumn: Days to deliver
+
+		annotation SummarizationSetBy = User
+
+	column 'Days late'
+		dataType: int64
+		lineageTag: 81be14e7-169c-5231-b02a-435a05e27d5f
+		summarizeBy: none
+		sourceColumn: Days late
+
+		annotation SummarizationSetBy = User
+
+	column Rating
+		dataType: int64
+		lineageTag: 0240eae6-ac2c-58d1-874b-6e7aab5cba73
+		summarizeBy: none
+		sourceColumn: Rating
+
+		annotation SummarizationSetBy = User
+
+	partition Orders = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents("https://raw.githubusercontent.com/maroiane-zahrane/data-projects/main/05-sales-delivery-dashboard/orders.csv"), [Delimiter = ",", Encoding = 65001]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"ordered", type date}, {"state", type text}, {"sales", type number}, {"days_to_deliver", Int64.Type}, {"days_late", Int64.Type}, {"rating", Int64.Type}}, "en-US"),
+				    Renamed = Table.RenameColumns(Typed, {{"ordered", "Ordered"}, {"state", "State"}, {"sales", "Amount"}, {"days_to_deliver", "Days to deliver"}, {"days_late", "Days late"}, {"rating", "Rating"}})
+				in
+				    Renamed
+
+	annotation PBI_ResultType = Table
+

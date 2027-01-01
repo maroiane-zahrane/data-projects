@@ -1,0 +1,45 @@
+table Calendar
+	lineageTag: 9019971a-ceb1-5f63-8378-2430fb72706d
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		lineageTag: f1212c8e-ad7e-50c6-8bec-b7b310d7c40d
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: b997f07a-62e9-55a7-8bb5-ab2209deb7f4
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column Month
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: acaa3949-2bef-560a-abe9-26d609e89baf
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation SummarizationSetBy = User
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Days = List.Dates(#date(2016, 1, 1), 1096, #duration(1, 0, 0, 0)),
+				    AsTable = Table.FromList(Days, Splitter.SplitByNothing(), type table [Date = date]),
+				    AddYear = Table.AddColumn(AsTable, "Year", each Date.Year([Date]), Int64.Type),
+				    AddMonth = Table.AddColumn(AddYear, "Month", each Date.StartOfMonth([Date]), type date)
+				in
+				    AddMonth
+
+	annotation PBI_ResultType = Table
+

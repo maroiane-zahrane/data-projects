@@ -1,14 +1,14 @@
-![Targeting of the most profitable customers](assets/cover.png)
+![Winning back customers before they leave](assets/cover.png)
 
-**Ranks each customer by purchases to show who to retain, who to win back and where to spend the marketing budget.**
+**Sorts customers by their purchases to show who to keep, who to call back and where to spend the marketing budget.**
 
-## 66% of sales come from the 19% of customers identified as the best
+## £247,000 of yearly purchases about to be lost, from 163 good customers spotted in time to call them back
 
 **The problem.** Most companies treat every customer the same way. The best one gets the same offer as the one who will never return.
 
 **What I built.** I scored each customer on three things, the last purchase, how often they buy and how much. Then I compared with the following year.
 
-**The result.** The top 19% did bring in 66% of the next year's sales. 163 good customers were quietly leaving, and could be called back.
+**The result.** 163 good customers had quietly stopped ordering. They were worth £247,000 a year, and the tool gives the list to call back. It also names the best ones, 19% of customers who make 66% of sales.
 
 | **95%** | **25×** | **163** |
 |:---:|:---:|:---:|

@@ -1,14 +1,14 @@
-![Correction of overstated sales](assets/cover.png)
+![Correction of inflated sales](assets/cover.png)
 
-**Finds sales recorded twice in a company's software and restores the real turnover.**
+**Finds sales recorded twice in a company's ERP and restores the real figure before it reaches management.**
 
-## 51% of excess turnover found in a single month
+## £380,000 of sales that did not exist, counted twice by mistake in a single month
 
 **The problem.** One month of sales looked exceptional. On that basis, a company could hire or order too much stock.
 
 **What I built.** I compared every row with all the others and removed the ones recorded twice.
 
-**The result.** The file showed 51% more sales than there really were. Nothing in it gave the error away.
+**The result.** The file showed £1,126,000 of sales. The real figure was £747,000. Nothing in it gave the error away.
 
 | **34,335** | **918** | **173** |
 |:---:|:---:|:---:|

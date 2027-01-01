@@ -1,0 +1,146 @@
+{
+ "products": 3532,
+ "summary": [
+  {
+   "class": "A",
+   "products": 773,
+   "sales": 7254454.660000001,
+   "share_products": 0.2188561721,
+   "share_sales": 0.8002891429,
+   "orders": 329.0
+  },
+  {
+   "class": "B",
+   "products": 1630,
+   "sales": 1719921.1300000006,
+   "share_products": 0.4614949037,
+   "share_sales": 0.1897364132,
+   "orders": 89.0
+  },
+  {
+   "class": "C",
+   "products": 1129,
+   "sales": 90416.2599999998,
+   "share_products": 0.3196489241,
+   "share_sales": 0.0099744439,
+   "orders": 9.0
+  }
+ ],
+ "curve": [
+  0.0,
+  2.2808024592246465e-05,
+  8.089871184634638e-05,
+  0.00018090100588683697,
+  0.0003247244927146459,
+  0.0005249320639407283,
+  0.0007832523858062469,
+  0.0011150470903521753,
+  0.001524311856663059,
+  0.002013535434604926,
+  0.0026238925138939106,
+  0.003380940216935261,
+  0.004291429939642135,
+  0.0053992148667105925,
+  0.006697160802491886,
+  0.008228628918189023,
+  0.01002907286770026,
+  0.012106272200695435,
+  0.01454071966273077,
+  0.017318695137634267,
+  0.020450903779971538,
+  0.023977722688078767,
+  0.02793914505738731,
+  0.03224435027166468,
+  0.03702496186881654,
+  0.04221349015943516,
+  0.04787832501905005,
+  0.054024843294667835,
+  0.06074719717370674,
+  0.06826543031398043,
+  0.0764375924100761
+ ],
+ "top": [
+  {
+   "description": "REGENCY CAKESTAND 3 TIER",
+   "sales": 151159.31,
+   "orders": 2074
+  },
+  {
+   "description": "PARTY BUNTING",
+   "sales": 97452.81,
+   "orders": 1681
+  },
+  {
+   "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "sales": 94201.35,
+   "orders": 2190
+  },
+  {
+   "description": "JUMBO BAG RED RETROSPOT",
+   "sales": 89616.49,
+   "orders": 2064
+  },
+  {
+   "description": "RABBIT NIGHT LIGHT",
+   "sales": 66661.63,
+   "orders": 1009
+  },
+  {
+   "description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+   "sales": 58490.34,
+   "orders": 1070
+  },
+  {
+   "description": "ASSORTED COLOUR BIRD ORNAMENT",
+   "sales": 56299.1,
+   "orders": 1407
+  },
+  {
+   "description": "PICNIC BASKET WICKER SMALL",
+   "sales": 50437.35,
+   "orders": 448
+  }
+ ],
+ "bottom": [
+  {
+   "description": "60 GOLD AND SILVER FAIRY CAKE CASES",
+   "sales": 1.1,
+   "orders": 2
+  },
+  {
+   "description": "CHAMPAGNE TRAY BLANK CARD",
+   "sales": 1.52,
+   "orders": 2
+  },
+  {
+   "description": "BIRD BOX CHRISTMAS TREE DECORATION",
+   "sales": 1.7,
+   "orders": 2
+  },
+  {
+   "description": "3 BIRDS CANVAS SCREEN",
+   "sales": 2.04,
+   "orders": 2
+  },
+  {
+   "description": "ROUND BLUE CLOCK WITH SUCKER",
+   "sales": 2.09,
+   "orders": 3
+  },
+  {
+   "description": "FOLDING CAMPING SCISSOR W/KNIF & S",
+   "sales": 2.16,
+   "orders": 2
+  },
+  {
+   "description": "HAPPY BIRTHDAY CARD STRIPEY TEDDY",
+   "sales": 2.47,
+   "orders": 2
+  },
+  {
+   "description": "FAIRY CAKE NOTEBOOK A5 SIZE",
+   "sales": 2.51,
+   "orders": 2
+  }
+ ]
+}

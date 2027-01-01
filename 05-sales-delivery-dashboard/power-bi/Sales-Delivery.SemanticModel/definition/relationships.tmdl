@@ -1,0 +1,7 @@
+relationship a31bfdd5-edf9-57cc-86f4-7ece3af72c42
+	fromColumn: Orders.Ordered
+	toColumn: Calendar.Date
+
+relationship 1f7edc33-fbeb-596b-9b24-79eda88b653e
+	fromColumn: Orders.State
+	toColumn: State.State
