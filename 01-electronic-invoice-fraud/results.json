@@ -1,0 +1,105 @@
+{
+ "files": 265,
+ "from_pdf": 144,
+ "duplicates_skipped": 5,
+ "unreadable": 2,
+ "by_standard": {
+  "CII / Factur-X": 179,
+  "UBL / Peppol": 51,
+  "ZUGFeRD 1": 22,
+  "FatturaPA (Italy)": 13
+ },
+ "read_seconds": 10.6,
+ "checked_officially": 230,
+ "refused": 51,
+ "refused_pct": 22.2,
+ "top_rules": {
+  "CII-DT-031": 21,
+  "BR-CO-10": 16,
+  "BR-CL-25": 14,
+  "BR-16": 14,
+  "BR-S-08": 9,
+  "BR-12": 7
+ },
+ "base_invoices": 40,
+ "test_invoices": 308,
+ "money": {
+  "n": 108.0,
+  "stopped_by_validator": 0.0,
+  "stopped_by_erp": 106.0,
+  "stopped_by_either": 106.0
+ },
+ "file": {
+  "n": 160.0,
+  "stopped_by_validator": 160.0,
+  "stopped_by_erp": 38.0,
+  "stopped_by_either": 160.0
+ },
+ "false_alarms": 0,
+ "clean": 40,
+ "faults": [
+  {
+   "kind": "file",
+   "fault": "Supplier name missing",
+   "n": 40,
+   "stopped_by_validator": 40.0,
+   "stopped_by_erp": 0.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": NaN
+  },
+  {
+   "kind": "file",
+   "fault": "Total does not add up",
+   "n": 40,
+   "stopped_by_validator": 40.0,
+   "stopped_by_erp": 38.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": NaN
+  },
+  {
+   "kind": "file",
+   "fault": "Unknown currency code",
+   "n": 40,
+   "stopped_by_validator": 40.0,
+   "stopped_by_erp": 0.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": NaN
+  },
+  {
+   "kind": "file",
+   "fault": "VAT amount altered",
+   "n": 40,
+   "stopped_by_validator": 40.0,
+   "stopped_by_erp": 0.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": NaN
+  },
+  {
+   "kind": "money",
+   "fault": "Bank account replaced",
+   "n": 28,
+   "stopped_by_validator": 0.0,
+   "stopped_by_erp": 26.0,
+   "stopped_by_either": 26.0,
+   "amount_saved": 3685234.0
+  },
+  {
+   "kind": "money",
+   "fault": "Double the quantity ordered",
+   "n": 40,
+   "stopped_by_validator": 0.0,
+   "stopped_by_erp": 40.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": 7413818.0
+  },
+  {
+   "kind": "money",
+   "fault": "Same invoice sent twice",
+   "n": 40,
+   "stopped_by_validator": 0.0,
+   "stopped_by_erp": 40.0,
+   "stopped_by_either": 40.0,
+   "amount_saved": 3706909.0
+  }
+ ]
+}

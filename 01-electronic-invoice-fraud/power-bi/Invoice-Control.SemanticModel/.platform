@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Invoice-Control"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5294e8da-dc98-53e2-bf01-eeb451cf457c"
+  }
+}

@@ -1,0 +1,40 @@
+table Scenario
+	lineageTag: e27f5b80-146a-55c4-ba9b-66a2f4583cbb
+
+	column Scenario
+		dataType: string
+		isKey
+		lineageTag: d3262d25-7ef4-584d-a315-d1050b0161bd
+		summarizeBy: none
+		sourceColumn: Scenario
+		sortByColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	column Family
+		dataType: string
+		lineageTag: 0424e68a-8331-5656-ad97-487f999745a5
+		summarizeBy: none
+		sourceColumn: Family
+
+		annotation SummarizationSetBy = User
+
+	column Order
+		dataType: int64
+		lineageTag: bb900021-2b3f-525b-838c-feae31ae00d6
+		summarizeBy: none
+		sourceColumn: Order
+
+		annotation SummarizationSetBy = User
+
+	partition Scenario = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("bZC9bsMwDIRfhdCcpb/pmqIoMhZI2sXwwEhEK0QmXYpq4LePZSFDkWx3vO8Igl3ndjgQRP6T6AkysYGdZulW4D5wGpaB4lj9netX0LlX5COg91LmTGlM6Cnc4u8b/yblkAjsh+C3IFu0CUQD6e3WQ2vtxTBBEMrAYoAhQFny9zgvI1XR6h4b/bXZAw7LRZjssvo/+tTQTz6ynBh8USX2E3gJdE0/N3pXxjFFUuD6pyHmHPn7ml43eitM2S7vrEGbVPXi+v4M", BinaryEncoding.Base64), Compression.Deflate)), {"Scenario", "Family", "Order"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Scenario", type text}, {"Family", type text}, {"Order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,81 @@
+table Test
+	lineageTag: 63202cc9-987c-5541-8179-9f91bf7f57ec
+
+	/// Every scenario played on every compliant invoice
+	measure 'Invoices tested' = COUNTROWS ( Test )
+		formatString: #,0
+		lineageTag: 2ef53e79-d35c-53b1-966a-dad651837dbc
+
+	/// Duplicates, replaced bank accounts and inflated quantities
+	measure 'Payment traps sent' = CALCULATE ( [Invoices tested], Scenario[Family] = "Payment trap" )
+		formatString: #,0
+		lineageTag: 4e2fbf4e-e095-5910-bf69-2ab49c8eb43e
+
+	/// What the official check catches
+	measure 'Traps stopped by validator' = CALCULATE ( [Invoices tested], Scenario[Family] = "Payment trap", Test[Accepted by validator] = FALSE () ) + 0
+		formatString: #,0
+		lineageTag: dcdaff19-b923-5371-a44f-da42750bc1c8
+
+	/// What the four SQL controls catch
+	measure 'Traps stopped by ERP' = CALCULATE ( [Invoices tested], Scenario[Family] = "Payment trap", Test[Blocked by ERP controls] = TRUE () ) + 0
+		formatString: #,0
+		lineageTag: 7afb92a8-e21e-5fe1-935c-262ddeec7296
+
+	/// Share of payment traps stopped
+	measure 'Detection rate' = DIVIDE ( [Traps stopped by ERP], [Payment traps sent] )
+		formatString: 0%
+		lineageTag: e9727f65-94ac-535e-a3ac-aa4c73f62fdd
+
+	/// False alarms
+	measure 'Honest invoices blocked' = CALCULATE ( [Invoices tested], Scenario[Family] = "Honest", Test[Blocked by ERP controls] = TRUE () ) + 0
+		formatString: #,0
+		lineageTag: 7835eb49-108a-5436-a1bd-3ff4227a0bfb
+
+	/// Both lines of defence together
+	measure 'Stopped by either' = CALCULATE ( [Invoices tested], FILTER ( Test, NOT Test[Accepted by validator] || Test[Blocked by ERP controls] ) ) + 0
+		formatString: #,0
+		lineageTag: ceb0bfc7-5a72-538e-ba18-d1297e7d0a34
+
+	column Invoice
+		dataType: int64
+		lineageTag: ac04c4ef-3ea0-5aad-b472-7fffe1c6b9b0
+		summarizeBy: none
+		sourceColumn: Invoice
+
+		annotation SummarizationSetBy = User
+
+	column Scenario
+		dataType: string
+		lineageTag: afa61606-cb7a-5447-b39e-205eb042505a
+		summarizeBy: none
+		sourceColumn: Scenario
+
+		annotation SummarizationSetBy = User
+
+	column 'Accepted by validator'
+		dataType: boolean
+		lineageTag: 8ca69793-cfe5-5c30-8dc3-45d825a451c7
+		summarizeBy: none
+		sourceColumn: Accepted by validator
+
+		annotation SummarizationSetBy = User
+
+	column 'Blocked by ERP controls'
+		dataType: boolean
+		lineageTag: 573d879b-a640-5ed4-8b60-7b6abaa1173a
+		summarizeBy: none
+		sourceColumn: Blocked by ERP controls
+
+		annotation SummarizationSetBy = User
+
+	partition Test = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("nZpNb9tGGIT/CuFzDno/VuQeE/TQe5NcghxYiU0Ey6QrUQ3y72tXSpvCSLDP3ASYC4vziO/OzPLDh7vN3avu7u2yjsduv0znbl7Wbtzvu8vj8x/+GI/n6fnDerpMdx9fdbcF71+/7caH5TI/XXxcp9O0/9/V1w//Xf5uvp+XL3O3u5xO07z72u2W/fTTFb9dHh+Ph+nUzePD1D0czufD/OnnK54vPMx/LYfd1J2np2+2fnn6+O+Xf3kTb8b5vht3u39u4zQ9Hsfd9T5+cP0vy+X349Stn6fuz8s4r4f1a7ec9t/u/gerfl3m6bx++2bfX/jdHRilYIyCYQqGKRimYJCCSRSsmYJTCs4oOKbgmIJjCi6p6s2qBlU1mKqBVQ2samBVQ1I1mlUtVNXCVC1Y1YJVLVjVIqlamlWtVNXKVK1Y1YpVrVjVCudwlSjU9t0QD2KDk9j4KDY+i40PY9OmsbWPY8Pz2OBANj6RjY9k4zP5uoQYDm2KW/sYt8Q0EtJITiM5jeQ0UhM328XFm6TBXdL4Nml8nzS+UZq2U1r7VmlbLO4Wirvl4m65uFsu7pbOka1GY9tOo8c0ekij5zR6TqPnNHpKo9do9O1BEud5h4HeeaJ3HumdZ3rXQrqDlD5gcQco7sDFHbi4Axd3gD/16wJOY2imMeACcYAN4sArxIF3iAMvEQfaIg5ajTiAHtF4k2i0SzShTTShTzShUbS2TvHlv+HbgRnAwm0+9vmK0VecvmL1r2vIHq2mAxIPnFNxSsUFKi5QcYGKYyouUnFChVtZp17WBTPrgpt1wc66aE+93Z9a5Q1bpRVbFTq2KpRsVWjZqlizVdCzVV60Vdq0VaFqq0LXVoWyrYrlWW1vz3yDS4jbEhAGNryGuK1hcWDDi4jbGhIINloVcVvXSKVyKpVSqQKVKlCpApVKTehtiYClglIieCsRtJYIoZcIoZgIoZmg9b+L/b+DAwDnJbXTltqFmtqFntqFovq2BlEpIpX2ctuDPytBn5UQnpUQnpUQnpXAz0qIz0qAZyWSU0lKJQUqKVBJgUpiKilSSUCFT7CgEyyECRbCBAthggWeYCFOsCATjFvjoNY4BGscgjUOwRoHtsYhWuMA1jh6TqWnVHqBSi9Q6QUqPabSi1TAcV3wI6WgZ0ohHCqFcKoUwrFS4HOlEA+Wov1kybPxLOPlGoAlhYPUFE5SUzhKTfqC9G0Fx5Lg+DX5a9JJX5RO4VXpFF6WTuF16esaREV8xTodUOGBJWlgSSGwpBBYUggsiQNLioElQWDJFEYYTSwpJJYUEksKiSVxYkkxsSRILMkTS9LEkkJiSSGxpJBYEieWFBNLgsSS3Bsn9cYpeOMUvHEK3jixN07RGyfwxsm9cVJvnII3TsEbp+CNE3vjFL1xAm9cuAkr1IQVwYQVwYQVwYQV0VIVYKkKt1SFWqoiWKoiWKoiWKoiGqTSZpA+/g0=", BinaryEncoding.Base64), Compression.Deflate)), {"Invoice", "Scenario", "Accepted by validator", "Blocked by ERP controls"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"Invoice", Int64.Type}, {"Scenario", type text}, {"Accepted by validator", type logical}, {"Blocked by ERP controls", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

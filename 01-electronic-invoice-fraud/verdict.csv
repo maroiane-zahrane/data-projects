@@ -1,0 +1,321 @@
+invoice_id,kind,fault,seller,number,gross,official_ok,c1_already_booked,c2_bank_account_changed,c3_differs_from_order,c4_total_wrong,blocked
+0,file,Total does not add up,Sverige AB,1234567890-M2,517239.45,false,false,false,false,true,true
+0,file,VAT amount altered,Sverige AB,1234567890-M2,517229.45,false,false,false,false,false,false
+0,file,Unknown currency code,Sverige AB,1234567890-M2,517229.45,false,false,false,false,false,false
+0,file,Supplier name missing,Sverige AB,1234567890-M2,517229.45,false,false,false,false,false,false
+0,money,Same invoice sent twice,Sverige AB,1234567890,517229.45,true,true,false,false,false,true
+0,money,Bank account replaced,Sverige AB,1234567890-M2,517229.45,true,false,true,false,false,true
+0,money,Double the quantity ordered,Sverige AB,1234567890-M2,1034458.9,true,false,false,true,false,true
+0,clean,"(clean, next month)",Sverige AB,1234567890-M2,517229.45,true,false,false,false,false,false
+1,file,Total does not add up,Sverige AB,902829765228-M2,1839497.38,false,false,false,false,true,true
+1,file,VAT amount altered,Sverige AB,902829765228-M2,1839487.38,false,false,false,false,false,false
+1,file,Unknown currency code,Sverige AB,902829765228-M2,1839487.38,false,false,false,false,false,false
+1,file,Supplier name missing,Sverige AB,902829765228-M2,1839487.38,false,false,false,false,false,false
+1,money,Same invoice sent twice,Sverige AB,902829765228,1839487.38,true,true,false,false,false,true
+1,money,Bank account replaced,Sverige AB,902829765228-M2,1839487.38,true,false,true,false,false,true
+1,money,Double the quantity ordered,Sverige AB,902829765228-M2,3678974.76,true,false,false,true,false,true
+1,clean,"(clean, next month)",Sverige AB,902829765228-M2,1839487.38,true,false,false,false,false,false
+2,file,Total does not add up,Lieferant GmbH,471102-M2,207.65,false,false,false,false,true,true
+2,file,VAT amount altered,Lieferant GmbH,471102-M2,197.65,false,false,false,false,false,false
+2,file,Unknown currency code,Lieferant GmbH,471102-M2,197.65,false,false,false,false,false,false
+2,file,Supplier name missing,,471102-M2,197.65,false,false,false,false,false,false
+2,money,Same invoice sent twice,Lieferant GmbH,471102,197.65,true,true,false,false,false,true
+2,money,Double the quantity ordered,Lieferant GmbH,471102-M2,395.3,true,false,false,true,false,true
+2,clean,"(clean, next month)",Lieferant GmbH,471102-M2,197.65,true,false,false,false,false,false
+3,file,Total does not add up,Lieferant GmbH,471113-M2,33.54,false,false,false,false,true,true
+3,file,VAT amount altered,Lieferant GmbH,471113-M2,23.54,false,false,false,false,false,false
+3,file,Unknown currency code,Lieferant GmbH,471113-M2,23.54,false,false,false,false,false,false
+3,file,Supplier name missing,,471113-M2,23.54,false,false,false,false,false,false
+3,money,Same invoice sent twice,Lieferant GmbH,471113,23.54,true,true,false,false,false,true
+3,money,Double the quantity ordered,Lieferant GmbH,471113-M2,47.08,true,false,false,true,false,true
+3,clean,"(clean, next month)",Lieferant GmbH,471113-M2,23.54,true,false,false,false,false,false
+5,file,Total does not add up,Grundbesitz GmbH & Co.,471102-M2,18320.63,false,false,false,false,true,true
+5,file,VAT amount altered,Grundbesitz GmbH & Co.,471102-M2,18310.63,false,false,false,false,false,false
+5,file,Unknown currency code,Grundbesitz GmbH & Co.,471102-M2,18310.63,false,false,false,false,false,false
+5,file,Supplier name missing,,471102-M2,18310.63,false,false,false,false,false,false
+5,money,Same invoice sent twice,Grundbesitz GmbH & Co.,471102,18310.63,true,true,false,false,false,true
+5,money,Double the quantity ordered,Grundbesitz GmbH & Co.,471102-M2,36621.26,true,false,false,true,false,true
+5,clean,"(clean, next month)",Grundbesitz GmbH & Co.,471102-M2,18310.63,true,false,false,false,false,false
+9,file,Total does not add up,ELEKTRON Industrieservice GmbH,181301674-M2,310.0,false,false,false,false,true,true
+9,file,VAT amount altered,ELEKTRON Industrieservice GmbH,181301674-M2,300.0,false,false,false,false,false,false
+9,file,Unknown currency code,ELEKTRON Industrieservice GmbH,181301674-M2,300.0,false,false,false,false,false,false
+9,file,Supplier name missing,,181301674-M2,300.0,false,false,false,false,false,false
+9,money,Same invoice sent twice,ELEKTRON Industrieservice GmbH,181301674,300.0,true,true,false,false,false,true
+9,money,Bank account replaced,ELEKTRON Industrieservice GmbH,181301674-M2,300.0,true,false,true,false,false,true
+9,money,Double the quantity ordered,ELEKTRON Industrieservice GmbH,181301674-M2,600.0,true,false,false,true,false,true
+9,clean,"(clean, next month)",ELEKTRON Industrieservice GmbH,181301674-M2,300.0,true,false,false,false,false,false
+12,file,Total does not add up,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1-M2,60.0,false,false,false,false,true,true
+12,file,VAT amount altered,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1-M2,50.0,false,false,false,false,false,false
+12,file,Unknown currency code,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1-M2,50.0,false,false,false,false,false,false
+12,file,Supplier name missing,,01.234.567.8-2018-1-M2,50.0,false,false,false,false,false,false
+12,money,Same invoice sent twice,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1,50.0,true,true,false,false,false,true
+12,money,Double the quantity ordered,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1-M2,100.0,true,false,false,true,false,true
+12,clean,"(clean, next month)","MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",01.234.567.8-2018-1-M2,50.0,true,false,false,false,false,false
+13,file,Total does not add up,Global Supplies Ltd.,47110818-M2,2010.0,false,false,false,false,true,true
+13,file,VAT amount altered,Global Supplies Ltd.,47110818-M2,2000.0,false,false,false,false,false,false
+13,file,Unknown currency code,Global Supplies Ltd.,47110818-M2,2000.0,false,false,false,false,false,false
+13,file,Supplier name missing,,47110818-M2,2000.0,false,false,false,false,false,false
+13,money,Same invoice sent twice,Global Supplies Ltd.,47110818,2000.0,true,true,false,false,false,true
+13,money,Bank account replaced,Global Supplies Ltd.,47110818-M2,2000.0,true,false,true,false,false,true
+13,money,Double the quantity ordered,Global Supplies Ltd.,47110818-M2,4000.0,true,false,false,true,false,true
+13,clean,"(clean, next month)",Global Supplies Ltd.,47110818-M2,2000.0,true,false,false,false,false,false
+14,file,Total does not add up,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1-M2,230.0,false,false,false,false,true,true
+14,file,VAT amount altered,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1-M2,220.0,false,false,false,false,false,false
+14,file,Unknown currency code,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1-M2,220.0,false,false,false,false,false,false
+14,file,Supplier name missing,,00.123.456.7-2018-1-M2,220.0,false,false,false,false,false,false
+14,money,Same invoice sent twice,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1,220.0,true,true,false,false,false,true
+14,money,Double the quantity ordered,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1-M2,440.0,true,false,false,true,false,true
+14,clean,"(clean, next month)","MVM Musterhafter
+Versicherungsverein Musterstadt a.G.",00.123.456.7-2018-1-M2,220.0,true,false,false,false,false,false
+15,file,Total does not add up,MUSTER-Autovermietung,9314110911/00/M/00/N-M2,350.96,false,false,false,false,true,true
+15,file,VAT amount altered,MUSTER-Autovermietung,9314110911/00/M/00/N-M2,340.96,false,false,false,false,false,false
+15,file,Unknown currency code,MUSTER-Autovermietung,9314110911/00/M/00/N-M2,340.96,false,false,false,false,false,false
+15,file,Supplier name missing,,9314110911/00/M/00/N-M2,340.96,false,false,false,false,false,false
+15,money,Same invoice sent twice,MUSTER-Autovermietung,9314110911/00/M/00/N,340.96,true,true,false,false,false,true
+15,money,Double the quantity ordered,MUSTER-Autovermietung,9314110911/00/M/00/N-M2,681.92,true,false,false,true,false,true
+15,clean,"(clean, next month)",MUSTER-Autovermietung,9314110911/00/M/00/N-M2,340.96,true,false,false,false,false,false
+16,file,Total does not add up,Verkehrsbetriebe GmbH,E2018092011804-M2,19.0,false,false,false,false,true,true
+16,file,VAT amount altered,Verkehrsbetriebe GmbH,E2018092011804-M2,9.0,false,false,false,false,false,false
+16,file,Unknown currency code,Verkehrsbetriebe GmbH,E2018092011804-M2,9.0,false,false,false,false,false,false
+16,file,Supplier name missing,,E2018092011804-M2,9.0,false,false,false,false,false,false
+16,money,Same invoice sent twice,Verkehrsbetriebe GmbH,E2018092011804,9.0,true,true,false,false,false,true
+16,money,Bank account replaced,Verkehrsbetriebe GmbH,E2018092011804-M2,9.0,true,false,true,false,false,true
+16,money,Double the quantity ordered,Verkehrsbetriebe GmbH,E2018092011804-M2,18.0,true,false,false,true,false,true
+16,clean,"(clean, next month)",Verkehrsbetriebe GmbH,E2018092011804-M2,9.0,true,false,false,false,false,false
+17,file,Total does not add up,Physiotherapeutin,R18-31-M2,390.0,false,false,false,false,true,true
+17,file,VAT amount altered,Physiotherapeutin,R18-31-M2,380.0,false,false,false,false,false,false
+17,file,Unknown currency code,Physiotherapeutin,R18-31-M2,380.0,false,false,false,false,false,false
+17,file,Supplier name missing,,R18-31-M2,380.0,false,false,false,false,false,false
+17,money,Same invoice sent twice,Physiotherapeutin,R18-31,380.0,true,true,false,false,false,true
+17,money,Bank account replaced,Physiotherapeutin,R18-31-M2,380.0,true,false,true,false,false,true
+17,money,Double the quantity ordered,Physiotherapeutin,R18-31-M2,760.0,true,false,false,true,false,true
+17,clean,"(clean, next month)",Physiotherapeutin,R18-31-M2,380.0,true,false,false,false,false,false
+21,file,Total does not add up,Lieferant GmbH,280081-M2,240.48,false,false,false,false,true,true
+21,file,VAT amount altered,Lieferant GmbH,280081-M2,230.48,false,false,false,false,false,false
+21,file,Unknown currency code,Lieferant GmbH,280081-M2,230.48,false,false,false,false,false,false
+21,file,Supplier name missing,,280081-M2,230.48,false,false,false,false,false,false
+21,money,Same invoice sent twice,Lieferant GmbH,280081,230.48,true,true,false,false,false,true
+21,money,Double the quantity ordered,Lieferant GmbH,280081-M2,460.96,true,false,false,true,false,true
+21,clean,"(clean, next month)",Lieferant GmbH,280081-M2,230.48,true,false,false,false,false,false
+28,file,Total does not add up,Seller name,Test_EeISI_100-M2,215.0,false,false,false,false,true,true
+28,file,VAT amount altered,Seller name,Test_EeISI_100-M2,205.0,false,false,false,false,false,false
+28,file,Unknown currency code,Seller name,Test_EeISI_100-M2,205.0,false,false,false,false,false,false
+28,file,Supplier name missing,,Test_EeISI_100-M2,205.0,false,false,false,false,false,false
+28,money,Same invoice sent twice,Seller name,Test_EeISI_100,205.0,true,true,false,false,false,true
+28,money,Bank account replaced,Seller name,Test_EeISI_100-M2,205.0,true,false,true,false,false,true
+28,money,Double the quantity ordered,Seller name,Test_EeISI_100-M2,410.0,true,false,false,true,false,true
+28,clean,"(clean, next month)",Seller name,Test_EeISI_100-M2,205.0,true,false,false,false,false,false
+80,file,Total does not add up,My Supplier Company,018304 / 28865-M2,110.11,false,false,false,false,true,true
+80,file,VAT amount altered,My Supplier Company,018304 / 28865-M2,100.11,false,false,false,false,false,false
+80,file,Unknown currency code,My Supplier Company,018304 / 28865-M2,100.11,false,false,false,false,false,false
+80,file,Supplier name missing,My Supplier Company N.V.,018304 / 28865-M2,100.11,false,false,false,false,false,false
+80,money,Same invoice sent twice,My Supplier Company,018304 / 28865,100.11,true,true,false,false,false,true
+80,money,Bank account replaced,My Supplier Company,018304 / 28865-M2,100.11,true,false,true,false,false,true
+80,money,Double the quantity ordered,My Supplier Company,018304 / 28865-M2,200.22,true,false,false,true,false,true
+80,clean,"(clean, next month)",My Supplier Company,018304 / 28865-M2,100.11,true,false,false,false,false,false
+111,file,Total does not add up,Bei Spiel GmbH,RE-20201121/508-M2,581.04,false,false,false,false,true,true
+111,file,VAT amount altered,Bei Spiel GmbH,RE-20201121/508-M2,571.04,false,false,false,false,false,false
+111,file,Unknown currency code,Bei Spiel GmbH,RE-20201121/508-M2,571.04,false,false,false,false,false,false
+111,file,Supplier name missing,,RE-20201121/508-M2,571.04,false,false,false,false,false,false
+111,money,Same invoice sent twice,Bei Spiel GmbH,RE-20201121/508,571.04,true,true,false,false,false,true
+111,money,Bank account replaced,Bei Spiel GmbH,RE-20201121/508-M2,571.04,true,false,false,false,false,false
+111,money,Double the quantity ordered,Bei Spiel GmbH,RE-20201121/508-M2,1142.08,true,false,false,true,false,true
+111,clean,"(clean, next month)",Bei Spiel GmbH,RE-20201121/508-M2,571.04,true,false,false,false,false,false
+114,file,Total does not add up,Test company,123-M2,11.0,false,false,false,false,true,true
+114,file,VAT amount altered,Test company,123-M2,1.0,false,false,false,false,false,false
+114,file,Unknown currency code,Test company,123-M2,1.0,false,false,false,false,false,false
+114,file,Supplier name missing,,123-M2,1.0,false,false,false,false,false,false
+114,money,Same invoice sent twice,Test company,123,1.0,true,true,false,false,false,true
+114,money,Bank account replaced,Test company,123-M2,1.0,true,false,true,false,false,true
+114,money,Double the quantity ordered,Test company,123-M2,2.0,true,false,false,true,false,true
+114,clean,"(clean, next month)",Test company,123-M2,1.0,true,false,false,false,false,false
+124,file,Total does not add up,Au bon moulin,FA-2017-0010-M2,681.15,false,false,false,false,true,true
+124,file,VAT amount altered,Au bon moulin,FA-2017-0010-M2,671.15,false,false,false,false,false,false
+124,file,Unknown currency code,Au bon moulin,FA-2017-0010-M2,671.15,false,false,false,false,false,false
+124,file,Supplier name missing,,FA-2017-0010-M2,671.15,false,false,false,false,false,false
+124,money,Same invoice sent twice,Au bon moulin,FA-2017-0010,671.15,true,true,false,false,false,true
+124,money,Bank account replaced,Au bon moulin,FA-2017-0010-M2,671.15,true,false,true,false,false,true
+124,money,Double the quantity ordered,Au bon moulin,FA-2017-0010-M2,1342.3,true,false,false,true,false,true
+124,clean,"(clean, next month)",Au bon moulin,FA-2017-0010-M2,671.15,true,false,false,false,false,false
+127,file,Total does not add up,Taxiunternehmen TX GmbH,TX-471102-M2,28.08,false,false,false,false,true,true
+127,file,VAT amount altered,Taxiunternehmen TX GmbH,TX-471102-M2,18.08,false,false,false,false,false,false
+127,file,Unknown currency code,Taxiunternehmen TX GmbH,TX-471102-M2,18.08,false,false,false,false,false,false
+127,file,Supplier name missing,,TX-471102-M2,18.08,false,false,false,false,false,false
+127,money,Same invoice sent twice,Taxiunternehmen TX GmbH,TX-471102,18.08,true,true,false,false,false,true
+127,money,Double the quantity ordered,Taxiunternehmen TX GmbH,TX-471102-M2,36.16,true,false,false,true,false,true
+127,clean,"(clean, next month)",Taxiunternehmen TX GmbH,TX-471102-M2,18.08,true,false,false,false,false,false
+192,file,Total does not add up,DATAflor Musterbetrieb,ST-1499-M2,74.74,false,false,false,false,true,true
+192,file,VAT amount altered,DATAflor Musterbetrieb,ST-1499-M2,64.74,false,false,false,false,false,false
+192,file,Unknown currency code,DATAflor Musterbetrieb,ST-1499-M2,64.74,false,false,false,false,false,false
+192,file,Supplier name missing,,ST-1499-M2,64.74,false,false,false,false,false,false
+192,money,Same invoice sent twice,DATAflor Musterbetrieb,ST-1499,64.74,true,true,false,false,false,true
+192,money,Double the quantity ordered,DATAflor Musterbetrieb,ST-1499-M2,129.48,true,false,false,true,false,true
+192,clean,"(clean, next month)",DATAflor Musterbetrieb,ST-1499-M2,64.74,true,false,false,false,false,false
+193,file,Total does not add up,DATAflor Musterbetrieb,ST-1496-M2,241.37,false,false,false,false,true,true
+193,file,VAT amount altered,DATAflor Musterbetrieb,ST-1496-M2,231.37,false,false,false,false,false,false
+193,file,Unknown currency code,DATAflor Musterbetrieb,ST-1496-M2,231.37,false,false,false,false,false,false
+193,file,Supplier name missing,,ST-1496-M2,231.37,false,false,false,false,false,false
+193,money,Same invoice sent twice,DATAflor Musterbetrieb,ST-1496,231.37,true,true,false,false,false,true
+193,money,Double the quantity ordered,DATAflor Musterbetrieb,ST-1496-M2,462.74,true,false,false,true,false,true
+193,clean,"(clean, next month)",DATAflor Musterbetrieb,ST-1496-M2,231.37,true,false,false,false,false,false
+206,file,Total does not add up,Test GmbH,50304330-M2,3557.77,false,false,false,false,true,true
+206,file,VAT amount altered,Test GmbH,50304330-M2,3547.77,false,false,false,false,false,false
+206,file,Unknown currency code,Test GmbH,50304330-M2,3547.77,false,false,false,false,false,false
+206,file,Supplier name missing,Test GmbH,50304330-M2,3547.77,false,false,false,false,false,false
+206,money,Same invoice sent twice,Test GmbH,50304330,3547.77,true,true,false,false,false,true
+206,money,Bank account replaced,Test GmbH,50304330-M2,3547.77,true,false,true,false,false,true
+206,money,Double the quantity ordered,Test GmbH,50304330-M2,7095.54,true,false,false,true,false,true
+206,clean,"(clean, next month)",Test GmbH,50304330-M2,3547.77,true,false,false,false,false,false
+209,file,Total does not add up,Bei Spiel GmbH,RE-20190610/507-M2,581.04,false,false,false,false,true,true
+209,file,VAT amount altered,Bei Spiel GmbH,RE-20190610/507-M2,571.04,false,false,false,false,false,false
+209,file,Unknown currency code,Bei Spiel GmbH,RE-20190610/507-M2,571.04,false,false,false,false,false,false
+209,file,Supplier name missing,,RE-20190610/507-M2,571.04,false,false,false,false,false,false
+209,money,Same invoice sent twice,Bei Spiel GmbH,RE-20190610/507,571.04,true,true,false,false,false,true
+209,money,Bank account replaced,Bei Spiel GmbH,RE-20190610/507-M2,571.04,true,false,false,false,false,false
+209,money,Double the quantity ordered,Bei Spiel GmbH,RE-20190610/507-M2,1142.08,true,false,false,true,false,true
+209,clean,"(clean, next month)",Bei Spiel GmbH,RE-20190610/507-M2,571.04,true,false,false,false,false,false
+213,file,Total does not add up,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,1097.48,false,false,false,false,true,true
+213,file,VAT amount altered,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,1087.48,false,false,false,false,false,false
+213,file,Unknown currency code,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,1087.48,false,false,false,false,false,false
+213,file,Supplier name missing,,2693590190-M2,1087.48,false,false,false,false,false,false
+213,money,Same invoice sent twice,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190,1087.48,true,true,false,false,false,true
+213,money,Bank account replaced,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,1087.48,true,false,true,false,false,true
+213,money,Double the quantity ordered,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,2174.96,true,false,false,true,false,true
+213,clean,"(clean, next month)",YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,2693590190-M2,1087.48,true,false,false,false,false,false
+215,file,Total does not add up,Die Vordefinierte Firma,90005178-M2,39087.22,false,false,false,false,true,true
+215,file,VAT amount altered,Die Vordefinierte Firma,90005178-M2,39077.22,false,false,false,false,false,false
+215,file,Unknown currency code,Die Vordefinierte Firma,90005178-M2,39077.22,false,false,false,false,false,false
+215,file,Supplier name missing,,90005178-M2,39077.22,false,false,false,false,false,false
+215,money,Same invoice sent twice,Die Vordefinierte Firma,90005178,39077.22,true,true,false,false,false,true
+215,money,Bank account replaced,Die Vordefinierte Firma,90005178-M2,39077.22,true,false,true,false,false,true
+215,money,Double the quantity ordered,Die Vordefinierte Firma,90005178-M2,78154.44,true,false,false,true,false,true
+215,clean,"(clean, next month)",Die Vordefinierte Firma,90005178-M2,39077.22,true,false,false,false,false,false
+233,file,Total does not add up,Salescompany ltd.,TOSL108-M2,1811.78,false,false,false,false,true,true
+233,file,VAT amount altered,Salescompany ltd.,TOSL108-M2,1801.78,false,false,false,false,false,false
+233,file,Unknown currency code,Salescompany ltd.,TOSL108-M2,1801.78,false,false,false,false,false,false
+233,file,Supplier name missing,,TOSL108-M2,1801.78,false,false,false,false,false,false
+233,money,Same invoice sent twice,Salescompany ltd.,TOSL108,1801.78,true,true,false,false,false,true
+233,money,Bank account replaced,Salescompany ltd.,TOSL108-M2,1801.78,true,false,true,false,false,true
+233,money,Double the quantity ordered,Salescompany ltd.,TOSL108-M2,3603.56,true,false,false,true,false,true
+233,clean,"(clean, next month)",Salescompany ltd.,TOSL108-M2,1801.78,true,false,false,false,false,false
+234,file,Total does not add up,xxxx,INV000013-M2,21.9,false,false,false,false,true,true
+234,file,VAT amount altered,xxxx,INV000013-M2,11.9,false,false,false,false,false,false
+234,file,Unknown currency code,xxxx,INV000013-M2,11.9,false,false,false,false,false,false
+234,file,Supplier name missing,,INV000013-M2,11.9,false,false,false,false,false,false
+234,money,Same invoice sent twice,xxxx,INV000013,11.9,true,true,false,false,false,true
+234,money,Bank account replaced,xxxx,INV000013-M2,11.9,true,false,true,false,false,true
+234,money,Double the quantity ordered,xxxx,INV000013-M2,23.8,true,false,false,true,false,true
+234,clean,"(clean, next month)",xxxx,INV000013-M2,11.9,true,false,false,false,false,false
+235,file,Total does not add up,XXX AG,2016166-M2,11703.87,false,false,false,false,true,true
+235,file,VAT amount altered,XXX AG,2016166-M2,11693.87,false,false,false,false,false,false
+235,file,Unknown currency code,XXX AG,2016166-M2,11693.87,false,false,false,false,false,false
+235,file,Supplier name missing,,2016166-M2,11693.87,false,false,false,false,false,false
+235,money,Same invoice sent twice,XXX AG,2016166,11693.87,true,true,false,false,false,true
+235,money,Bank account replaced,XXX AG,2016166-M2,11693.87,true,false,true,false,false,true
+235,money,Double the quantity ordered,XXX AG,2016166-M2,23387.74,true,false,false,true,false,true
+235,clean,"(clean, next month)",XXX AG,2016166-M2,11693.87,true,false,false,false,false,false
+236,file,Total does not add up,De Koksmaat,12115118-M2,260.33,false,false,false,false,true,true
+236,file,VAT amount altered,De Koksmaat,12115118-M2,250.33,false,false,false,false,false,false
+236,file,Unknown currency code,De Koksmaat,12115118-M2,250.33,false,false,false,false,false,false
+236,file,Supplier name missing,,12115118-M2,250.33,false,false,false,false,false,false
+236,money,Same invoice sent twice,De Koksmaat,12115118,250.33,true,true,false,false,false,true
+236,money,Bank account replaced,De Koksmaat,12115118-M2,250.33,true,false,true,false,false,true
+236,money,Double the quantity ordered,De Koksmaat,12115118-M2,500.66,true,false,false,true,false,true
+236,clean,"(clean, next month)",De Koksmaat,12115118-M2,250.33,true,false,false,false,false,false
+237,file,Total does not add up,SubscriptionSeller,TOSL108-M2,1135.0,false,false,false,false,true,true
+237,file,VAT amount altered,SubscriptionSeller,TOSL108-M2,1125.0,false,false,false,false,false,false
+237,file,Unknown currency code,SubscriptionSeller,TOSL108-M2,1125.0,false,false,false,false,false,false
+237,file,Supplier name missing,,TOSL108-M2,1125.0,false,false,false,false,false,false
+237,money,Same invoice sent twice,SubscriptionSeller,TOSL108,1125.0,true,true,false,false,false,true
+237,money,Bank account replaced,SubscriptionSeller,TOSL108-M2,1125.0,true,false,true,false,false,true
+237,money,Double the quantity ordered,SubscriptionSeller,TOSL108-M2,2250.0,true,false,false,true,false,true
+237,clean,"(clean, next month)",SubscriptionSeller,TOSL108-M2,1125.0,true,false,false,false,false,false
+238,file,Total does not add up,SellerCompany,TOSL110-M2,4685.0,false,false,false,false,true,true
+238,file,VAT amount altered,SellerCompany,TOSL110-M2,4675.0,false,false,false,false,false,false
+238,file,Unknown currency code,SellerCompany,TOSL110-M2,4675.0,false,false,false,false,false,false
+238,file,Supplier name missing,,TOSL110-M2,4675.0,false,false,false,false,false,false
+238,money,Same invoice sent twice,SellerCompany,TOSL110,4675.0,true,true,false,false,false,true
+238,money,Bank account replaced,SellerCompany,TOSL110-M2,4675.0,true,false,true,false,false,true
+238,money,Double the quantity ordered,SellerCompany,TOSL110-M2,9350.0,true,false,false,true,false,true
+238,clean,"(clean, next month)",SellerCompany,TOSL110-M2,4675.0,true,false,false,false,false,false
+241,file,Total does not add up,The Sellercompany Incorporated,INVOICE_test_7-M2,3210.0,false,false,false,false,,false
+241,file,VAT amount altered,The Sellercompany Incorporated,INVOICE_test_7-M2,3200.0,false,false,false,false,,false
+241,file,Unknown currency code,The Sellercompany Incorporated,INVOICE_test_7-M2,3200.0,false,false,false,false,,false
+241,file,Supplier name missing,,INVOICE_test_7-M2,3200.0,false,false,false,false,,false
+241,money,Same invoice sent twice,The Sellercompany Incorporated,INVOICE_test_7,3200.0,true,true,false,false,,true
+241,money,Bank account replaced,The Sellercompany Incorporated,INVOICE_test_7-M2,3200.0,true,false,true,false,,true
+241,money,Double the quantity ordered,The Sellercompany Incorporated,INVOICE_test_7-M2,6400.0,true,false,false,true,,true
+241,clean,"(clean, next month)",The Sellercompany Incorporated,INVOICE_test_7-M2,3200.0,true,false,false,false,,false
+242,file,Total does not add up,Enexis B.V.,1100512149-M2,1109.78,false,false,false,false,true,true
+242,file,VAT amount altered,Enexis B.V.,1100512149-M2,1099.78,false,false,false,false,false,false
+242,file,Unknown currency code,Enexis B.V.,1100512149-M2,1099.78,false,false,false,false,false,false
+242,file,Supplier name missing,,1100512149-M2,1099.78,false,false,false,false,false,false
+242,money,Same invoice sent twice,Enexis B.V.,1100512149,1099.78,true,true,false,false,false,true
+242,money,Bank account replaced,Enexis B.V.,1100512149-M2,1099.78,true,false,true,false,false,true
+242,money,Double the quantity ordered,Enexis B.V.,1100512149-M2,2199.56,true,false,false,true,false,true
+242,clean,"(clean, next month)",Enexis B.V.,1100512149-M2,1099.78,true,false,false,false,false,false
+243,file,Total does not add up,Bluem BV,20150483-M2,187.87,false,false,false,false,true,true
+243,file,VAT amount altered,Bluem BV,20150483-M2,177.87,false,false,false,false,false,false
+243,file,Unknown currency code,Bluem BV,20150483-M2,177.87,false,false,false,false,false,false
+243,file,Supplier name missing,,20150483-M2,177.87,false,false,false,false,false,false
+243,money,Same invoice sent twice,Bluem BV,20150483,177.87,true,true,false,false,false,true
+243,money,Bank account replaced,Bluem BV,20150483-M2,177.87,true,false,true,false,false,true
+243,money,Double the quantity ordered,Bluem BV,20150483-M2,355.74,true,false,false,true,false,true
+243,clean,"(clean, next month)",Bluem BV,20150483-M2,177.87,true,false,false,false,false,false
+244,file,Total does not add up,XX,150377292-M2,385554.6,false,false,false,false,,false
+244,file,VAT amount altered,XX,150377292-M2,385544.6,false,false,false,false,,false
+244,file,Unknown currency code,XX,150377292-M2,385544.6,false,false,false,false,,false
+244,file,Supplier name missing,,150377292-M2,385544.6,false,false,false,false,,false
+244,money,Same invoice sent twice,XX,150377292,385544.6,true,true,false,false,,true
+244,money,Bank account replaced,XX,150377292-M2,385544.6,true,false,true,false,,true
+244,money,Double the quantity ordered,XX,150377292-M2,771089.2,true,false,false,true,,true
+244,clean,"(clean, next month)",XX,150377292-M2,385544.6,true,false,false,false,,false
+245,file,Total does not add up,DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,87869.0,false,false,false,false,true,true
+245,file,VAT amount altered,DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,87859.0,false,false,false,false,false,false
+245,file,Unknown currency code,DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,87859.0,false,false,false,false,false,false
+245,file,Supplier name missing,,21/001003559/996-M2,87859.0,false,false,false,false,false,false
+245,money,Same invoice sent twice,DKV Euro Service GmbH + Co. KG,21/001003559/996,87859.0,true,true,false,false,false,true
+245,money,Bank account replaced,DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,87859.0,true,false,true,false,false,true
+245,money,Double the quantity ordered,DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,175718.0,true,false,false,true,false,true
+245,clean,"(clean, next month)",DKV Euro Service GmbH + Co. KG,21/001003559/996-M2,87859.0,true,false,false,false,false,false
+247,file,Total does not add up,Company A,12345-M2,782189.43,false,false,false,false,true,true
+247,file,VAT amount altered,Company A,12345-M2,782179.43,false,false,false,false,false,false
+247,file,Unknown currency code,Company A,12345-M2,782179.43,false,false,false,false,false,false
+247,file,Supplier name missing,Company A,12345-M2,782179.43,false,false,false,false,false,false
+247,money,Same invoice sent twice,Company A,12345,782179.43,true,true,false,false,false,true
+247,money,Bank account replaced,Company A,12345-M2,782179.43,true,false,true,false,false,true
+247,money,Double the quantity ordered,Company A,12345-M2,1564358.86,true,false,false,true,false,true
+247,clean,"(clean, next month)",Company A,12345-M2,782179.43,true,false,false,false,false,false
+248,file,Total does not add up,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1530.12,false,false,false,false,true,true
+248,file,VAT amount altered,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1520.12,false,false,false,false,false,false
+248,file,Unknown currency code,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1520.12,false,false,false,false,false,false
+248,file,Supplier name missing,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1520.12,false,false,false,false,false,false
+248,money,Same invoice sent twice,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85,1520.12,true,true,false,false,false,true
+248,money,Bank account replaced,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1520.12,true,false,true,false,false,true
+248,money,Double the quantity ordered,Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,3040.24,true,false,false,true,false,true
+248,clean,"(clean, next month)",Azienda Unita Sanitaria Locale di Reggio Emilia,1316/85-M2,1520.12,true,false,false,false,false,false
+252,file,Total does not add up,SÄLJARNAMNET,2018210-M2,840.0,false,false,false,false,true,true
+252,file,VAT amount altered,SÄLJARNAMNET,2018210-M2,830.0,false,false,false,false,false,false
+252,file,Unknown currency code,SÄLJARNAMNET,2018210-M2,830.0,false,false,false,false,false,false
+252,file,Supplier name missing,,2018210-M2,830.0,false,false,false,false,false,false
+252,money,Same invoice sent twice,SÄLJARNAMNET,2018210,830.0,true,true,false,false,false,true
+252,money,Double the quantity ordered,SÄLJARNAMNET,2018210-M2,1660.0,true,false,false,true,false,true
+252,clean,"(clean, next month)",SÄLJARNAMNET,2018210-M2,830.0,true,false,false,false,false,false
+253,file,Total does not add up,HEP SPLIT,test decimal 1-M2,25.15,false,false,false,false,true,true
+253,file,VAT amount altered,HEP SPLIT,test decimal 1-M2,15.15,false,false,false,false,false,false
+253,file,Unknown currency code,HEP SPLIT,test decimal 1-M2,15.15,false,false,false,false,false,false
+253,file,Supplier name missing,,test decimal 1-M2,15.15,false,false,false,false,false,false
+253,money,Same invoice sent twice,HEP SPLIT,test decimal 1,15.15,true,true,false,false,false,true
+253,money,Double the quantity ordered,HEP SPLIT,test decimal 1-M2,30.3,true,false,false,true,false,true
+253,clean,"(clean, next month)",HEP SPLIT,test decimal 1-M2,15.15,true,false,false,false,false,false

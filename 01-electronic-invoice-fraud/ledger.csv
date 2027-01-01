@@ -1,0 +1,315 @@
+file,carrier,number,date,seller,buyer,seller_vat,iban,currency,net,vat,gross,lines_total,n_lines,standard,official_ok
+corpus/PEPPOL/Valid/Qvalia/Large_Invoice_sample1.xml,XML,1234567890,2024-02-28,Sverige AB,Region Län,SE000000000001,52491234,SEK,413783.56,103445.89,517229.45,413783.56,26813,UBL / Peppol,True
+corpus/PEPPOL/Valid/Qvalia/Large_Invoice_sample2.xml,XML,902829765228,2024-01-30,Sverige AB,SSSS,SE111111111101,52491234,SEK,1471589.9,367897.48,1839487.38,1471589.9,63404,UBL / Peppol,True
+corpus/XML-Rechnung/CII/EN16931_1_Teilrechnung.cii.xml,XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,177.49,20.16,197.65,10.0,4,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_2_Teilrechnung.cii.xml,XML,471113,20180613,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,22.0,1.54,23.54,22.0,1,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_AbweichenderZahlungsempf.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE12123456781234567890,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Betriebskostenabrechnung.cii.xml,XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Einfach.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Einfach_DueDate.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Einfach_negativePaymentDue.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Elektron.cii.xml,XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,DE136695976,DE91100000000123456789,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_ElektronischeAdresse.cii.xml,XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/XML-Rechnung/CII/EN16931_Gutschrift.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Haftpflichtversicherung_Versicherungssteuer.cii.xml,XML,01.234.567.8-2018-1,20181206,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,50.0,0.0,50.0,50.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Innergemeinschaftliche_Lieferungen.cii.xml,XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB123456789,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Kraftfahrversicherung_Bruttopreise.cii.xml,XML,00.123.456.7-2018-1,20180311,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,220.0,0.0,220.0,80.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Miete.cii.xml,XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_OEPNV.cii.xml,XML,E2018092011804,20180920,Verkehrsbetriebe GmbH,Liselotte Müllermann,DE123456789,DE12 1234 5678 9012 3456 78,EUR,8.41,0.59,9.0,8.41,1,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Physiotherapeut.cii.xml,XML,R18-31,20181003,Physiotherapeutin,Liselotte Müller,DE136695976,DE02120300000000202051,EUR,380.0,0.0,380.0,260.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Rabatte.cii.xml,XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,193.77,21.3,215.07,10.0,4,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_RechnungsUebertragung.cii.xml,XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/XML-Rechnung/CII/EN16931_Rechnungskorrektur.cii.xml,XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Reisekostenabrechnung.cii.xml,XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_SEPA_Prenotification.cii.xml,XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/EN16931_Sachversicherung_berechneter_Steuersatz.cii.xml,XML,00.123.456.7-2018-1,20180418,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,1163.4,0.0,1163.4,1163.4,1,CII / Factur-X,True
+corpus/XML-Rechnung/CII/XRECHNUNG_Betriebskostenabrechnung.cii.xml,XML,471102,20241115,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,DE02120300000000202051,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/XML-Rechnung/CII/XRECHNUNG_Einfach.cii.xml,XML,471102,20241115,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/XRECHNUNG_Elektron.cii.xml,XML,181301674,20241115,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,201/113/40209,DE91100000000123456789,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/XML-Rechnung/CII/XRECHNUNG_Reisekostenabrechnung.cii.xml,XML,280081,20241115,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/XML-Rechnung/CII/not_validating_full_invoice_based_onTest_EeISI_300_CENfullmodel.cii.xml,XML,Test_EeISI_100,20181112,Seller name,Buyer name,DE12345677,IT1212341234123412,EUR,200.0,5.0,205.0,100.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_1_Teilrechnung.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,177.49,20.16,197.65,10.0,4,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_2_Teilrechnung.pdf,PDF with embedded XML,471113,20180613,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,22.0,1.54,23.54,22.0,1,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_AbweichenderZahlungsempf.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE12123456781234567890,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Betriebskostenabrechnung.pdf,PDF with embedded XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Einfach.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Einfach_DueDate.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Einfach_negativePaymentDue.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Elektron.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,DE136695976,DE91100000000123456789,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_ElektronischeAdresse.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/XML-Rechnung/FX/EN16931_Gutschrift.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf,PDF with embedded XML,01.234.567.8-2018-1,20181206,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,50.0,0.0,50.0,50.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Innergemeinschaftliche_Lieferungen.pdf,PDF with embedded XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB123456789,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Kraftfahrversicherung_Bruttopreise.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180311,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,220.0,0.0,220.0,80.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Miete.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Rabatte.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,193.77,21.3,215.07,10.0,4,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_RechnungsUebertragung.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/XML-Rechnung/FX/EN16931_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Reisekostenabrechnung.pdf,PDF with embedded XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_SEPA_Prenotification.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/EN16931_Sachversicherung_berechneter_Steuersatz.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180418,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,1163.4,0.0,1163.4,1163.4,1,CII / Factur-X,True
+corpus/XML-Rechnung/FX/XRECHNUNG_Betriebskostenabrechnung.pdf,PDF with embedded XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,DE02120300000000202051,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/XML-Rechnung/FX/XRECHNUNG_Einfach.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/XRECHNUNG_Elektron.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,201/113/40209,DE91100000000123456789,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/XML-Rechnung/FX/XRECHNUNG_Reisekostenabrechnung.pdf,PDF with embedded XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/XML-Rechnung/UBL/EN16931_1_Teilrechnung.ubl.xml,XML,471102,2018-06-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,177.49,20.16,197.65,180.76,4,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_2_Teilrechnung.ubl.xml,XML,471113,2018-06-13,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,22.0,1.54,23.54,22.0,1,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_AbweichenderZahlungsempf.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE12123456781234567890,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Betriebskostenabrechnung.ubl.xml,XML,471102,2018-03-05,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,,EUR,15387.08,2923.55,18310.63,15387.08,1,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Einfach.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Einfach_DueDate.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Einfach_negativePaymentDue.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Elektron.ubl.xml,XML,181301674,2018-04-25,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,DE136695976,DE91100000000123456789,EUR,252.1,47.9,300.0,252.1,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_ElektronischeAdresse.ubl.xml,XML,9314110911/00/M/00/N,2018-10-01,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,286.52,6,UBL / Peppol,False
+corpus/XML-Rechnung/UBL/EN16931_Gutschrift.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Haftpflichtversicherung_Versicherungssteuer.ubl.xml,XML,01.234.567.8-2018-1,2018-12-06,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,50.0,0.0,50.0,50.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Innergemeinschaftliche_Lieferungen.ubl.xml,XML,47110818,2018-10-31,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB123456789,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,2000.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Kraftfahrversicherung_Bruttopreise.ubl.xml,XML,00.123.456.7-2018-1,2018-03-11,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,220.0,0.0,220.0,220.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Miete.ubl.xml,XML,9314110911/00/M/00/N,2018-10-01,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,286.52,6,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_OEPNV.ubl.xml,XML,E2018092011804,2018-09-20,Verkehrsbetriebe GmbH,Liselotte Müllermann,DE123456789,DE12 1234 5678 9012 3456 78,EUR,8.41,0.59,9.0,8.41,1,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Physiotherapeut.ubl.xml,XML,R18-31,2018-10-03,Physiotherapeutin,Liselotte Müller,DE136695976,DE02120300000000202051,EUR,380.0,0.0,380.0,380.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Rabatte.ubl.xml,XML,471102,2018-06-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,193.77,21.3,215.07,202.7,4,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_RechnungsUebertragung.ubl.xml,XML,9314110911/00/M/00/N,2018-10-01,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,286.52,6,UBL / Peppol,False
+corpus/XML-Rechnung/UBL/EN16931_Rechnungskorrektur.ubl.xml,XML,RK21012345,2018-09-16,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-7.9,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Reisekostenabrechnung.ubl.xml,XML,280081,2018-07-13,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,214.09,16.39,230.48,214.09,4,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_SEPA_Prenotification.ubl.xml,XML,471102,2018-03-05,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/EN16931_Sachversicherung_berechneter_Steuersatz.ubl.xml,XML,00.123.456.7-2018-1,2018-04-18,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,1163.4,0.0,1163.4,1163.4,1,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/XRECHNUNG_Betriebskostenabrechnung.ubl.xml,XML,471102,2024-11-15,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,DE02120300000000202051,EUR,15387.08,2923.55,18310.63,15387.08,1,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/XRECHNUNG_Einfach.ubl.xml,XML,471102,2024-11-15,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,473.0,56.87,529.87,473.0,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/XRECHNUNG_Elektron.ubl.xml,XML,181301674,2024-11-15,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,201/113/40209,DE91100000000123456789,EUR,252.1,47.9,300.0,252.1,2,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/XRECHNUNG_Reisekostenabrechnung.ubl.xml,XML,280081,2024-11-15,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,214.09,16.39,230.48,214.09,4,UBL / Peppol,True
+corpus/XML-Rechnung/UBL/not_validating_full_invoice_based_onTest_EeISI_300_CENfullmodel.ubl.xml,XML,Test_EeISI_100,2018-11-12,Seller name,Buyer name,DE12345677,,EUR,200.0,50.0,205.0,200.0,2,UBL / Peppol,False
+corpus/XML-Rechnung/UBL/ubl-tc434-creditnote1.xml,XML,018304 / 28865,2019-09-23,My Supplier Company,My Customer Company,BE0000000196,BE91000000143476,EUR,100.11,0.0,100.11,100.11,1,UBL / Peppol,True
+corpus/ZUGFeRDv1/correct/4s4u/additional-data-sample-1.pdf,PDF with embedded XML,R87654321012345,20130806,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,448.99,70.0,518.99,457.2,7,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_BASIC_Einfach.pdf,PDF with embedded XML,471102,20130305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE08700901001234567890,EUR,198.0,37.62,235.62,198.0,1,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_BASIC_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20130916,"GLN 4333741000005 
+Lief-Nr: 549910
+MUSTERLIEFERANT GMBH","GLN 4304171000002 
+Kunden-Nr. : 009420
+MUSTER-KUNDE GMBH",DE123456789,,EUR,-7.67,-1.12,-8.79,-7.9,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Einfach.pdf,PDF with embedded XML,471102,20130305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE08700901001234567890,EUR,473.0,56.87,529.87,473.0,2,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Haftpflichtversicherung_Versicherungssteuer.pdf,PDF with embedded XML,01.234.567.8-2014-1,20140124,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",,DE75123456780000001234,EUR,50.0,9.5,59.5,50.0,4,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Kraftfahrversicherung_Bruttopreise.pdf,PDF with embedded XML,00.123.456.7-2014-1,20140311,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",,DE75123456780000001234,EUR,184.87,35.13,220.0,184.87,4,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Rabatte.pdf,PDF with embedded XML,471102,20130605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE08700901001234567890,EUR,193.83,21.31,215.14,202.76,5,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20130916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-7.9,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_SEPA_Prenotification.pdf,PDF with embedded XML,471102,20140305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,473.0,2,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_COMFORT_Sachversicherung_berechneter_Steuersatz.pdf,PDF with embedded XML,00.123.456.7-2014-1,20140418,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",,DE75123456780000001234,EUR,1000.0,163.4,1163.4,1000.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_EXTENDED_Kostenrechnung.pdf,PDF with embedded XML,KR87654321012,20131006,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,5133081508159,,EUR,1056.05,200.65,1256.7,1062.6,6,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Intarsys/ZUGFeRD_1p0_EXTENDED_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20130916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-7.9,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Konik/acme_invoice-42_ZUGFeRD.pdf,PDF with embedded XML,20131122-42,20141108,Seller Inc.,Buyer Inc.,DE122...,,EUR,,19.0,119.0,100.0,1,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Mustangproject/MustangGnuaccountingBeispielRE-20140703_502.pdf,PDF with embedded XML,RE-20140703/502,20140703,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Mustangproject/MustangGnuaccountingBeispielRE-20150613_503.pdf,PDF with embedded XML,RE-20150613/503,20150613,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Mustangproject/MustangGnuaccountingBeispielRE-20151008_504.pdf,PDF with embedded XML,RE-20151008/504,20141008,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Mustangproject/MustangGnuaccountingBeispielRE-20151008_504new.pdf,PDF with embedded XML,RE-20151008/504,20141008,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/correct/Mustangproject/MustangGnuaccountingBeispielRE-20170509_505.pdf,PDF with embedded XML,RE-20170509/505,20170509,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/fail/Mustangproject/fail1.pdf,PDF with embedded XML,RE-20151008/504,20141008,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/fail/Mustangproject/fail2.pdf,PDF with embedded XML,RE-20151008/504,20141008,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv1/fail/Mustangproject/fail3.pdf,PDF with embedded XML,RE-20170509/505,20170509,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Avoir_FR_type381_BASIC.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,218.48,14.99,233.47,20.48,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_DOM_BASICWL.pdf,PDF with embedded XML,FA-2017-0009,20171105,Au bon moulin,Hôtel Saint Denis,FR11999999998,FR2012421242124212421242124,EUR,530.75,0.0,530.75,530.75,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_DOM_MINIMUM.pdf,PDF with embedded XML,FA-2017-0009,20171105,Au bon moulin,Hôtel Saint Denis,FR11999999998,,EUR,530.75,0.0,530.75,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_FR_BASICWL.pdf,PDF with embedded XML,FA-2017-0010,20171113,Au bon moulin,Ma jolie boutique,FR11999999998,FR2012421242124212421242124,EUR,624.9,46.25,671.15,624.9,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_FR_MINIMUM.pdf,PDF with embedded XML,FA-2017-0010,20171113,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,624.9,46.25,671.15,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_BASICWL.pdf,PDF with embedded XML,FA-2017-0008,20171103,Au bon moulin,Me gusta olive,FR11999999998,FR2012421242124212421242124,EUR,2076.76,0.0,2076.76,2076.76,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_MINIMUM.pdf,PDF with embedded XML,FA-2017-0008,20171103,Au bon moulin,Me gusta olive,FR11999999998,,EUR,2076.76,0.0,2076.76,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/Mustangproject/EXTENDED_comprehensive.xml,XML,RE-2026-0001,20261107,Name BT-27,Name BT-44,DE123456789,DE02120300000000202051,EUR,195.0,17.1,107.1,90.0,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20190610_507.pdf,PDF with embedded XML,RE-20190610/507,20190610,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20201121_508.pdf,PDF with embedded XML,RE-20201121/508,20201121,Bei Spiel GmbH,Theodor Est,DE136695976,DE88200800000970375700,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20201121_508_withBOM.pdf,PDF with embedded XML,RE-20201121/508,20201121,Bei Spiel GmbH,Theodor Est,DE136695976,DE88200800000970375700,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/hate1.xml,XML,RE-20201121/508,20201121,Bei Spiel GmbH,Theodor Est,DE136695976,DE88200800000970375700,EUR,246.9,46.91,293.81,123.45,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-XR-Edge.xml,XML,123,20201222,Test company,Franz Müller,DE0815,DE12500105170648489890,EUR,1.0,0.0,1.0,1.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-XR.xml,XML,123,20201222,Test company,Franz Müller,DE0815,DE12500105170648489890,EUR,1.0,0.0,1.0,1.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushAllowances.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,EUR,3400.0,646.0,4046.0,4000.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushChargesAllowances.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,CHF,9.3,1.77,11.07,3.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushCorrection.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,EUR,-3.0,-0.57,-3.57,-1.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushCreditNote.xml,XML,123,20201222,Test company,Franz Müller,DE0815,DE88200800000970375700,EUR,3.0,0.57,3.57,1.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushEdge.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,CHF,1.28,0.2,1.48,0.98,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushItemChargesAllowances.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,EUR,15.4,2.93,18.33,2.9,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushRelativeChargesAllowances.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,CHF,5.25,1.0,6.25,3.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/Mustangproject/testout-ZF2PushReverseCharge.xml,XML,123,20201222,Test company,Franz Müller,DE0815,,EUR,15.0,0.0,15.0,3.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/PHP_@gpFacturX/sample_inofficial_20190125_atgp_factur-x_v_1_0.pdf,PDF with embedded XML,FA-2017-0010,20171113,Au bon moulin,Ma jolie boutique,FR11999999998,FR2012421242124212421242124,EUR,624.9,46.25,671.15,81.9,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/BASIC/zugferd_2p0_BASIC_Einfach.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,198.0,37.62,235.62,198.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/BASIC/zugferd_2p0_BASIC_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,"GLN 4333741000005 
+Lief-Nr: 549910
+MUSTERLIEFERANT GMBH","GLN 4304171000002 
+Kunden-Nr. : 009420
+MUSTER-KUNDE GMBH",DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/BASIC/zugferd_2p0_BASIC_Taxifahrt.pdf,PDF with embedded XML,TX-471102,20181030,Taxiunternehmen TX GmbH,Taxi-Gast AG Mitte,DE123456789,,EUR,16.9,1.18,18.08,3.9,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_1_Teilrechnung.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,177.49,20.16,197.65,10.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_2_Teilrechnung.pdf,PDF with embedded XML,471113,20180613,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,22.0,1.54,23.54,22.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_AbweichenderZahlungsempf.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE12123456781234567890,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Betriebskostenabrechnung.pdf,PDF with embedded XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Einfach.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Elektron.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,DE136695976,DE5467894567876500,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_ElektronischeAdresse.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Gutschrift.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf,PDF with embedded XML,01.234.567.8-2018-1,20181206,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,59.5,0.0,59.5,59.5,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Innergemeinschaftliche_Lieferungen.pdf,PDF with embedded XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB123456789,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Kraftfahrversicherung_Bruttopreise.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180311,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,220.0,0.0,220.0,80.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Miete.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_OEPNV.pdf,PDF with embedded XML,E2018092011804,20180920,Verkehrsbetriebe GmbH,Liselotte Müllermann,DE123456789,DE12 1234 5678 9012 3456 78,EUR,8.41,0.59,9.0,8.41,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Physiotherapeut.pdf,PDF with embedded XML,R18-31,20181003,Physiotherapeutin,Liselotte Müller,DE136695976,DE02120300000000202051,EUR,380.0,0.0,380.0,260.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Rabatte.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,193.77,21.3,215.07,10.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_RechnungsUebertragung.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Reisekostenabrechnung.pdf,PDF with embedded XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_SEPA_Prenotification.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Sachversicherung_berechneter_Steuersatz.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180418,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,1163.4,0.0,1163.4,1163.4,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_Fremdwaehrung.pdf,PDF with embedded XML,47110815,20181031,Rohstoff AG Salzgitter,Metallbau Leipzig GmbH & Co. KG,DE123456789,DE12 1234 4321 9876 00,GBP,858.75,163.16,1021.91,850.0,1,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_InnergemeinschLieferungMehrereBestellungen.pdf,PDF with embedded XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB999999999,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_Kostenrechnung.pdf,PDF with embedded XML,KR87654321012,20181006,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,201/113/40209,,EUR,403.55,76.67,480.22,52.0,5,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_Warenrechnung.pdf,PDF with embedded XML,R87654321012345,20180806,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,448.99,70.0,518.99,100.0,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/intarsys/MINIMUM/zugferd_2p0_MINIMUM.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,198.0,37.62,235.62,198.0,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/BASIC WL/zugferd_2p1_BASIC-WL_Buchungshilfe.pdf,PDF with embedded XML,471102,20191113,Lieferant GmbH,Kunden AG Mitte,DE123456789,,EUR,198.0,37.62,235.62,198.0,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/BASIC WL/zugferd_2p1_BASIC-WL_Einfach.pdf,PDF with embedded XML,471102,20191113,Lieferant GmbH,Ma jolie boutique,DE123456789,FR2012421242124212421242124,EUR,624.9,46.25,671.15,624.9,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/BASIC/zugferd_2p1_BASIC_Einfach.pdf,PDF with embedded XML,471102,20200305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,198.0,37.62,235.62,198.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/BASIC/zugferd_2p1_BASIC_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20190916,"GLN 4333741000005 
+Lief-Nr: 549910
+MUSTERLIEFERANT GMBH","GLN 4304171000002 
+Kunden-Nr. : 009420
+MUSTER-KUNDE GMBH",DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/BASIC/zugferd_2p1_BASIC_Taxifahrt.pdf,PDF with embedded XML,TX-471102,20191030,Taxiunternehmen TX GmbH,Taxi-Gast AG Mitte,DE123456789,,EUR,16.9,1.18,18.08,3.9,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_1_Teilrechnung.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,177.49,20.16,197.65,10.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_2_Teilrechnung.pdf,PDF with embedded XML,471113,20180613,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,22.0,1.54,23.54,22.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_AbweichenderZahlungsempf.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE12123456781234567890,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Betriebskostenabrechnung.pdf,PDF with embedded XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Betriebskostenabrechnung_XRechnung_embedded.pdf,PDF with embedded XML,471102,20180305,Grundbesitz GmbH & Co.,Beispielmieter GmbH,201/113/40209,DE02120300000000202051,EUR,15387.08,2923.55,18310.63,15387.08,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Einfach.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Einfach_DueDate.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Einfach_negativePaymentDue.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Elektron.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,DE136695976,DE5467894567876500,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Elektron_XRechnung.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,201/113/40209,DE5467894567876500,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Elektron_embedded.pdf,PDF with embedded XML,181301674,20180425,ELEKTRON Industrieservice GmbH,ConsultingService GmbH,201/113/40209,DE5467894567876500,EUR,252.1,47.9,300.0,129.6,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_ElektronischeAdresse.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Gutschrift.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Haftpflichtversicherung_Versicherungssteuer.pdf,PDF with embedded XML,01.234.567.8-2018-1,20181206,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,50.0,0.0,50.0,50.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Innergemeinschaftliche_Lieferungen.pdf,PDF with embedded XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB123456789,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Kraftfahrversicherung_Bruttopreise.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180311,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,220.0,0.0,220.0,80.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Miete.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_OEPNV.pdf,PDF with embedded XML,E2018092011804,20180920,Verkehrsbetriebe GmbH,Liselotte Müllermann,DE123456789,DE12 1234 5678 9012 3456 78,EUR,8.41,0.59,9.0,8.41,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Physiotherapeut.pdf,PDF with embedded XML,R18-31,20181003,Physiotherapeutin,Liselotte Müller,DE136695976,DE02120300000000202051,EUR,380.0,0.0,380.0,260.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Rabatte.pdf,PDF with embedded XML,471102,20180605,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,193.77,21.3,215.07,10.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_RechnungsUebertragung.pdf,PDF with embedded XML,9314110911/00/M/00/N,20181001,MUSTER-Autovermietung,MUSTER-KUNDE GMBH,DE136695976,,EUR,286.52,54.44,340.96,173.1,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Reisekostenabrechnung.pdf,PDF with embedded XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Reisekostenabrechnung_XRechnung_embedded.pdf,PDF with embedded XML,280081,20180713,Lieferant GmbH,Kunden AG Mitte,201/113/40209,DE02120300000000202051,EUR,214.09,16.39,230.48,158.88,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_SEPA_Prenotification.pdf,PDF with embedded XML,471102,20180305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,473.0,56.87,529.87,198.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EN16931/zugferd_2p1_EN16931_Sachversicherung_berechneter_Steuersatz.pdf,PDF with embedded XML,00.123.456.7-2018-1,20180418,"MVM Musterhafter
+Versicherungsverein Musterstadt a.G.","Herrn
+Max Mustermann",DE234567891,,EUR,1163.4,0.0,1163.4,1163.4,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EXTENDED/zugferd_2p1_EXTENDED_Fremdwaehrung.pdf,PDF with embedded XML,47110815,20181031,Rohstoff AG Salzgitter,Metallbau Leipzig GmbH & Co. KG,DE123456789,DE12 1234 4321 9876 00,GBP,858.75,163.16,1021.91,850.0,1,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EXTENDED/zugferd_2p1_EXTENDED_InnergemeinschLieferungMehrereBestellungen.pdf,PDF with embedded XML,47110818,20181031,Global Supplies Ltd.,Metallbau Leipzig GmbH & Co. KG,GB999999999,DE12 1234 4321 9876 00,EUR,2000.0,0.0,2000.0,1000.0,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EXTENDED/zugferd_2p1_EXTENDED_Kostenrechnung.pdf,PDF with embedded XML,KR87654321012,20181006,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,201/113/40209,,EUR,403.55,76.67,480.22,52.0,5,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EXTENDED/zugferd_2p1_EXTENDED_Rechnungskorrektur.pdf,PDF with embedded XML,RK21012345,20180916,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,-7.67,-1.12,-8.79,-5.0,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/EXTENDED/zugferd_2p1_EXTENDED_Warenrechnung.pdf,PDF with embedded XML,R87654321012345,20180806,MUSTERLIEFERANT GMBH,MUSTER-KUNDE GMBH,DE123456789,,EUR,448.99,70.0,518.99,100.0,6,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/MINIMUM/zugferd_2p1_MINIMUM_Buchungshilfe.pdf,PDF with embedded XML,471102,20200305,Lieferant GmbH,Kunden AG Mitte,201/113/40209,,EUR,198.0,37.62,235.62,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/symtrax/Beispiele/MINIMUM/zugferd_2p1_MINIMUM_Rechnung.pdf,PDF with embedded XML,471102,20200305,Lieferant GmbH,Kunden AG Frankreich,201/113/40209,,EUR,198.0,37.62,235.62,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/correct/xml/ZUGFeRD-invoice_rabatte_3_abschlag_duepayableamount.xml,XML,ST-1499,20190726,DATAflor Musterbetrieb,Thomas Adler,DE00000000,,EUR,54.4,10.34,64.74,55.4,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/correct/xml/ZUGFeRD-invoice_rabatte_4_abschlag_taxbasistotalamount.xml,XML,ST-1496,20190725,DATAflor Musterbetrieb,Thomas Adler,DE00000000,,EUR,194.43,36.94,231.37,201.48,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type380_BASIC.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,-218.48,-14.99,-233.47,-20.48,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type380_EN16931.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,-218.48,-14.99,-233.47,-20.48,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type380_MINIMUM.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,-218.48,-14.99,-233.47,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type381_BASICWL.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,218.48,14.99,233.47,218.48,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type381_EN16931.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,218.48,14.99,233.47,20.48,2,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Avoir_FR_type381_MINIMUM.pdf,PDF with embedded XML,AV-2017-0005,20171116,Au bon moulin,Ma jolie boutique,FR11999999998,,EUR,218.48,14.99,233.47,,0,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_DOM_BASIC.pdf,PDF with embedded XML,FA-2017-0009,20171105,Au bon moulin,Hôtel Saint Denis,FR11999999998,FR2012421242124212421242124,EUR,530.75,0.0,530.75,204.75,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_DOM_EN16931.pdf,PDF with embedded XML,FA-2017-0009,20171105,Au bon moulin,Hôtel Saint Denis,FR11999999998,FR2012421242124212421242124,EUR,530.75,0.0,530.75,204.75,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_FR_BASIC.pdf,PDF with embedded XML,FA-2017-0010,20171113,Au bon moulin,Ma jolie boutique,FR11999999998,FR2012421242124212421242124,EUR,624.9,46.25,671.15,81.9,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_FR_EN16931.pdf,PDF with embedded XML,FA-2017-0010,20171113,Au bon moulin,Ma jolie boutique,FR11999999998,FR2012421242124212421242124,EUR,624.9,46.25,671.15,81.9,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_UE_BASIC.pdf,PDF with embedded XML,FA-2017-0008,20171103,Au bon moulin,Me gusta olive,FR11999999998,FR2012421242124212421242124,EUR,2076.76,0.0,2076.76,32.76,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FNFE-factur-x-examples/Facture_UE_EN16931.pdf,PDF with embedded XML,FA-2017-0008,20171103,Au bon moulin,Me gusta olive,FR11999999998,FR2012421242124212421242124,EUR,2076.76,0.0,2076.76,32.76,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/FX-With-UBL-REC50304330.pdf,PDF with embedded XML,50304330,2025-08-25,Test GmbH,Test GmbH & Co. KG,DE121282811,DE11 1111 1111 1111 1111 11,EUR,2981.32,566.45,3547.77,2981.32,1,UBL / Peppol,True
+corpus/ZUGFeRDv2/fail/MustangRE-20171118_506_ZUGFeRD1and2.pdf,PDF with embedded XML,RE-20171118/506,20171118,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,496.0,3,ZUGFeRD 1,
+corpus/ZUGFeRDv2/fail/Mustangproject/MustangGnuaccountingBeispielRE-20171118_506.pdf,PDF with embedded XML,RE-20171118/506,20171118,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/Mustangproject/MustangGnuaccountingBeispielRE-20190610_507a.pdf,PDF with embedded XML,RE-20190610/507,20190610,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/Mustangproject/MustangGnuaccountingBeispielRE-20190610_507b.pdf,PDF with embedded XML,RE-20190610/507,20190610,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/Mustangproject/noNetPriceValidation.xml,XML,RE-20201121/508,20201121,Bei Spiel GmbH,Theodor Est,DE136695976,DE88200800000970375700,EUR,316.0,60.04,376.04,316.0,1,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/Mustangproject/wrongFilename.pdf,PDF with embedded XML,RE-20201121/508,20201121,Bei Spiel GmbH,Theodor Est,DE136695976,DE88200800000970375700,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/XRechnung 722825203.XML,XML,2693590190,20261008,YSD Nrzeygsk-Qxajdosrc- Glnvsnfjdxba vfQ,Zgrlnüw Unhbkqrjcipqat PvhV Kfolvqdcq,DE404666065,DE26 3868 8407 0232 0824 50,EUR,913.85,173.63,1087.48,457.1,2,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/ZUGFeRD_2.0_fully_compliant_complete.pdf,PDF with embedded XML,90005178,19970107,Die Vordefinierte Firma,Elektromarkt Bamby,DE12345618938,NL13RABO0377815500,EUR,32838.0,6239.22,39077.22,8150.0,4,CII / Factur-X,False
+corpus/ZUGFeRDv2/fail/ZUGFeRD_2_fully_compliant_complete.pdf,PDF with embedded XML,90005178,19970107,Die Vordefinierte Firma,Elektromarkt Bamby,DE12345618938,NL13RABO0377815500,EUR,32838.0,6239.22,39077.22,8150.0,4,CII / Factur-X,True
+corpus/ZUGFeRDv2/fail/python-factur-x/python-factur-x.pdf,PDF with embedded XML,RE-20171118/506,20171118,Bei Spiel GmbH,Theodor Est,22/815/0815/4,DE88 2008 0000 0970 3757 00,EUR,496.0,75.04,571.04,160.0,3,CII / Factur-X,False
+corpus/fatturaPA/eigor/valid/A10-Licenses-CreditNote.xml,XML,20150483,2015-04-14,Bluem BV,Provide Verzekeringen,809163160B01,NL13RABO0377815500,EUR,147.0,30.87,177.87,,1,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/A10-Licenses.xml,XML,20150483,2015-04-14,Bluem BV,Provide Verzekeringen,809163160B01,NL13RABO0377815500,EUR,147.0,30.87,177.87,,1,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/A4-Subscription.xml,XML,TOSL108,2013-04-10,SubscriptionSeller,Buyercompany ltd,16356706,DK1212341234123412,DKK,900.0,225.0,1125.0,,2,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/IT01234567890_FPA01.xml,XML,123,2017-01-18,ALPHA SRL,AMMINISTRAZIONE BETA,01234567890,,EUR,5.0,1.1,,,1,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/IT01234567890_FPA02.xml,XML,123,2017-01-18,ALPHA SRL,AMMINISTRAZIONE BETA,01234567890,,EUR,5.0,1.1,6.1,,1,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/con-bollo.xml,XML,FAT01,2017-01-09,Azienda Ospedaliero-Universitaria di Modena,AZ.UNITA SANI.LOCALE DELLA ROMAGNA,02241740360,IT64W0100003245243300306301,EUR,2.0,0.0,1302.0,,2,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/fatt-pa-plain-vanilla.xml,XML,1-TEST,2012-01-04,AZIENDA TEST S.p.A.,AZ.OSPED.PADOVA,07945211006,IT99X0100000000000000001111,EUR,100435.27,0.0,100435.27,,1,FatturaPA (Italy),
+corpus/fatturaPA/eigor/valid/fattpa-creditnote.to-ublcn-working-example.xml,XML,TOSL108,2009-12-15,The Sellercompany Incorporated,The buyercompany inc.,12345,,EUR,1273.0,254.6,1527.6,,1,FatturaPA (Italy),
+corpus/fatturaPA/official/valid/IT01234567890_FPA02.xml,XML,123,2017-01-18,ALPHA SRL,AMMINISTRAZIONE BETA,01234567890,,EUR,25.0,5.5,,,2,FatturaPA (Italy),
+corpus/fatturaPA/official/valid/IT01234567890_FPA03.xml,XML,12,2017-01-18,ALPHA SRL,AMMINISTRAZIONE BETA,01234567890,,EUR,25.0,5.5,,,3,FatturaPA (Italy),
+corpus/fatturaPA/official/valid/IT01234567890_FPR01.xml,XML,123,2014-12-18,SOCIETA' ALPHA SRL,DITTA BETA,01234567890,,EUR,5.0,1.1,,,1,FatturaPA (Italy),
+corpus/fatturaPA/official/valid/IT01234567890_FPR02.xml,XML,123,2014-12-18,SOCIETA' ALPHA SRL,BETA GAMMA,01234567890,,EUR,27.0,5.95,,,2,FatturaPA (Italy),
+corpus/fatturaPA/official/valid/IT01234567890_FPR03.xml,XML,123,2014-12-18,SOCIETA' ALPHA SRL,BETA GAMMA,01234567890,,EUR,27.0,5.95,,,3,FatturaPA (Italy),
+corpus/other/eicar.cii.xml,XML,123,20241115,Test company,Franz Müller,DE0815,DE12500105170648489890,EUR,1.0,0.0,1.0,1.0,1,CII / Factur-X,False
+corpus/other/eicar.ubl.xml,XML,123,2024-11-15,Test company,Franz Müller,DE0815,DE12500105170648489890,EUR,1.0,0.0,1.0,1.0,1,UBL / Peppol,False
+eInvoicing-EN16931/cii/examples/CII-BR-CO-10-RoundingIssue.xml,XML,0,20210326,Seller GmbH,BuyerName,DE 123 456 789,IBAN,EUR,0.0,0.0,0.0,720.81,4,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_business_example_01.xml,XML,TOSL108,20130630,Salescompany ltd.,The Buyercompany,NO123456789MVA,NO9386011117947,NOK,1436.5,365.28,1801.78,1273.0,5,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_business_example_02.xml,XML,INV000013,20130825,xxxx,Buyercompany ltd,DE1111111,DK1212341234123412,EUR,10.0,1.9,11.9,1.26,3,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_business_example_Z.xml,XML,2016166,20150109,XXX AG,XXX AG,DE37/302/30168,DE12500105170648489890,EUR,11693.87,0.0,11693.87,12122.59,3,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example1.xml,XML,12115118,20150109,De Koksmaat,ODIN 59,NL8200.98.395.B.01,NL57 RABO 0107307510,EUR,229.6,20.73,250.33,19.9,20,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example3.xml,XML,TOSL108,20130410,SubscriptionSeller,Buyercompany ltd,DK16356706,DK1212341234123412,DKK,900.0,225.0,1125.0,800.0,1,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example4.xml,XML,TOSL110,20130410,SellerCompany,Buyercompany ltd,DK16356706,DK1212341234123412,DKK,4000.0,675.0,4675.0,1000.0,3,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example5.xml,XML,TOSL110,20130410,SellerCompany,Buyercompany ltd,NL16356706,DK1212341234123412,DKK,4000.0,675.0,4675.0,1000.0,3,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example6.xml,XML,TOSL110,20130410,SellerCompany,Buyercompany ltd,DK123456789MVA,,DKK,4000.0,675.0,4675.0,1000.0,3,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example7.xml,XML,INVOICE_test_7,20130513,The Sellercompany Incorporated,THe Buyercompany,,SE1212341234123412,SEK,3200.0,,3200.0,2500.0,2,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example8.xml,XML,1100512149,20141110,Enexis B.V.,Klant,NL809561074B01,NL28RBOS0420242228,EUR,908.91,190.87,1099.78,140.8,10,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/CII_example9.xml,XML,20150483,20150401,Bluem BV,Provide Verzekeringen,NL809163160B01,NL13RABO0377815500,EUR,147.0,30.87,177.87,147.0,1,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/XRechnung-O.xml,XML,150377292,20210114,XX,XX,XX,XX,EUR,385544.6,,385544.6,83654.15,2,CII / Factur-X,True
+eInvoicing-EN16931/cii/examples/huf_example_cii.xml,XML,21/001003559/996,20211005,DKV Euro Service GmbH + Co. KG,HIL Heeresinstandsetzungslogistik GmbH,HU30048650,DE26330403100827038100,HUF,69180.0,18679.0,87859.0,23440.0,3,CII / Factur-X,True
+eInvoicing-EN16931/ubl/examples/BIS3_Invoice_negativ.XML,XML,12345,2019-01-25,Company A,Company B,DK12345678,1234567891234,DKK,-625743.54,-156435.89,-782179.43,-625743.54,1,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/BIS3_Invoice_positive.XML,XML,12345,2019-01-25,Company A,Company B,DK12345678,1234567891234,DKK,625743.54,156435.89,782179.43,625743.54,1,UBL / Peppol,True
+"eInvoicing-EN16931/ubl/examples/FT G2G_TD01 con Allegato, Bonifico e Split Payment.xml",XML,1316/85,2020-02-13,Azienda Unita Sanitaria Locale di Reggio Emilia,AZIENDA AUSL DI MODENA,IT01598570354,IT64W0100003245243300306301,EUR,1246.0,274.12,1520.12,1246.0,1,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/guide-example1.xml,XML,12115118,2015-01-09,De Koksmaat,ODIN 59,NL8200.98.395.B.01,NL57 RABO 0107307510,EUR,229.6,20.73,250.33,229.6,20,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/guide-example2.xml,XML,TOSL108,2013-06-30,Salescompany ltd.,The Buyercompany,NO123456789MVA,NO9386011117947,NOK,1436.5,365.28,1801.78,1436.5,5,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/guide-example3.xml,XML,TOSL108,2013-04-10,SubscriptionSeller,Buyercompany ltd,DK16356706,DK1212341234123412,DKK,900.0,225.0,1125.0,800.0,2,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/issue116.xml,XML,2018210,2018-02-08,SÄLJARNAMNET,Project services AB,SE123456789001,,SEK,700.0,130.0,830.0,700.0,4,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/sample-discount-price.xml,XML,test decimal 1,2018-02-05,HEP SPLIT,"HEP-OPERATOR DISTRIBUCIJSKOG SUSTAVA D.O.O. ZA DISTRIBUCIJU I
+                    OPSKRBU ELEKTRICNE ENERGIJE",HR46830600751,,EUR,12.12,3.03,15.15,12.12,1,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-creditnote1.xml,XML,018304 / 28865,2019-09-23,My Supplier Company,My Customer Company,BE0000000196,BE91000000143476,EUR,100.11,0.0,100.11,100.11,1,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example1.xml,XML,12115118,2015-01-09,De Koksmaat,ODIN 59,NL8200.98.395.B.01,NL57 RABO 0107307510,EUR,229.6,20.73,250.33,229.6,20,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example10.xml,XML,12115118,2015-01-09,De Koksmaat,ODIN 59,NL8200.98.395.B.01,NL57 RABO 0107307510,EUR,229.6,20.73,250.33,229.6,20,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example2.xml,XML,TOSL108,2013-06-30,Salescompany ltd.,The Buyercompany,NO123456789MVA,NO9386011117947,NOK,1436.5,365.28,1801.78,1436.5,5,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example3.xml,XML,TOSL108,2013-04-10,SubscriptionSeller,Buyercompany ltd,DK16356706,DK1212341234123412,DKK,1700.0,305.0,2005.0,1600.0,2,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example4.xml,XML,TOSL110,2013-04-10,SellerCompany,Buyercompany ltd,DK16356706,DK1212341234123412,DKK,4000.0,675.0,4675.0,4000.0,3,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example5.xml,XML,TOSL110,2013-04-10,SellerCompany,Buyercompany ltd,NL16356706,,DKK,4000.0,675.0,4675.0,4000.0,3,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example6.xml,XML,TOSL110,2013-04-10,SellerCompany,Buyercompany ltd,DK123456789MVA,,DKK,4000.0,675.0,4675.0,4000.0,3,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example7.xml,XML,INVOICE_test_7,2013-03-11,The Sellercompany Incorporated,THe Buyercompany,,SE1212341234123412,SEK,3200.0,0.0,3200.0,3200.0,2,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example8.xml,XML,1100512149,2014-11-10,Enexis B.V.,Klant,NL809561074B01,NL28RBOS0420242228,EUR,908.91,190.87,1099.78,908.91,10,UBL / Peppol,True
+eInvoicing-EN16931/ubl/examples/ubl-tc434-example9.xml,XML,20150483,2015-04-01,Bluem BV,Provide Verzekeringen,NL809163160B01,NL13RABO0377815500,EUR,147.0,30.87,177.87,147.0,1,UBL / Peppol,True

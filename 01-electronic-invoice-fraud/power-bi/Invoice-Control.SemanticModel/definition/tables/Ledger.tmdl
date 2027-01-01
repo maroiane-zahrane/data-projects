@@ -1,0 +1,56 @@
+table Ledger
+	lineageTag: 2dd16bb9-dc28-5a1c-91f4-0cf6fd017a12
+
+	/// Real, sample and test invoices merged from four standards
+	measure 'Invoices read' = COUNTROWS ( Ledger )
+		formatString: #,0
+		lineageTag: 71c47e7f-61d0-58ae-bcc5-d7cc34e6cc70
+
+	/// Share refused by the official validator
+	measure 'Refusal rate' = DIVIDE ( CALCULATE ( [Invoices read], Ledger[Official check] = "Refused" ), CALCULATE ( [Invoices read], Ledger[Official check] <> "Other standard" ) )
+		formatString: 0%
+		lineageTag: ab70921a-1db5-5cf8-8168-a0a68dec13a9
+
+	column File
+		dataType: int64
+		lineageTag: 199c5aae-8429-5ebd-92a2-700788697fb2
+		summarizeBy: none
+		sourceColumn: File
+
+		annotation SummarizationSetBy = User
+
+	column Standard
+		dataType: string
+		lineageTag: ce793f33-4919-534b-b771-af8ebff8ff4a
+		summarizeBy: none
+		sourceColumn: Standard
+
+		annotation SummarizationSetBy = User
+
+	column Carrier
+		dataType: string
+		lineageTag: 3438b8f3-993b-56f0-b285-33292ebdb47f
+		summarizeBy: none
+		sourceColumn: Carrier
+
+		annotation SummarizationSetBy = User
+
+	column 'Official check'
+		dataType: string
+		lineageTag: 4d8c1679-c6ff-542f-87f6-2b17a434f7ba
+		summarizeBy: none
+		sourceColumn: Official check
+
+		annotation SummarizationSetBy = User
+
+	partition Ledger = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("pZvbahRREEV/pZknhYhdde6PXogEFIMgiMGHMdOi4CUkI+Lfm0QUlRhq93oKCbXPTNirq8/ZXX1ysrHNwbR5+fDpdH86Xs7Ovny8+v3Vs6dXPx6cni5n+2W3eXMwnWw8XJmu/vTo6Oiy8nB7uv96fu/Vf2uzUFuE2irUNqG2C7VDqLVZKbZbi18s775e/K51ZWHFOlO8M8U8U9wzxT5T/DPFQJ/jnrgpCysGumKgKwa6YqArBrpioCsGumJg+o+Bx48Pp28f9u+n5dPbZbdbdtPNcmNyZ/LE5JnJC5NXJm9M3kX5X5dyGujDM4MuM+gygy4z6DKDLhfiW2bMZcZc7kzOoCsMusKgKwy6wqArObyNLSVeWuOlLV7a46UjXFrneGn8dFBvOx78deXVFF80blaNm1XjZtW4WTVuVo2b1eJmNYs60OJHuRY3q8XNanGzWtysFjerxc1qcbP6HHWgxy+sfm3W65dPDpcXjye7tdU9379fzqeL/fbzbnv+S5+gPkN9gfoK9Q3qO9QPph8z1BvUQ/4G5G9A/gbkb0D+BuRvQP4G5M/mmS5gdAGnCyRyVLA5M3lh8srkjck7kw8kNyFUMzP2WexcYpagXopTtTxVC1S1RFWLVKVM1VxKxaVY1aRc1aRg1aRk1ZzFZ+YV6hvUd6hncYbB5NZgdGswuzUY3hpMby2xGxSMbw3mt5YgfjDCNZjhGgxxDaa4BmNcy2x7lGH3g0muwSjXYJZrmW2R5DD3HznbNMEw1wrbmReGXmGNr7CdeYHgFQhegX2vwr5XYd+rkL0K+16Ft90KG1+Fja9C/irkr0L+GuSvsdbXIH4N4tcgfg3i1yB+DeLXIH4N4tfZjbfD7tchfh3i1yF+HeLX2c23s1iss1isQ/YGY2+wzjecyaUoZUhRymA7usGgGgyqwaAa6CDh88zkxuTO5InJM5MXJq9MfuNz72Ar8Rk+X3IW8buxXZyz1N+l8WiHGb9LGb8bw8oq/LKNffw1WIfb/aVwe/xgunO03378fvePf/dGnH4+IJBlP58U6DJbJ/N1srROltfJyjpZXSdr62TrKPF1lKR1lCThfQtP4Uk4T9K0fpKaR5Lm9ZM0sJ+kif0kjewn6aWLPEvV0nsXWbo1ZO3NC8nLLHmZJS9zfGrOcxdq43NzXmahVnhjrbhQm4TaLNQWobYKtYJvwiCxC5PELowSuzBL7FXwTRgndmGe2IMDxW9+AA==", BinaryEncoding.Base64), Compression.Deflate)), {"File", "Standard", "Carrier", "Official check"}),
+				    Typed = Table.TransformColumnTypes(Source, {{"File", Int64.Type}, {"Standard", type text}, {"Carrier", type text}, {"Official check", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

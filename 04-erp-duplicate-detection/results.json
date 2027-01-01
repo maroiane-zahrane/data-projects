@@ -1,0 +1,280 @@
+{
+ "lignes": 1067371.0,
+ "codes_bruts": 5304.0,
+ "libelles_bruts": 5655.0,
+ "ca": 19287250.56801048,
+ "sans_libelle": 4382.0,
+ "sans_client": 243007.0,
+ "doublons": 34335.0,
+ "ca_doublons": 431716.87000176683,
+ "dec2010": {
+  "raw_rows": 1126445.4699999166,
+  "net": 746723.6099999769
+ },
+ "codes_normalises": 5131,
+ "hors_articles": 25,
+ "graphies_fusionnees": 173.0,
+ "commentaires": 918,
+ "lignes_commentaires": 965,
+ "articles": 5106,
+ "multi_libelles": 1136,
+ "conformes_avant": 3440,
+ "statuts": {
+  "trusted": 4566,
+  "rejected": 367,
+  "review_recoded": 96,
+  "review_duplicate": 77
+ },
+ "ca_par_statut": {
+  "rejected": 0.0,
+  "review_duplicate": 79436.58999999997,
+  "review_recoded": 911558.5800000007,
+  "trusted": 17936403.897000004
+ },
+ "exemples": {
+  "20713": [
+   {
+    "lib": "JUMBO BAG OWLS",
+    "n": 1337,
+    "v": 1337
+   },
+   {
+    "lib": "missing",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "wrongly coded-23343",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "Found",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "wrongly marked 23343",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "Marked as 23343",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "wrongly coded 23343",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "wrongly marked. 23343 in box",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "found",
+    "n": 1,
+    "v": 0
+   }
+  ],
+  "22423": [
+   {
+    "lib": "REGENCY CAKESTAND 3 TIER",
+    "n": 4295,
+    "v": 4291
+   },
+   {
+    "lib": "damaged",
+    "n": 3,
+    "v": 0
+   },
+   {
+    "lib": "smashed",
+    "n": 2,
+    "v": 0
+   },
+   {
+    "lib": "damages",
+    "n": 2,
+    "v": 0
+   },
+   {
+    "lib": "wonky bottom/broken",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "faulty",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "broken, uneven bottom",
+    "n": 1,
+    "v": 0
+   }
+  ],
+  "23084": [
+   {
+    "lib": "RABBIT NIGHT LIGHT",
+    "n": 1032,
+    "v": 1032
+   },
+   {
+    "lib": "allocate stock for dotcom orders ta",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "for online retail orders",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "Amazon",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "temp adjustment",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "add stock to allocate online orders",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "website fixed",
+    "n": 1,
+    "v": 0
+   }
+  ],
+  "22734": [
+   {
+    "lib": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
+    "n": 778,
+    "v": 778
+   },
+   {
+    "lib": "amazon",
+    "n": 3,
+    "v": 0
+   },
+   {
+    "lib": "FOUND",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "amazon sales",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "amendment",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "Carton qnty was 216 not 144 as stat",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "amazon adjustment",
+    "n": 1,
+    "v": 0
+   }
+  ],
+  "85175": [
+   {
+    "lib": "CACTI T-LIGHT CANDLES",
+    "n": 456,
+    "v": 456
+   },
+   {
+    "lib": "wrongly sold sets",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "? sold as sets?",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "check",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "dotcom sold sets",
+    "n": 1,
+    "v": 0
+   },
+   {
+    "lib": "Amazon sold sets",
+    "n": 1,
+    "v": 0
+   }
+  ],
+  "22384": [
+   {
+    "lib": "LUNCH BAG PINK POLKADOT",
+    "n": 1319,
+    "v": 1319
+   },
+   {
+    "lib": "LUNCH BAG PINK RETROSPOT",
+    "n": 841,
+    "v": 839
+   },
+   {
+    "lib": "LUNCHBAG PINK RETROSPOT",
+    "n": 14,
+    "v": 14
+   },
+   {
+    "lib": "LUNCH BAG PINK POLKADOTS",
+    "n": 1,
+    "v": 1
+   }
+  ]
+ },
+ "exemples_ref": [
+  {
+   "code": "22384",
+   "chosen_label": "LUNCH BAG PINK POLKADOT",
+   "statut": "trusted"
+  },
+  {
+   "code": "85175",
+   "chosen_label": "CACTI T-LIGHT CANDLES",
+   "statut": "trusted"
+  },
+  {
+   "code": "22734",
+   "chosen_label": "SET OF 6 RIBBONS VINTAGE CHRISTMAS",
+   "statut": "trusted"
+  },
+  {
+   "code": "20713",
+   "chosen_label": "JUMBO BAG OWLS",
+   "statut": "trusted"
+  },
+  {
+   "code": "22423",
+   "chosen_label": "REGENCY CAKESTAND 3 TIER",
+   "statut": "trusted"
+  },
+  {
+   "code": "23084",
+   "chosen_label": "RABBIT NIGHT LIGHT",
+   "statut": "trusted"
+  }
+ ]
+}
