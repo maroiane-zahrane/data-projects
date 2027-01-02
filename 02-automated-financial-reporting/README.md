@@ -48,4 +48,6 @@ python 02-automated-financial-reporting/prepare.py
 
 Two identical rows are treated as an error. Some of them may be real purchases of the same product in the same order.
 
+Almost all the double counting falls between 1 and 9 December 2010. The public file joins two yearly extracts, and both contain these nine days. It is a common trap when two exports are put together, and it is why the check comes before any report.
+
 [All projects](../README.md)
