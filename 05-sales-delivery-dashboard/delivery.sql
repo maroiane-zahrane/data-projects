@@ -30,3 +30,13 @@ create or replace view total as
 select count(*) as orders, sum(sales) as sales, avg((days_late > 0)::int) as late, avg((rating <= 2)::int) as negative,
        sum((rating <= 2)::int) as negatives, sum((rating <= 2 and days_late > 0)::int) as negatives_late
 from orders;
+
+-- Bad reviews that on-time delivery would avoid: late orders are given the share of bad reviews seen on time.
+create or replace view avoidable as
+with share as (select avg((rating <= 2)::int) filter (days_late = 0) as on_time from orders)
+select count(*) filter (rating <= 2) as negatives,
+       count(*) filter (rating <= 2 and days_late > 0) as negatives_late,
+       round(count(rating) filter (days_late > 0) * any_value(on_time)) as expected_if_on_time,
+       (count(*) filter (rating <= 2 and days_late > 0) - count(rating) filter (days_late > 0) * any_value(on_time))
+         / count(*) filter (rating <= 2) as avoidable_share
+from orders, share;

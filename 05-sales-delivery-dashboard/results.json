@@ -439,5 +439,13 @@
    "late": 0.06188,
    "negative": 0.095419
   }
+ ],
+ "avoidable": [
+  {
+   "negatives": 12310,
+   "negatives_late": 3986,
+   "expected_if_on_time": 594.0,
+   "avoidable_share": 0.275561
+  }
  ]
 }

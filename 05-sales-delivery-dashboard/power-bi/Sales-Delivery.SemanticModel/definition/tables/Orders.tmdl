@@ -46,6 +46,11 @@ table Orders
 		formatString: 0%
 		lineageTag: cd387668-1576-5646-9641-2fd1507d5471
 
+	/// Share of bad reviews that on-time delivery would avoid
+	measure 'Avoidable share' = DIVIDE ( CALCULATE ( [Negative reviews], Orders[Days late] > 0 ) - CALCULATE ( [Rated orders], Orders[Days late] > 0 ) * [Negative share on time], [Negative reviews] )
+		formatString: 0%
+		lineageTag: f1187ef2-2741-4858-916e-83e3c713397d
+
 	column Ordered
 		dataType: dateTime
 		formatString: yyyy-mm-dd

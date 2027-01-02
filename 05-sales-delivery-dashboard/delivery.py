@@ -24,6 +24,6 @@ con.execute(f"""
     to '{HERE.name}/orders.csv'
 """)
 
-results = {view: records(view) for view in ("total", "late_or_not", "by_delay", "by_state", "by_month")}
+results = {view: records(view) for view in ("total", "late_or_not", "by_delay", "by_state", "by_month", "avoidable")}
 (HERE / "results.json").write_text(json.dumps(results, indent=1))
 print(results["total"])
