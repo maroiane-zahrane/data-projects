@@ -1,0 +1,11 @@
+Rule,Check,Who corrects it,Why it matters
+R01,The product code is used only once,Product data,Two products under one code mix their stocks and their sales
+R02,"The product code is written JW-00000",Product data,The ERP refuses a code in another format
+R03,The metal is filled in,Design,The cost of the product cannot be calculated
+R04,The metal is one of the four in use,Product data,"""18K gold"" and ""Yellow gold 750"" would become two different metals"
+R05,A product with a stone has its carats,Design,Carats are needed for the certificate and the invoice
+R06,The carats are a number between 0.01 and 50,Product data,"""1,25"" can be read as 125"
+R07,The customs code is filled in,Customs,The product cannot be exported
+R08,The customs code is the one for gold and platinum,Customs,A wrong code leads to the wrong duties
+R09,The workshop exists in the reference list,Production,The manufacturing order goes nowhere
+R10,No step is approved before the previous one,Production,A product could be made before its prototype is approved

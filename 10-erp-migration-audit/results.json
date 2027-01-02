@@ -1,0 +1,31 @@
+{
+ "products": 150,
+ "ready": 55,
+ "blocked": 95,
+ "share_ready": 0.367,
+ "errors": 160,
+ "by_rule": {
+  "R01": 6,
+  "R02": 4,
+  "R03": 31,
+  "R04": 6,
+  "R05": 27,
+  "R06": 4,
+  "R07": 28,
+  "R08": 5,
+  "R09": 24,
+  "R10": 25
+ },
+ "by_team": {
+  "Design": 58,
+  "Production": 49,
+  "Customs": 33,
+  "Product data": 20
+ },
+ "errors_per_blocked_product": {
+  "1": 45,
+  "2": 36,
+  "3": 13,
+  "4": 1
+ }
+}
